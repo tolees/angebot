@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Wilder Dinosaurier 31379 | Spielzeug ab 8 Jahren Jungen & Mädchen 3 Bauoptionen: Velociraptor Stegosaurus oder Flugsaurier Geschenk 283 Teile'
-date: 2026-12-02 19:33:40
+date: 2026-12-03 23:12:29
 image: 'https://m.media-amazon.com/images/I/51vxo2pD7HL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXD9B3S/?tag=tolees0ca-21'
 descuento: '36.05'
-average: '15.825510204081361'
+average: '15.827070707070439'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

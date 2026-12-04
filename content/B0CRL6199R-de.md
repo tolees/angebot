@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Klassischer Rippstrick rundet den Look ab
 - Bietet höchsten Komfort und ein angenehmes Tragegefühl
 - Feinstrick aus hochwertiger Wollmischung
-- Klassischer Rippstrick rundet den Look ab
-- Langarm Pullover von GANT
 - Normale Passform mit V-Ausschnitt
+- Langarm Pullover von GANT
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CRL6199R{{</world>}}

@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - verschiedene Formen und Größen
-- im Sortimentskasten
 - Feder-, Stern-, Haltescheiben
+- im Sortimentskasten
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B003DDWJLE{{</world>}}

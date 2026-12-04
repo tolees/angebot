@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Classic Kreative Bunte Steine 11045 | Lernspielzeug ab 5 Jahren Jungen & Mädchen mit Dinosaurierfiguren & Fahrzeuge wie Flugzeug & Auto Geschenk 820 Teile'
-date: 2026-12-02 19:34:09
+date: 2026-12-03 23:13:23
 image: 'https://m.media-amazon.com/images/I/51vDir6ts4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXG1H81/?tag=tolees0ca-21'
 descuento: '34.03'
-average: '32.761832061068375'
+average: '32.765112781954564'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

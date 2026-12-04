@@ -28,14 +28,14 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Ideal für Handfilter, Filterkaffeemaschine und French Press
-- 100 % Arabica – ausgewählte Hochlandkaffees für feinen Kaffeegenuss
-- Ca. 15 Tassen Dallmayr prodomo entcoffeiniert entsprechen dem Koffeingehalt von 1 Tasse Dallmayr prodomo
 - Schonend entkoffeiniert für unbeschwerten Genuss zu jeder Tageszeit
-- Spezialveredelt und vollendet durch die Dallmayr Vollaromaröstung
+- 100 % Arabica – ausgewählte Hochlandkaffees für feinen Kaffeegenuss
+- Ideal für Handfilter, Filterkaffeemaschine und French Press
 - Harmonischer, ausgewogener Geschmack mit vollem Aroma
 - Ideal für alle, die auf Koffein verzichten und nicht auf Genuss verzichten möchten
+- Ca. 15 Tassen Dallmayr prodomo entcoffeiniert entsprechen dem Koffeingehalt von 1 Tasse Dallmayr prodomo
 - Auch am Abend die perfekte Wahl
+- Spezialveredelt und vollendet durch die Dallmayr Vollaromaröstung
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B005WRW1JO{{</world>}}

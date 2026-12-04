@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Marke: Leonina
 - Das Interessengebiet Bd
+- Marke: Leonina
 - Etikett: Leonine Sony Music
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Aktivitätsindex: A (Hiking)
 - robuste Wandersohle, griffiges Profil
 - Wanderschuh für leichte Tagestouren aus Veloursleder
+- Aktivitätsindex: A (Hiking)
 - wasserdicht, atmungsaktiv
 - sehr gute Dämpfung
 

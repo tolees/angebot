@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Hochpräzisionsspitze sorgt für genaue Ergebnisse
-- Lieferumfang:
 - Bequeme Verwendung dank Softgriffflächen und ergonomischer Form
+- Lieferumfang:
 - Schraubendreher-Sets für Profis – robuste Schraubendreher für raue Arbeiten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

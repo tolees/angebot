@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'BRAX Herren Style Cadiz Ultralight Delicate Lightness Hose'
-date: 2026-11-05 18:01:29
+date: 2026-12-04 08:02:22
 image: 'https://m.media-amazon.com/images/I/21CIXJGO49L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FJ8XYQYN/?tag=tolees0ca-21'
 descuento: '19.74'
-average: '78.460000000000008'
+average: '79.046666666666681'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

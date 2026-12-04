@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Absatzhöhe: 3 cm, 1,2
 - Schnelles und einfaches Anziehen
+- Absatzhöhe: 3 cm, 1,2
 - Verschluss mit Schnürsenkeln und Reißverschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

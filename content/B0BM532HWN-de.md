@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sohle: 80% TPU - 20% recyceltes TPU
-- Farbe: Schwarz
 - Better Leather
+- Farbe: Schwarz
+- Sohle: 80% TPU - 20% recyceltes TPU
 - Obermaterial: 100 % Rindsleder
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

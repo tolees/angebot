@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Aromen: traubig, exotische Früchte
-- Süßegrad: süß
 - Herkunft: Deutschland
+- Süßegrad: süß
+- Aromen: traubig, exotische Früchte
 - Passt zu: asiatische Küche und Nachtisch
 
 [🛒 Hier!!]({{< param buyurl >}})

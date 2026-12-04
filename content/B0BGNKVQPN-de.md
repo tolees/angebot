@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hochwertige Leistung
 - Ergonomisches Design
+- Hochwertige Leistung
 - Ideale Qualität
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

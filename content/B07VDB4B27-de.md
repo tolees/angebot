@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Weiches und atmungsaktives Textilfutter
 - Perforierungen verleihen dem legeren Modell Struktur
+- Gefertigt aus Vollnarbenleder aus unseren eigenen Gerbereien oder Nubukleder
 - Die Schnürsenkel aus Textil garantieren einen sicheren Sitz
 - Die leichte Sohle mit innovativer ECCO FLUIDFORM Direct Comfort Technologie bietet Polsterung und Flexibilität
-- Weiches und atmungsaktives Textilfutter
-- Gefertigt aus Vollnarbenleder aus unseren eigenen Gerbereien oder Nubukleder
 - Noch mehr Komfort und individuell anpassbare Passform dank herausnehmbarer textilbezogener Innensohle
 
 [🛒 Hier!!]({{< param buyurl >}})

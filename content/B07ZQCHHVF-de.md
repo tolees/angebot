@@ -30,9 +30,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Angenehm leichter Tragekomfort; schnell trocknendes Material
 - Einteiliger, vorgeformter EVA-Riemen
-- Sehen Sie sich die Größentabelle unten an
-- EVA-Außensohle
 - Weiches Cloudfoam Fußbett
+- EVA-Außensohle
+- Sehen Sie sich die Größentabelle unten an
 - Slip-On-Design
 
 [🛒 Hier!!]({{< param buyurl >}})

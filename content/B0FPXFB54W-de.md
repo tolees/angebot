@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Scuderia Ferrari HP Lewis Hamilton Helm 43022 | Spielzeug ab 14 Jahren für Jugendliche F1 Modellbausatz mit sammelbarer Minifigur Formel 1 Geschenk 884 Teile'
-date: 2026-12-02 19:32:51
+date: 2026-12-03 23:11:55
 image: 'https://m.media-amazon.com/images/I/41xlCCCLv6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFB54W/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '66.609411764705897'
+average: '66.241666666666674'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

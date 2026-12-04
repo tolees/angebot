@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Lange Lebensdauer – bis zu 15000 Stunden und bis zu 100000 Schaltzyklen
 - Warmweißes Licht für Wohlbehagen und Entspannung in Wohn-, Schlaf-, und Kinderzimmern
-- Einfacher Austausch von Standardglühlampen, echter Ersatz für eine 40-W-Glühbirne (Außenanwendungen nur in geeigneten Leuchten)
 - Sofort volles Licht, keine Aufwärmzeit
+- Einfacher Austausch von Standardglühlampen, echter Ersatz für eine 40-W-Glühbirne (Außenanwendungen nur in geeigneten Leuchten)
 - Energieverbrauch 4 kWh/1000h bei 470 lm
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Lionel Messi – Fußball-Highlights 43011 | Spielzeug ab 10 Jahren Jungen & Mädchen 3D Modellbau mit Minifigur zum Sammeln Kinderzimmer Deko Geschenk 500 Teile'
-date: 2026-12-02 19:33:03
+date: 2026-12-03 23:12:00
 image: 'https://m.media-amazon.com/images/I/51d0gR8xHqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFBL13/?tag=tolees0ca-21'
 descuento: '33.38'
-average: '19.660981595092107'
+average: '19.664848484848566'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - FARBTEMPERATUR - 2700 Kelvin: warmweißes Licht wie von der Glühlampe gewohnt, gemütliches Licht zum Entspannen
-- KOMPLETTSET - Betriebsfertiges Set inkl. LED Stripe, Power Supply und Zubehör
 - STECKSYSTEM - Kinderleichtes Stecksystem zur problemlosen Lichtband-Montage
+- KOMPLETTSET - Betriebsfertiges Set inkl. LED Stripe, Power Supply und Zubehör
 - Bei diesem Produkt handelt es sich um ein umgebendes Produkt. Umgebende Produkte sind Leuchten, die zur separaten Überprüfung der enthaltenen Lichtquelle(n) zerlegt werden können. Dieses Produkt enthaelt eine Lichtquelle der Energieeffizienzklasse G
 - MARKENHERSTELLER - Paulmann macht Licht aus Leidenschaft, und das seit 40 Jahren
 

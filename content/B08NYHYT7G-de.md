@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Elastischer Bund
 - Nike Dri-FIT Technologie
-- Enge Passform
 - Mittelhohes Design
+- Enge Passform
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08NYHYT7G{{</world>}}

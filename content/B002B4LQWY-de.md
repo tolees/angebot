@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Abschneiden überstehender Kabelenden
 - Mit selbstschneidenden Kontakten
-- Kinderleichte Netzwerkverdrahtung
+- Abschneiden überstehender Kabelenden
 - LSA Auflegewerkzeug - Einsetzbar für Auf- und Unterputzdosen
+- Kinderleichte Netzwerkverdrahtung
 - Standard nach EIA/TIA 568 B - für Netzwerk, DSL und ISDN
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Regulär geschnitten
-- Rippbündchen
-- Durchgehender Reißverschluss; Kapuze mit weitenregulierbarem Kordelzug
 - Besteht zu mindestens 70 % aus recycelten und erneuerbaren Materialien
-- Taschen auf der Vorderseite
+- Rippbündchen
+- Regulär geschnitten
 - 55 % Baumwolle / 36 % Polyester (recycelt) / 9 % Viskose
+- Taschen auf der Vorderseite
+- Durchgehender Reißverschluss; Kapuze mit weitenregulierbarem Kordelzug
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CZP7S4X4{{</world>}}

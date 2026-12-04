@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Hinten länger als vorn
-- Ärmel : Tief angesetzte Schulter
 - Passform : Locker geschnitten
+- Ärmel : Tief angesetzte Schulter
 - Einem angenehmen Tragegefühl und der weichen Haptik
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

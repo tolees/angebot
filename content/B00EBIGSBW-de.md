@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Betonmischer 60478 | Spielzeug ab 7 Jahren Jungen & Mädchen lehrreicher Baufahrzeug-Bausatz mit 3 Minifiguren Geburtstagsgeschenk 371 Teile'
-date: 2026-12-02 15:30:40
+date: 2026-12-03 19:28:15
 image: 'https://m.media-amazon.com/images/I/51C47TEif1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B00EBIGSBW/?tag=tolees0ca-21'
 descuento: '35.01'
-average: '25.935081967213101'
+average: '25.936825396825384'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

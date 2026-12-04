@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Kragenfutter aus Stoff
-- Laufsohle aus Gummi
 - Gestanzte EVA-Zwischensohle und -Einlegesohle
 - Obermaterial aus Leder
+- Laufsohle aus Gummi
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08T6NN36P{{</world>}}

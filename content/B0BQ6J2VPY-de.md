@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Absolute Bewegungsfreiheit
-- Aufgesticktes Logo
 - Material-Prozentangaben können variieren. Genaue Angaben findest du auf dem Label
+- Absolute Bewegungsfreiheit
 - Normale Passform
+- Aufgesticktes Logo
 - Einfache Passform und einen modernen Look
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

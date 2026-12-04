@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Bluey: Blueys Familie Steinen 11217 | Spielzeug ab 5 Jahren für Jungen und Mädchen Lernspielzeug inkl. 4 Figuren & Zubehör Montessori Set Geschenk 466 Teile'
-date: 2026-12-02 19:31:43
+date: 2026-12-03 23:10:45
 image: 'https://m.media-amazon.com/images/I/417sR6evsPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FR9FC68H/?tag=tolees0ca-21'
 descuento: '37.15'
-average: '46.811403508772038'
+average: '46.762758620689766'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

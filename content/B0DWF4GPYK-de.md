@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars V-19 Torrent-Sternjäger 75432 | Spielzeug ab 9 Jahren für Jungen & Mädchen Modellbau mit Minifiguren und Lichtschwert Geschenk für Kinder 567 Teile'
-date: 2026-12-02 19:32:19
+date: 2026-12-03 23:11:25
 image: 'https://m.media-amazon.com/images/I/51G-NVPKfsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0DWF4GPYK/?tag=tolees0ca-21'
 descuento: '26.16'
-average: '44.355714285714193'
+average: '44.597999999999914'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

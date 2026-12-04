@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Waschstraße 60497 | Spielzeug ab 6 Jahren Jungen & Mädchen mit 2 Modellautos Waschfunktion 4 Minifiguren & Zubehör Geschenk 583 Teile'
-date: 2026-12-02 15:40:54
+date: 2026-12-03 19:38:19
 image: 'https://m.media-amazon.com/images/I/513x0K2Vi6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXJ4LLJ/?tag=tolees0ca-21'
 descuento: '34.55'
-average: '35.512941176470726'
+average: '35.539444444444577'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

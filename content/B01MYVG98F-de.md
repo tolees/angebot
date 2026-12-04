@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO DUPLO Wir Bauen Tiere 10472 | Spielzeug ab 3 Jahren für Jungen & Mädchen Montessori Set Figuren & Karten Farben & Formen sortieren Geschenk 94 Teile'
-date: 2026-12-02 23:21:26
+date: 2026-12-04 11:24:05
 image: 'https://m.media-amazon.com/images/I/41KIrcH6KqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B01MYVG98F-de LEGO DUPLO Wir Bauen Tiere 10472 | Spielzeug ab 3 Jahren...'
 sku: 'B01MYVG98F-de'
 tags: [ '🇩🇪', ]
-actualPrice: 32.99 EUR
+actualPrice: 31.99 EUR
 currency: EUR
-price: 32.99
+price: 31.99
 comparePrice: 49.99 EUR
 prodname: 'LEGO DUPLO Wir Bauen Tiere 10472 | Spielzeug ab 3 Jahren für Jungen & Mädchen Montessori Set Figuren & Karten Farben & Formen sortieren Geschenk 94 Teile'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B01MYVG98F/?tag=tolees0ca-21'
-descuento: '34.01'
-average: '34.49'
+descuento: '36.01'
+average: '33.99'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

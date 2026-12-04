@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schnürverschluss
 - Komfort
+- Schnürverschluss
 - Markenlogo
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

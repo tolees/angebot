@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Geisterhaus 31167 | Spielzeug ab 9 Jahren Jungen & Mädchen Bausatz umbaubar in Schiff oder Zug 5 Minifiguren Halloweengeschenk 736 Teile'
-date: 2026-11-29 08:52:24
+date: 2026-12-04 10:53:41
 image: 'https://m.media-amazon.com/images/I/518e4px8WhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0DWDY9WHQ/?tag=tolees0ca-21'
 descuento: '36.77'
-average: '60.415454545454544'
+average: '60.262608695652176'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

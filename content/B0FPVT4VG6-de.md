@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Bugatti Vision GT Hypersportwagen 77253 | Spielzeug ab 9 Jahren Jungen & Mädchen Modellbau mit Fahrer Minifigur Motorsport Fans Geschenk für Kinder 284 Teile'
-date: 2026-12-02 11:05:20
+date: 2026-12-04 11:24:29
 image: 'https://m.media-amazon.com/images/I/51NZIn2UAHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPVT4VG6/?tag=tolees0ca-21'
 descuento: '35.73'
-average: '18.026842105262961'
+average: '18.025897435897242'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

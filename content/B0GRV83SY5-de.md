@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Devoko Sofa mit Schlaffunktion 190 x 157 Ausziehbares Schlafsofa mit Bettkasten Kleine 2 Sitzer Chenille Couch Klappsofa Schlafcouch mit Stauraum für Wohnung und Wohnzimmer Beige'
-date: 2026-11-05 15:14:24
+date: 2026-12-04 05:01:14
 image: 'https://m.media-amazon.com/images/I/518Y0SH6O+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

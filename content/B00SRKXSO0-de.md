@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Hochwertige, lastabhängig gebremste Doppelrollen für harte Böden; Made In Germany
 - Die polyurethanbeschichteten Laufflächen schützen Ihren hochwertigen Hartboden vor Kratzern und Blessuren
-- Bei Laminatböden bitte zusätzlich eine Bodenschutzmatte verwenden
 - Einsatzbereich: für Hartböden wie Parkett, Laminat, Fliesen oder Steinboden
+- Bei Laminatböden bitte zusätzlich eine Bodenschutzmatte verwenden
 - Stiftdurchmesser: 11 mm; Rollendurchmesser: 50 mm
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

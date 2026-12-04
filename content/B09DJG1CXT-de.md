@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 175
 - BRD
 - Masako Satou
+- 175
 - Deutsch, Japanisch
 
 [🛒 Hier!!]({{< param buyurl >}})

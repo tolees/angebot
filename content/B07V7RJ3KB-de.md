@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Obermaterial: Leder
+- Verschluss: Schnürung
 - Innenmaterial: Synthetic
 - Sohle: Synthetic
-- Verschluss: Schnürung
 - Absatzform: Flach
-- Obermaterial: Leder
 - Nicht Wasserfest
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions F1 ACADEMY Rennwagen 77258 | Spielzeug ab 10 Jahren für Mädchen & Jungen Modellauto Formel 1 Rennfahrerin Minifigur Geschenk für Kinder 201 Teile'
-date: 2026-12-02 19:33:54
+date: 2026-12-03 23:12:36
 image: 'https://m.media-amazon.com/images/I/51afU3ZrWAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDCDNB/?tag=tolees0ca-21'
 descuento: '39.62'
-average: '18.589782608695593'
+average: '18.553829787233987'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

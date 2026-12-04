@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago Kais und Coles Kombi-Flitzer 71864 | Spielzeug ab 7 Jahren Jungen & Mädchen Modellauto 3 Minifiguren inkl. Kai & Cole Katanas Motorrad Geschenk 394 Teile'
-date: 2026-12-02 19:36:17
+date: 2026-12-03 23:15:41
 image: 'https://m.media-amazon.com/images/I/51ExeNnjzwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXHBQSM/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '19.181276595744688'
+average: '19.214285714285722'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Erhöhter Speicherplatz bis zu 2TB²
 - Kompakter Formfaktor im Taschenformat
+- Erhöhter Speicherplatz bis zu 2TB²
 - Geschwindigkeiten bis zu 1050MB/s¹ mit USB 3.2 Gen 2
 - Gummihüllen sind nicht im Lieferumfang enthalten und werden separat verkauft
 

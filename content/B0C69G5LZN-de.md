@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Episodenumfang: Enthält spannende Abenteuer auf der Grandline mit den Strohhut-Piraten
-- Generationsprägend: Wegweisend und prägend für eine ganze Generation von Anime-Fans
+- Manga-Adaption: Adaption des erfolgreichsten Mangas aller Zeiten von Eiichiro Oda
+- Bekannte TV-Ausstrahlungen: Bekannt aus den Fernsehausstrahlungen auf RTL II, Tele 5, Animax, VIVA und ProSieben MAXX
 - Anime-Klassiker: Ein zeitloser Anime, der in keiner Sammlung fehlen darf
 - Bonusmaterial inklusive: Mit 24-seitigem Booklet für zusätzliche Informationen und Einblicke
 - Streaming-Erfolg: Einer der Bestseller im Crunchyroll-Programm
-- Manga-Adaption: Adaption des erfolgreichsten Mangas aller Zeiten von Eiichiro Oda
-- Bekannte TV-Ausstrahlungen: Bekannt aus den Fernsehausstrahlungen auf RTL II, Tele 5, Animax, VIVA und ProSieben MAXX
+- Generationsprägend: Wegweisend und prägend für eine ganze Generation von Anime-Fans
+- Episodenumfang: Enthält spannende Abenteuer auf der Grandline mit den Strohhut-Piraten
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0C69G5LZN{{</world>}}

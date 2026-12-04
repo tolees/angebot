@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Extreme Speed: Lesegeschwindigkeiten von bis zu 90 MB/S
+- Lieferumfang: Intenso Premium microSDXC 3x 64 GB UHS-I Class 10 Speicherkarte inkl. SD-Adapter
+- Wasserfest, temperaturbeständig, stoßfest & röntgensicher
 - Geschwindigkeitsklasse: Class 10, U1 (Garantierte Mindestgeschwindigkeit: 10 MB/s)
 - Besonders empfehlenswert für hochwertige Mobiltelefone, Smartphones und Tablet-PCs
-- Wasserfest, temperaturbeständig, stoßfest & röntgensicher
-- Lieferumfang: Intenso Premium microSDXC 3x 64 GB UHS-I Class 10 Speicherkarte inkl. SD-Adapter
-- Extreme Speed: Lesegeschwindigkeiten von bis zu 90 MB/S
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DBJ2KD8X{{</world>}}

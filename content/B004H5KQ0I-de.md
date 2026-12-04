@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Designer - Hersteller: Clinique
-- Produktgruppe: Parfümerie
-- Ziel geschlecht: unisex
 - nanDamen
+- Designer - Hersteller: Clinique
+- Ziel geschlecht: unisex
 - Geschlecht: für Sie / for Her / pour Femme
+- Produktgruppe: Parfümerie
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B004H5KQ0I{{</world>}}

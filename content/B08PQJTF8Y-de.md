@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Bequem
-- Angenehmes Material
 - 3er-Pack
+- Angenehmes Material
 - Elastischer Bund
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

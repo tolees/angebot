@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic Jeep Wrangler Rubicon Geländewagen 42227 | Spielzeug ab 10 Jahren Jungen & Mädchen Offroad Modellbau mit V6-Motor Lenkung & Federung STEM Geschenk 723 Teile'
-date: 2026-12-02 15:39:10
+date: 2026-12-03 23:14:12
 image: 'https://m.media-amazon.com/images/I/51hfdLXot7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDZ368/?tag=tolees0ca-21'
 descuento: '37.91'
-average: '42.283653846153662'
+average: '42.247169811320575'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

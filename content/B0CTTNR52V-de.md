@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Maaza bedeutet "genießen" auf Hindi
-- nur aus ausgewählten Kokosnüssen
-- erfrischendes Getränk mit natürlich süßem Geschmack
-- der perfekte Durstlöscher
 - exotischer Fruchtsaft für unterwegs
+- der perfekte Durstlöscher
+- erfrischendes Getränk mit natürlich süßem Geschmack
+- nur aus ausgewählten Kokosnüssen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CTTNR52V{{</world>}}

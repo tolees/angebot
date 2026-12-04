@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Lässt sich mit anderen Hot-Wheels-Tracksets verbinden ​
+- Regt die Fantasie an ​
 - Dieses Spitzengeschwindigkeitsset bietet direkt coole Crash-Action
 - Zusammenstöße in drei verschiedenen Crash-Zonen ​
-- Regt die Fantasie an ​
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00T03TFJ0{{</world>}}

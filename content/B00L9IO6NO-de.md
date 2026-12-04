@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Angled umbrella hole for better light distribution
+- Ideal for Speedlights and small LEDs
+- Supports up to 2 kg
 - Compatible with any stand using a 5/8” (16mm) spigot
 - Special counterbalance mechanism protects equipment
-- Supports up to 2 kg
-- Ideal for Speedlights and small LEDs
-- Angled umbrella hole for better light distribution
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00L9IO6NO{{</world>}}

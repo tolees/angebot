@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Diese hochwertige Außenleuchte ist auch an Ihrer Fassade ein Hingucker
-- Moderne Wandleuchte aus schwarz/silber lackiertem Aluminium und Gals in Bleikristalloptik
-- Aufgrund der Schutzart IP43 ist diese Leuchte gegen Spritzwasser geschützt
 - Wandleuchte im modernen Design für den Außenbereich
+- Moderne Wandleuchte aus schwarz/silber lackiertem Aluminium und Gals in Bleikristalloptik
 - Diese Wandleuchte bringt einen schönen Flair an Ihre Außenwand
+- Aufgrund der Schutzart IP43 ist diese Leuchte gegen Spritzwasser geschützt
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B001Z1A8ZK{{</world>}}

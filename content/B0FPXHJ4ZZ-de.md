@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft Erstes Abenteuer in der Nacht 21593 | Interaktives Spielzeug ab 8 Jahren Jungen & Mädchen 7 Figuren inkl. Alex Skelett & Waldwolf Gaming-Geschenk 301 Teile'
-date: 2026-12-02 15:40:34
+date: 2026-12-03 19:36:48
 image: 'https://m.media-amazon.com/images/I/51taqf8ydnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXHJ4ZZ/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '19.92513513513509'
+average: '19.926842105263113'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

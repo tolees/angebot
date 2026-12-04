@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Reguläre Passform
 - Elastische Schnürsenkel; Klettverschlussriemen oben
+- Reguläre Passform
 - Textilfutter
 - Zehenkappe aus Wildleder
 - Obermaterial aus Leder

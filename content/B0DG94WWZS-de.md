@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Rezeptur ohne Mikroplastik
 - Mit wertvollem Extrakt der Teufelskralle und natürlichen ätherischem Cajeputöl
+- Rezeptur ohne Mikroplastik
 - Bewahrt die Feuchtigkeit der Haut
 - Bewahrt das hauteigene Mikrobiom
 - Das Badeerlebnis durchwärmt den ganzen Körper und ist wohltuend für Rücken, Nacken und Schulter

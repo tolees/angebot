@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Princess Pua 43292 | Spielzeug ab 9 Jahren Mädchen & Jungen Spielzeug-Schwein mit Blume Krabbe und Floßständer Geburtstagsgeschenk 885 Teile'
-date: 2026-12-02 15:29:27
+date: 2026-12-03 19:27:07
 image: 'https://m.media-amazon.com/images/I/51FXyPkllnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FR9J4R9N/?tag=tolees0ca-21'
 descuento: '32.86'
-average: '45.319999999999993'
+average: '45.379642857142855'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

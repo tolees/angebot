@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Pixar WALL-E und EVE 43279 | Bausatz für Erwachsene Sammlerstück aus Steinen gebaute Roboter mit M-O und Hal Figuren DIY Deko Geschenk 811 Teile'
-date: 2026-11-29 08:52:31
+date: 2026-12-04 10:53:48
 image: 'https://m.media-amazon.com/images/I/517PH1uc8FL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0DWDR21C4/?tag=tolees0ca-21'
 descuento: '35.72'
-average: '46.430000000000078'
+average: '46.364545454545528'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

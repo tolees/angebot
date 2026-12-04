@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Kosmeen 11514 | Spielzeug ab 9 Jahren Mädchen & Jungen künstlicher Blumenstrauß DIY Kunstblumen Kinderzimmer Deko Geschenk 171 Teile'
-date: 2026-12-02 15:29:34
+date: 2026-12-03 19:27:13
 image: 'https://m.media-amazon.com/images/I/41arfRfkrVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FRSNNYQJ/?tag=tolees0ca-21'
 descuento: '33.36'
-average: '10.077812500000016'
+average: '10.07515151515153'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

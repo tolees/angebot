@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Für einen sattgrünen, gesunden Rasen: Hochwertiger Spezial-Rasendünger mit sehr guter Sofort- und gleichmäßiger Langzeitwirkung bis zu 4 Monaten, Förderung des natürlichen Bodenlebens, dichter Rasen statt Moos und Unkraut, Ideal auch für Rollrasen
-- Einfache Handhabung
 - Geeignet für verschiedene Garten- und Rasenpflegeaufgaben
 - Altersbeschreibung: Nein
+- Für einen sattgrünen, gesunden Rasen: Hochwertiger Spezial-Rasendünger mit sehr guter Sofort- und gleichmäßiger Langzeitwirkung bis zu 4 Monaten, Förderung des natürlichen Bodenlebens, dichter Rasen statt Moos und Unkraut, Ideal auch für Rollrasen
+- Einfache Handhabung
 - Hält verschiedenen Wetterbedingungen stand
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

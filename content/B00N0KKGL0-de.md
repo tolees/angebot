@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Ortholite-Einlegesohle mit Verstärkung aus EVA
-- Wasserdichte CLIMAPROTECT-Membran
-- Knöchelstützsystem
 - Schutzband aus abriebfestem Stoff
 - TPU-Rücksohle
+- Wasserdichte CLIMAPROTECT-Membran
+- Knöchelstützsystem
 - für maximale Stabilität
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

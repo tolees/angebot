@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- CE-Zulassung
-- Sehr leicht
 - Einstiegsniveau: Komfortabler Knieschützer mit geschlossenzelligem Schaumpolster
+- Sehr leicht
 - Mit Antirutschsaum versehen
+- CE-Zulassung
 - Perfekter Knieschoner für Einsteiger
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

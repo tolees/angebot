@@ -28,16 +28,16 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mit Schnellverschluss - abschließbar
-- Radstand: max. 126 cm
-- Befestigung der Fahrräder durch Rahmenhalter und Textilspanngurte
-- Für Fahrräder mit Oversize und Y-Rahmen bis Ø8,5 cm geeignet
-- Max. Reifenbreite in der Schiene: bis 2,2 Zoll
 - Mit Abklappmechanismus
+- Mit Schnellverschluss - abschließbar
+- Für Fahrräder mit Oversize und Y-Rahmen bis Ø8,5 cm geeignet
 - Schienenabstand: ca. 19 cm
-- Abklappmechanismus mit Zusatzsicherung ermöglicht in der Regel das Öffnen des Kofferraums auch mit montierten Fahrrädern
-- Zum Transport von 4 Fahrrädern auf der Anhängerkupplung
 - Max. Nutzlast: 60 kg
+- Radstand: max. 126 cm
+- Max. Reifenbreite in der Schiene: bis 2,2 Zoll
+- Befestigung der Fahrräder durch Rahmenhalter und Textilspanngurte
+- Zum Transport von 4 Fahrrädern auf der Anhängerkupplung
+- Abklappmechanismus mit Zusatzsicherung ermöglicht in der Regel das Öffnen des Kofferraums auch mit montierten Fahrrädern
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B01BPNJYJS{{</world>}}

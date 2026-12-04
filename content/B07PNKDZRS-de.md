@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Serienfortsetzung: Direkte Nachfolge-Serie zu Dragonball Z, die die Geschichte nahtlos weiterführt
-- Format: Blu-ray Disc mit hochwertiger Bildqualität für ein optimales Seherlebnis der TV-Serie
 - Originalsprache: Deutsche Synchronisation der beliebten japanischen Anime-Serie für deutschsprachige Fans
-- Bonusmaterial: Enthält einen ausführlichen Episodenguide sowie 2 exklusive Postkarten zum Sammeln
+- Format: Blu-ray Disc mit hochwertiger Bildqualität für ein optimales Seherlebnis der TV-Serie
 - Volumen 4: Vierte Staffelbox der Dragonball Super TV-Serie mit weiteren spannenden Episoden
+- Bonusmaterial: Enthält einen ausführlichen Episodenguide sowie 2 exklusive Postkarten zum Sammeln
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07PNKDZRS{{</world>}}

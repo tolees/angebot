@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Maximale Leistung: Schneidleistung 100kg/mm² bei 180mm
 - TRULOCK-Zugmechanismus: Kontrolliertes Lösen der Gripzange durch innovativen TRULOCK-Zugmechanismus
 - Bedienungsfreundlichkeit: Maschinell bearbeitete und induktionsgehärtete Greifflächen für höchste Stabilität und Haltbarkeit
-- Maximale Leistung: Schneidleistung 100kg/mm² bei 180mm
 - Regulierung: Spannkraft und Backenaufnahme justierbar - komfortabel in der Handhabung und praktikabel im Gebrauch
 - Lieferumfang: 1x Gripzange 250mm
 

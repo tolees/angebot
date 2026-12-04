@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Pflaumenblüte 10369 | Bausatz für Erwachsene pflegeleichte Blumendeko der Botanik Kollektion künstliche Pflanze kreatives Geschenk 327 Teile'
-date: 2026-12-02 12:32:30
+date: 2026-12-03 14:46:39
 image: 'https://m.media-amazon.com/images/I/41czpkZ5xJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B00CALQB1E/?tag=tolees0ca-21'
 descuento: '37.01'
-average: '19.428865131578906'
+average: '19.427098360655695'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

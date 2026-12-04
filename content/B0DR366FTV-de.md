@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Farbe: Dunkelblau
 - Hochwertigen Materialien gefertigt
-- Kinderstiefel aus Leder, mit einer OrthoLite Innensohle und einer Laufsohle aus 100 prozent Gummi
 - Laufsohle: 100% vulkanisiertes Gummi
-- Obbermaterial: 85% Rindsleder 15 % recyceltes PET
+- Kinderstiefel aus Leder, mit einer OrthoLite Innensohle und einer Laufsohle aus 100 prozent Gummi
 - Das klassisch-kräftige Profil des Norte wird von einer griffigen Laufsohle aus Gummi abgerundet
+- Obbermaterial: 85% Rindsleder 15 % recyceltes PET
+- Farbe: Dunkelblau
 - Futter: 72% Stoff (60% recyceltes PET - 40% recycelte Baumwolle) - 18% Schweinsleder - 10% Stoff (84% recyceltes PET - 16% Latex)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

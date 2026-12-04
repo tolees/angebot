@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic NASA Artemis SLS-Schwerlastrakete 42221 | Spielzeug für Jungen & Mädchen ab 9 Jahren 4 Astronauten & Löse-Funktion interaktives MINT Bauset Geschenk 632 Teile'
-date: 2026-12-02 15:37:56
+date: 2026-12-03 19:34:27
 image: 'https://m.media-amazon.com/images/I/41Xtx5fxaDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDRV4H/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '39.710992366412327'
+average: '39.715187969924926'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

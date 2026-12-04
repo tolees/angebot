@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Flughafenlöschfahrzeug 60499 | Spielzeug ab 7 Jahren Jungen & Mädchen Modellbau mit 4 Feuerwehr Minifiguren Einsatzfahrzeug Geschenk 691 Teile'
-date: 2026-12-02 19:35:07
+date: 2026-12-03 23:13:37
 image: 'https://m.media-amazon.com/images/I/51ujabZACVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDXJ98/?tag=tolees0ca-21'
 descuento: '35.72'
-average: '45.336711111111072'
+average: '45.333656387665158'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

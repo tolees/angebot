@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Icons Rennrad 11380 | Bausatz für Erwachsene mit Gummireifen Schaltwerk & Hinterradständer Schreibtisch Deko Geschenk Radsportfans 1015 Teile'
-date: 2026-11-29 08:53:14
+date: 2026-12-04 10:53:30
 image: 'https://m.media-amazon.com/images/I/41R7YLXomBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B01N10IAFG/?tag=tolees0ca-21'
 descuento: '29.59'
-average: '76.142105263157973'
+average: '76.559500000000071'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

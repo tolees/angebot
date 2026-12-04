@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Lionel Messi – Fußballlegende 43015 | Spielzeug ab 12 Jahren für Jungen & Mädchen 3D Figuren Modellbau DIY Kinderzimmer Deko Geschenk für Sportfans 958 Teile'
-date: 2026-12-02 19:31:50
+date: 2026-12-03 23:10:52
 image: 'https://m.media-amazon.com/images/I/41pg8xowOrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FR9KGKYY/?tag=tolees0ca-21'
 descuento: '33.75'
-average: '52.365499999999962'
+average: '52.380731707317032'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

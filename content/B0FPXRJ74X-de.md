@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte 75422 | SMART Brick nicht enthalten Kompatibles Set 2 Tags 2 Minifiguren Geschenk für Jungen & Mädchen ab 8 Jahren 440 Teile'
-date: 2026-11-30 10:55:17
+title: 'LEGO Star Wars 75422 SMART Play: Yoda s Hut and Jedi Training - Compatible Interactive Toy Set incl. 2 SMART Tags and 2 Minifigures - Gift Idea for 8+ Year Old Boys Girls & Adult Fans'
+date: 2026-12-04 11:23:22
 image: 'https://m.media-amazon.com/images/I/51RSciFTglL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0FPXRJ74X-de LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte...'
+slug: 'B0FPXRJ74X-de LEGO Star Wars 75422 SMART Play: Yoda s Hut and Jedi...'
 sku: 'B0FPXRJ74X-de'
 tags: [ '🇩🇪', ]
-actualPrice: 34.99 EUR
+actualPrice: 39.99 EUR
 currency: EUR
-price: 34.99
+price: 39.99
 comparePrice: 69.99 EUR
-prodname: 'LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte 75422 | SMART Brick nicht enthalten Kompatibles Set 2 Tags 2 Minifiguren Geschenk für Jungen & Mädchen ab 8 Jahren 440 Teile'
+prodname: 'LEGO Star Wars 75422 SMART Play: Yoda s Hut and Jedi Training - Compatible Interactive Toy Set incl. 2 SMART Tags and 2 Minifigures - Gift Idea for 8+ Year Old Boys Girls & Adult Fans'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXRJ74X/?tag=tolees0ca-21'
-descuento: '50.01'
-average: '45.234833333333256'
+descuento: '42.86'
+average: '45.065645161290249'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

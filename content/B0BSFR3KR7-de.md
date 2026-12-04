@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Empfohlenes Alter: ab 8 Jahren
 - Spieleranzahl: 2 - 4
 - Spieldauer: ca 30 Minuten
-- Empfohlenes Alter: ab 8 Jahren
 - neue thematische Elemente
 - Spannendes Taktikspiel, leichte Regeln
 

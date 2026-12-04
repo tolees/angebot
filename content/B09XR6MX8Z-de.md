@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Balgzunge hält Schmutz fern
 - Obermaterial aus Schweinsleder und Mesh
-- Schützende Zehenkappe und Vibram TC5+ Gummisohle
 - Wasserdichte Gore-Tex-Membran, außergewöhnliche Atmungsaktivität und wasserdichte Leistung
+- Schützende Zehenkappe und Vibram TC5+ Gummisohle
 - 100 % recycelte Schnürsenkel, Gurtband und Netzfutter
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

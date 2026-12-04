@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Dri-fit-technologie
-- Mesh-einsätze am Rücken
+- Rundhalsausschnitt
 - Perfekte Atmungsaktivität
 - Standard Passform
-- Rundhalsausschnitt
+- Mesh-einsätze am Rücken
+- Dri-fit-technologie
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07WC69MX3{{</world>}}

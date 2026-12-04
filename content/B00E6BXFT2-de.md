@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Der Flexibilität
 - Elastische Bänder: einfach anzubringen.
 - Mit Schlichtheit verbindet
+- Der Flexibilität
 - Mit Gummilaufsohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

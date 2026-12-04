@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Material: Aluminium
 - Grundfarbe: Schwarz
 - Nicht dimmbar
+- Material: Aluminium
 - Technologie: Energiesparlampe
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

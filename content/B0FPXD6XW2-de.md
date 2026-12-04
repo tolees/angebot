@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Icons Ford Model T 11376 | Bausatz für Erwachsene Retro Auto Modellbau Sammler Ausstellungsset mit Stofffaltdach hohen Rädern Geschenk 1060 Teile'
-date: 2026-12-02 15:35:56
+date: 2026-12-03 19:32:57
 image: 'https://m.media-amazon.com/images/I/41LZqAAVMiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXD6XW2/?tag=tolees0ca-21'
 descuento: '36.16'
-average: '88.56214285714286'
+average: '88.190666666666672'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Regular fit
-- Kann groß ausfallen – es wird empfohlen, eine Größe kleiner zu wählen.
 - Waterbased print
+- Kann groß ausfallen – es wird empfohlen, eine Größe kleiner zu wählen.
+- Regular fit
 - Elastic waistband
 
 [🛒 Hier!!]({{< param buyurl >}})

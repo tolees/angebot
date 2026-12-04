@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Enamel
 - Man-made crystal
-- Sterling silver
+- Enamel
 - Black
+- Sterling silver
 - size 60
 
 [🛒 Hier!!]({{< param buyurl >}})

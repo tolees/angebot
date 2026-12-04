@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Viertelreißverschluss
 - Locker geschnitten
+- Viertelreißverschluss
 - Gestricktes Gewebe
 
 [🛒 Hier!!]({{< param buyurl >}})

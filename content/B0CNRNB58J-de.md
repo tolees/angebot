@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - 3,5-13 kg, ab 53 cm
+- Ergonomisch
 - Natürliches Schaukeln
 - 0–2 Jahre 
-- Ergonomisch
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CNRNB58J{{</world>}}

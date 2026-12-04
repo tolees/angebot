@@ -29,12 +29,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - BAuA-Nr. (D) N-112203 Biozidprodukte vorsichtig verwenden. Vor Gebrauch stets Etikett und Produktinformationen lesen.
-- RAUMGRÖSSE: Geeignet für Schlafzimmer, Wohnzimmer und Räume bis ca. 12 m²
 - BIS ZU 50 NÄCHTE: Anwendung bei 8 Stunden Betrieb pro Nacht
 - WIRKSTOFFBASIS: Mit Zitroneneukalyptusöl zur Anwendung gegen Mücken
-- EINFACHE ANWENDUNG: Flasche einschrauben, einstecken und im Raum platzieren
-- ELEKTROVERDAMPFER: Verdampft Wirkstoff kontinuierlich im Raum über die Steckdose
 - GEGEN MÜCKEN: Zur Anwendung gegen Stechmücken und Tigermücken im Innenbereich
+- RAUMGRÖSSE: Geeignet für Schlafzimmer, Wohnzimmer und Räume bis ca. 12 m²
+- ELEKTROVERDAMPFER: Verdampft Wirkstoff kontinuierlich im Raum über die Steckdose
+- EINFACHE ANWENDUNG: Flasche einschrauben, einstecken und im Raum platzieren
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DNTL8S9B{{</world>}}

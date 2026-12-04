@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Tineco Floor ONE i6 Stretch Nass Trockensauger 85 °C Heißluft-Trocknung | 180° Lay-Flat Nasssauger 40 Min Laufzeit Anti-Verhedderung Design 20kPa Saugkraft Beidseitige Kantenreinigung <0 5 cm'
-date: 2026-11-05 01:01:20
+title: 'Tineco Floor ONE i6 Stretch Nass Trockensauger 100 °C Heißluft-Trocknung | 180° Lay-Flat Nasssauger 45 Min Laufzeit Anti-Verhedderung Design 25kPa Saugkraft Beidseitige Kantenreinigung <0 5 cm'
+date: 2026-12-03 15:03:52
 image: 'https://m.media-amazon.com/images/I/31A0peCbWnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0F8QPWPL7-de Tineco Floor ONE i6 Stretch Nass Trockensauger 85 °C...'
+slug: 'B0F8QPWPL7-de Tineco Floor ONE i6 Stretch Nass Trockensauger 100 °C...'
 sku: 'B0F8QPWPL7-de'
 tags: [ '🇩🇪', ]
-actualPrice: 169.0 EUR
+actualPrice: 159.0 EUR
 currency: EUR
-price: 169.0
+price: 159.0
 comparePrice: 249.99 EUR
-prodname: 'Tineco Floor ONE i6 Stretch Nass Trockensauger 85 °C Heißluft-Trocknung | 180° Lay-Flat Nasssauger 40 Min Laufzeit Anti-Verhedderung Design 20kPa Saugkraft Beidseitige Kantenreinigung <0 5 cm'
+prodname: 'Tineco Floor ONE i6 Stretch Nass Trockensauger 100 °C Heißluft-Trocknung | 180° Lay-Flat Nasssauger 45 Min Laufzeit Anti-Verhedderung Design 25kPa Saugkraft Beidseitige Kantenreinigung <0 5 cm'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0F8QPWPL7/?tag=tolees0ca-21'
-descuento: '32.40'
-average: '201.07153846153969'
+descuento: '36.40'
+average: '198.0664285714297'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

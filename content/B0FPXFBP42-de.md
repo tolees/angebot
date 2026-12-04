@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO DUPLO Kreative Sprungschanzen mit kleinen Flitzern 3-in-1-Set 10478 | Spielzeug ab 3 Jahren für Jungen und Mädchen Montessori Lernspielzeug mit 2 Rennwagen Geschenk für Kinder 111 Teile'
-date: 2026-12-02 19:33:09
+date: 2026-12-04 11:27:14
 image: 'https://m.media-amazon.com/images/I/51lZHuwKMxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FPXFBP42-de LEGO DUPLO Kreative Sprungschanzen mit kleinen Flitzern...'
 sku: 'B0FPXFBP42-de'
 tags: [ '🇩🇪', ]
-actualPrice: 49.99 EUR
+actualPrice: 44.99 EUR
 currency: EUR
-price: 49.99
+price: 44.99
 comparePrice: 69.99 EUR
 prodname: 'LEGO DUPLO Kreative Sprungschanzen mit kleinen Flitzern 3-in-1-Set 10478 | Spielzeug ab 3 Jahren für Jungen und Mädchen Montessori Lernspielzeug mit 2 Rennwagen Geschenk für Kinder 111 Teile'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFBP42/?tag=tolees0ca-21'
-descuento: '28.58'
-average: '45.597586206896622'
+descuento: '35.72'
+average: '45.577333333333399'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

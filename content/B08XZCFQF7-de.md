@@ -29,12 +29,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Der Wein hat eine sehr glänzende blassgelbe Farbe mit silbernen Reflexen
-- Der Mund zeichnet sich durch einen sehr frischen und fruchtigen Auftakt mit einer schönen Frische und Noten von Zitrone, Mandarine und weißen Blüten aus
-- Die Nase öffnet sich mit Noten von Zitrusfrüchten und exotischen Früchten
 - Ideal als Aperitif für einen besonderen Anlass, passt aber auch zu Desserts mit Brioche, Keksen und Eis oder zu herzhaften Speisen wie Meeresfrüchten oder gegrilltem Fisch
-- Traditionelle Methode mit einer zweiten Gärung in der Flasche
-- Ausbau auf Latten in Kellern bei 12°C für mindestens 12 Monate
 - Vollständig von Hand gepflückt
+- Ausbau auf Latten in Kellern bei 12°C für mindestens 12 Monate
+- Die Nase öffnet sich mit Noten von Zitrusfrüchten und exotischen Früchten
+- Der Mund zeichnet sich durch einen sehr frischen und fruchtigen Auftakt mit einer schönen Frische und Noten von Zitrone, Mandarine und weißen Blüten aus
+- Traditionelle Methode mit einer zweiten Gärung in der Flasche
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08XZCFQF7{{</world>}}

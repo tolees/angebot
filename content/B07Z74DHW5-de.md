@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Naoko Yamada
 - Deutsch, Japanisch
 - 650
-- Naoko Yamada
 - BRD
 
 [🛒 Hier!!]({{< param buyurl >}})

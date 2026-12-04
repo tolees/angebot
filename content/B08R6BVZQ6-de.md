@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Fleece-Material garantiert ein weiches, warmes Tragegefühl.
-- Mit einem Kordelzug an der Kapuze kannst du den Schutz anpassen.
-- Stoff typ: 80 % Baumwolle/20 % Polyester
-- Vordertasche.
 - Sporttyp: Fußball
+- Fleece-Material garantiert ein weiches, warmes Tragegefühl.
 - Standardpassform für ein relaxtes, unkompliziertes Tragegefühl.
+- Vordertasche.
+- Stoff typ: 80 % Baumwolle/20 % Polyester
+- Mit einem Kordelzug an der Kapuze kannst du den Schutz anpassen.
 - Body: 82 % Baumwolle/18 % Polyester; Kapuzenfutter: 100 % Baumwolle.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Cobb Vanths Speeder 75437 | Spielzeug ab 7 Jahren Jungen & Mädchen inkl. Cobb Vanth & Cad Bane Minifiguren Blaster & Jetpack Geschenk 207 Teile'
-date: 2026-12-02 15:31:51
+date: 2026-12-03 19:32:25
 image: 'https://m.media-amazon.com/images/I/51kUA+Kxs8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCTW4P/?tag=tolees0ca-21'
 descuento: '36.65'
-average: '19.39510204081639'
+average: '19.389798657718185'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

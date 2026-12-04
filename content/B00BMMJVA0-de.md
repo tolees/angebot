@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Absatzhöhe: 3.5 cm
-- Obermaterial: Smooth Leder
 - Sohle: Syhthetik
 - Innenmaterial: Leder
+- Absatzhöhe: 3.5 cm
+- Obermaterial: Smooth Leder
 - Verschluss: Schnürsenkel
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

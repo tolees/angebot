@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Razor Crest 75447 | Spielzeug ab 10 Jahren Jungen & Mädchen The Mandalorian und Grogu Set 4 Minifiguren Grogu Figur Geschenk 930 Teile'
-date: 2026-12-02 11:08:09
+date: 2026-12-04 11:28:24
 image: 'https://m.media-amazon.com/images/I/519LInwCFVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFTQ9S/?tag=tolees0ca-21'
 descuento: '34.00'
-average: '107.02529411764704'
+average: '106.18052631578945'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

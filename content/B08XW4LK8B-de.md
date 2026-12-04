@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - SCHUTZ VOR DEN ELEMENTEN: Verbesserte Reißverschlüsse, stoßfestes Material aus geformtem EVA und PU-Beschichtung an der Frontseite sorgen für extreme Langlebigkeit und Schutz vor den Elementen.
+- OBJEKTIVE SIND SCHNELL ZUR HAND: Neuer seitlicher Zugang als weitere Zugriffsöffnung für schnelle Objektivwechsel.
 - SICHERER ZUGANG ZUM GANZEN RUCKSACK: Einfach den Rucksack abnehmen, hinlegen und den Zugang über die Rückenplatte öffnen! Eine Griffschlaufe erleichtert das Bewegen des Rucksacks in dieser Position.
 - ANPASSBARE STAUFÄCHER: Neu ausgelegte Fachteiler eröffnen Staumöglichkeiten für vielfältige Ausrüstungskombinationen und fotofremdes Zubehör nebst Reisestativ, 10-Zoll-Tablet und 13-Zoll-Laptop.
-- OBJEKTIVE SIND SCHNELL ZUR HAND: Neuer seitlicher Zugang als weitere Zugriffsöffnung für schnelle Objektivwechsel.
 - ALLES GEORDNET: Vorderes Fach mit Ordnungstaschen für Kleinteile, wie Smartphone, Kabel, Notebook usw. Herausnehmbarer gepolsterter Beutel im oberen Teil für Kabel und Ladegeräte.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

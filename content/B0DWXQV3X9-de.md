@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Wilde Tiere: Prächtiges Nashorn mit Vögeln 31171 | Spielzeug ab 9 Jahren für Mädchen und Jungen Tierfigur umbaubar in Nilpferd oder Walross Geschenk für Kinder 780 Teile'
-date: 2026-11-28 19:36:58
+date: 2026-12-03 11:14:22
 image: 'https://m.media-amazon.com/images/I/51C9z08cBSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0DWXQV3X9/?tag=tolees0ca-21'
 descuento: '19.75'
-average: '46.545454545454575'
+average: '46.140833333333362'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

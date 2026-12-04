@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Eine vollständige Liste der kompatiblen Modelle finden Sie in der Produktbeschreibung
 - Die Modellnummer finden Sie auf dem Typenschild Ihres Elektrowerkzeugs
 - Externe Absaugvorrichtung
+- Eine vollständige Liste der kompatiblen Modelle finden Sie in der Produktbeschreibung
 - Bitte prüfen Sie die Kompatibilität mit Ihrem Gerät anhand der Modellnummer (Format: x xxx xxx xxx)
 - Universalschlauchmuffe zum Anschluss von 19-mm-Entstaubungsschläuchen an Bosch Staubsauger
 

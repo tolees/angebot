@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Samtweiche Hände
 - Kälteschutz
+- Samtweiche Hände
 - Wunderwaffe für angegriffene Haut
 - Grosszügige pflege für ihre Lippen
 

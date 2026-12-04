@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Junichi Sato; Kunihiko Ikuhara
-- DVD
-- 1150
 - Deutsch, Japanisch
+- DVD
+- Junichi Sato; Kunihiko Ikuhara
+- 1150
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B087H8WXQ5{{</world>}}

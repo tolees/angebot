@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gestickter Swoosh
 - Bündchen am Knöchel
+- Gestickter Swoosh
 - Seitentaschen
 - Elastische Bund mit Kordelzug
 

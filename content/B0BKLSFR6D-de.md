@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mit Peptiden und Hyaluronsäure: Die Formel mit Peptiden stärkt die Haut für ein glatteres Erscheinungsbild. Hyaluronsäure spendet intensive Feuchtigkeit. Sojabohnen-Extrakt mit LPA wirkt zusätzlich stärkend und pflegend.
-- Auf wissenschaftlicher Basis: Als eine von Dermatologen geprägte Marke beginnt Cliniques Bekenntnis zu Sicherheit mit der Hautpflegewissenschaft. Deshalb entwickeln wir Produkte für alle Hauttypen, Hauttöne und Hautprobleme - Alles für Deine Haut.
 - Reichhaltige Textur: Dichte, luxuriöse Gesichtspflege, ideal für trockene Haut.
 - Nährende Anti-Aging Creme: Reduziert Linien und Falten sichtbar und spendet intensive Feuchtigkeit für jugendlichere Haut.
+- Auf wissenschaftlicher Basis: Als eine von Dermatologen geprägte Marke beginnt Cliniques Bekenntnis zu Sicherheit mit der Hautpflegewissenschaft. Deshalb entwickeln wir Produkte für alle Hauttypen, Hauttöne und Hautprobleme - Alles für Deine Haut.
+- Mit Peptiden und Hyaluronsäure: Die Formel mit Peptiden stärkt die Haut für ein glatteres Erscheinungsbild. Hyaluronsäure spendet intensive Feuchtigkeit. Sojabohnen-Extrakt mit LPA wirkt zusätzlich stärkend und pflegend.
 - Dermatologische Expertise: Allergiegetestet. 100 % parfumfrei. Dermatologisch getestet.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

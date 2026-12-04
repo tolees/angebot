@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'PUMA Unisex Puma Smash v2 L Low-Top Puma White-Puma White-Peacoat-Puma Team Gold 44 EU'
-date: 2026-11-05 03:02:17
+title: 'PUMA Unisex Smash v2 L Sneaker White-White-Peacoat-Team Gold 44 EU | Glattes Leder und bequeme Passform langlebige Gummisohle mit Grip für Stil und Komfort im Alltag'
+date: 2026-12-03 17:01:41
 image: 'https://m.media-amazon.com/images/I/31+bT+eYCwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B08MT177DF-de PUMA Unisex Puma Smash v2 L Low-Top Puma White-Puma White-...'
+slug: 'B08MT177DF-de PUMA Unisex Smash v2 L Sneaker White-White-Peacoat-Team...'
 sku: 'B08MT177DF-de'
 tags: [ '🇩🇪', ]
-actualPrice: 36.76 EUR
+actualPrice: 38.38 EUR
 currency: EUR
-price: 36.76
+price: 38.38
 comparePrice: 54.95 EUR
-prodname: 'PUMA Unisex Puma Smash v2 L Low-Top Puma White-Puma White-Peacoat-Puma Team Gold 44 EU'
+prodname: 'PUMA Unisex Smash v2 L Sneaker White-White-Peacoat-Team Gold 44 EU | Glattes Leder und bequeme Passform langlebige Gummisohle mit Grip für Stil und Komfort im Alltag'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B08MT177DF/?tag=tolees0ca-21'
-descuento: '33.10'
-average: '25.077999999999996'
+descuento: '30.15'
+average: '27.294999999999998'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

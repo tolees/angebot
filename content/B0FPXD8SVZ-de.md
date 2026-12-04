@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft Angriff des Hühnerreiters in der Wüste 21592 | Spielzeug ab 9 Jahren Jungen & Mädchen mit 6 Figuren inkl. Eisengolem & Baby Wolf Deko Gaming-Geschenk 428 Teile'
-date: 2026-12-02 19:33:32
+date: 2026-12-03 23:12:22
 image: 'https://m.media-amazon.com/images/I/51QAUeLm1aL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXD8SVZ/?tag=tolees0ca-21'
 descuento: '36.01'
-average: '16.580454545454547'
+average: '16.554782608695653'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

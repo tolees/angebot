@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- T-shirt mit kurzen Ärmeln
-- Herren T-shirts aus Baumwolle
 - 3er Pack Herren T-shirts in schwarz, blau und weiß mit einem Rundhalsausschnitt
+- Herren T-shirts aus Baumwolle
+- T-shirt mit kurzen Ärmeln
 - gerade geschnittene T-Shirts mit einem Jack&Jones Printlogo auf der Vorder Seite
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

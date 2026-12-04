@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Innenmaterial: Textil
 - Verschluss: Schnüren
+- Innenmaterial: Textil
 - Obermaterial: Synthetik
 - Sohle: Gummi
 

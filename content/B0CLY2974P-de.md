@@ -30,9 +30,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Steuerung der Lüftergeschwindigkeit: Pulsweitenmodulationssteuerung mit Tachometer
 - Maximale Lüfterdrehzahl: 8000 RPM +/- 15%
+- Eingangsspannung: 5V DC über die vierpolige Lüfterleiste des Raspberry Pi 5
 - Maximaler Luftstrom: 2,79 CFM
 - Gehäuse-Material: ABS (Boden, Rahmen, Deckel) und PC (Lüftereinheit)
-- Eingangsspannung: 5V DC über die vierpolige Lüfterleiste des Raspberry Pi 5
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CLY2974P{{</world>}}

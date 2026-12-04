@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Marke: Warner Home
 - Bd Mad Max Fury Road Blu-Ray
+- Marke: Warner Home
 - Produkttyp: Physischer Film
 
 [🛒 Hier!!]({{< param buyurl >}})

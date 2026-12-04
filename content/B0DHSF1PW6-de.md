@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions BWT Alpine F1 Team A524 Rennauto 77248 | Spielzeug ab 10 Jahren Jungen & Mädchen Formel 1 Minifigur zum Sammeln Motorsport Fans F1 Geschenk für Kinder 258 Teile'
-date: 2026-11-29 08:52:01
+date: 2026-12-04 10:54:00
 image: 'https://m.media-amazon.com/images/I/51dlrTW9iTL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0DHSF1PW6/?tag=tolees0ca-21'
 descuento: '38.90'
-average: '17.016136363636484'
+average: '17.004444444444562'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

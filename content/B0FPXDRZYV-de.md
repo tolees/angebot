@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic McLaren MCL39 F1 Rennwagen 42228 | Bausatz für Erwachsene Modellbau mit V6-Motor Differential & DRS-Aktivierung Motorsport Fans Geschenk 1675 Teile'
-date: 2026-12-02 15:38:10
+date: 2026-12-03 19:34:40
 image: 'https://m.media-amazon.com/images/I/41qSyHvIgrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDRZYV/?tag=tolees0ca-21'
 descuento: '39.13'
-average: '150.39680000000047'
+average: '149.9965384615389'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

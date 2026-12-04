@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Friends Lustiger Tag im Wasserpark 42676 | Spielzeug ab 6 Jahren Mädchen & Jungen 2 Minifiguren 4 Tierfiguren und Tierzubehör Kinderzimmer Deko Geschenk 278 Teile'
-date: 2026-12-02 19:35:52
+date: 2026-12-03 23:15:19
 image: 'https://m.media-amazon.com/images/I/51l0YEDapjL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGQ1DK/?tag=tolees0ca-21'
 descuento: '36.68'
-average: '19.514666666666621'
+average: '19.492340425531868'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

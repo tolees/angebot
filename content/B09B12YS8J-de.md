@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Leicht und einfach zu transportieren
 - Hochwertige Materialien für maximale Haltbarkeit
+- Leicht und einfach zu transportieren
 - Vielseitig einsetzbar für Training & Freizeit
 - Ergonomisches Design für besten Komfort
 

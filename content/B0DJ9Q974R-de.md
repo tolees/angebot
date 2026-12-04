@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Reguläre Passform
-- Schnürverschluss
 - Flacher Absatz
+- Schnürverschluss
 - Abgerundete Zehe
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

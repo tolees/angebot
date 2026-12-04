@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Messe deinen Energieverbrauch in Echtzeit
-- Du benötigst WLAN und eine Steckdose am Zählerschrank
 - Kompatibel mit fast allen digitalen Stromzählern
+- Du benötigst WLAN und eine Steckdose am Zählerschrank
+- Verbinde bis zu 10 Geräte von Shelly direkt in der everHome App
+- Messe deinen Energieverbrauch in Echtzeit
+- Integriere deinen netzwerkfähigen Wechselrichter für eine Gesamtübersicht
 - Smarter Stromzählersensor für digitale Stromzähler
 - Plug & Play - Einfache Installation
-- Integriere deinen netzwerkfähigen Wechselrichter für eine Gesamtübersicht
-- Verbinde bis zu 10 Geräte von Shelly direkt in der everHome App
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08M3HR31Z{{</world>}}

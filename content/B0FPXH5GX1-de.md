@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Princess Picknickspaß mit Olaf und Bruni 43287 | Spielzeug ab 7 Jahren Mädchen & Jungen Schneemann Figur mit Picknickdecke & Zubehör DIY Deko Geschenk 478 Teile'
-date: 2026-12-02 19:36:12
+date: 2026-12-03 23:15:28
 image: 'https://m.media-amazon.com/images/I/51k6Ek3PS0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXH5GX1/?tag=tolees0ca-21'
 descuento: '34.03'
-average: '32.606666666666769'
+average: '32.610638297872441'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

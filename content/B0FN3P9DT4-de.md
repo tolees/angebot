@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Steuert die Commandos, schließt euch mit Freunden zusammen und verbannt den Schlickgott und seine Horden
 - Rettet die Welt mit geballter Feuerkraft, Granaten, Spezialfertigkeiten und freaking Katanas
 - Schwingt euch hinters Steuer eures Lieblingsgefährts
-- Steuert die Commandos, schließt euch mit Freunden zusammen und verbannt den Schlickgott und seine Horden
 - Wählt die Klasse, die am besten zu eurem Spielstil passt
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

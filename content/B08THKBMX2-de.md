@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Ein oder zwei Tassen gleichzeitig: Bereiten Sie eine oder zwei Tassen Ihres köstlichen Senseo Kaffees in weniger als einer Minute zu
-- Memo-Funktion: Mit Ihrem individuellen Profil können Sie die Größe Ihres Lieblingskaffee einstellen und speichern
-- Jetzt vom zusätzlichen Senseo Genussvorteil profitieren!
 - Aus 21% recyceltem Plastik: Hergestellt aus 21% recyceltem Plastik bei den Teilen, die nicht mit Lebensmitteln in Kontakt kommen
+- Memo-Funktion: Mit Ihrem individuellen Profil können Sie die Größe Ihres Lieblingskaffee einstellen und speichern
 - Kaffeestärkewahl Plus: Mit der Funktion zur Kaffeestärkewahl kann zwischen einem kleinen, starkem und einem milden, normalen Kaffee sowie einem leckeren Espresso gewählt werden
+- Jetzt vom zusätzlichen Senseo Genussvorteil profitieren!
 - Crema Plus: Das neue und patentierte Senseo Cremasystem garantiert jetzt eine noch bessere feinporige Crema bei jedem Kaffee
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

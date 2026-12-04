@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Mercedes-AMG F1 W15 Rennauto 77244 | Spielzeug ab 10 Jahren Jungen & Mädchen Modellauto zum Sammeln & Bauen Formel 1 Minifigur Geschenk für Kinder 267 Teile'
-date: 2026-11-29 08:50:23
+date: 2026-12-04 10:54:07
 image: 'https://m.media-amazon.com/images/I/51eINFpidEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0DHS9Y433/?tag=tolees0ca-21'
 descuento: '38.90'
-average: '16.561111111111188'
+average: '16.559565217391381'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

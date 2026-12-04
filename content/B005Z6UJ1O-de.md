@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Region: Speyside
+- Farbe: Gold
 - Geruch: Zitrusnoten mit Andeutungen von Karamell und Rosinen
 - Abgang: lang anhaltend mit einer Süße gefolgt von Würze
-- Farbe: Gold
 - Geschmack: süßlich weich mit einem Hauch Malz und Würze
-- Region: Speyside
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B005Z6UJ1O{{</world>}}

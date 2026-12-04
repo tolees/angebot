@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Harry Potter Wichtel 76461 | Spielzeug ab 8 Jahren für Mädchen & Jungen Deko-Figur mit Gilderoy Lockharts Buch & Zauberstab Geschenk 320 Teile'
-date: 2026-12-02 19:35:39
+date: 2026-12-03 23:15:06
 image: 'https://m.media-amazon.com/images/I/51gWT+CBBmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGPT4J/?tag=tolees0ca-21'
 descuento: '40.01'
-average: '19.461543624161433'
+average: '19.451733333333689'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

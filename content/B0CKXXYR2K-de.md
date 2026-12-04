@@ -28,15 +28,15 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Traxion Außensohle
-- Obermaterial aus Wildleder
-- Gewicht: 540 g (Größe 42 2/3)
-- Sprengung: 10 mm (Rückfußhöhe: 25 mm / Vorfußhöhe: 15 mm)
-- COLD.RDY und wasserabweisendes Finish
-- Besteht zu mindestens 20 % aus recycelten und erneuerbaren Materialien
 - Reguläre Passform
+- Sprengung: 10 mm (Rückfußhöhe: 25 mm / Vorfußhöhe: 15 mm)
+- Gewicht: 540 g (Größe 42 2/3)
+- Obermaterial aus Wildleder
 - PrimaLoft Isolation
+- Besteht zu mindestens 20 % aus recycelten und erneuerbaren Materialien
 - Textilfutter
+- COLD.RDY und wasserabweisendes Finish
+- Traxion Außensohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CKXXYR2K{{</world>}}

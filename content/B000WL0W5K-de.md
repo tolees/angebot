@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Nachfüllbar
-- Kein Spitzen erforderlich
 - Wasserlöslich
-- Druckstift mit bequemer Einhandbedienung
+- Kein Spitzen erforderlich
+- Nachfüllbar
 - Mine nach Gebrauch zum Schutz einschiebbar
+- Druckstift mit bequemer Einhandbedienung
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B000WL0W5K{{</world>}}

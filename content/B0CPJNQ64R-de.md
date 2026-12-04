@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 2 Vordertaschen und 1 Innentasche
 - Bauschiger Mantel
 - 2-Wege-Reißverschluss
+- 2 Vordertaschen und 1 Innentasche
 - Einstellbarer Saum
 - Innenbündchen
 

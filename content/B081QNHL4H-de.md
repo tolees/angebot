@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Hohe Qualität
 - Passform im California-Style
 - Einlegesohle aus SoftFoam+: Sockenähnliche Einlegesohle für flexible Passform und dauerhaften Tragekomfort
-- Hohe Qualität
 - Obermaterial aus Leder und Kunstleder
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Sohle: Gummi
 - Obermaterial: Synthetik
 - Absatzform: Flach
-- Sohle: Gummi
 - Verschluss: Schnürung
 - Innenmaterial: Textil
 

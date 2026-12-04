@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - für Montage in der Mitte (hinter dem Tretlagergehäuse)
-- Aluminium
 - mit Sicherheitsfuß
 - stufenlos verstellbar
+- Aluminium
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07JBC5BGG{{</world>}}

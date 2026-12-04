@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Ab sofort können Sie mit dem Tristar Crêpe Maker die besten Pfannkuchen und Crêpes gemeinsam am Tisch backen
-- Sehr praktisches Design mit integrierten Handgriffen, rutschfesten Füßen und Kabelaufwicklung
 - Die hochwertige Backplatte hat 30 Zentimeter Durchmesser.
+- Sehr praktisches Design mit integrierten Handgriffen, rutschfesten Füßen und Kabelaufwicklung
 - Dank Antihaftbeschichtung leicht zu reinigen
 - Dank der Antihaftbeschichtung bleiben die Pfannkuchen und Crêpes nicht an den Platten haften.
 

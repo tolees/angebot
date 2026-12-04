@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Schnelle Einrichtung dank Wi-Fi Protected Setup (WPS)
-- Eine integrierte Firewall schützt vor Angriffen über das Internet
-- Durch die kleine Größe können Sie es überallhin mitnehmen
-- Mit integriertem SIM-Kartensteckplatz
 - Bis zu 5 Stunden Batteriedauer. Betriebstemperatur: 0 bis 40 °C
+- Mit integriertem SIM-Kartensteckplatz
+- Durch die kleine Größe können Sie es überallhin mitnehmen
+- Eine integrierte Firewall schützt vor Angriffen über das Internet
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00OVJDCQ0{{</world>}}

@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hinten etwas kürzerer geschnitten
-- Bündchen und Saum gerippt
-- Besteht zu mindestens 70 % aus recycelten und erneuerbaren Materialien
-- Kapuze mit weitenregulierbarem Kordelzug
-- Regulär geschnitten
-- Kängurutasche
 - 55 % Baumwolle / 36 % Polyester (recycelt) / 9 % Viskose
+- Kängurutasche
+- Bündchen und Saum gerippt
+- Kapuze mit weitenregulierbarem Kordelzug
+- Hinten etwas kürzerer geschnitten
+- Regulär geschnitten
+- Besteht zu mindestens 70 % aus recycelten und erneuerbaren Materialien
 - Überschnittene Schultern
 
 [🛒 Hier!!]({{< param buyurl >}})

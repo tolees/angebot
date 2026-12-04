@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Einfach zu allem passt
 - Das Leder-Obermaterial überzeugt mit einem zeitlosen Design
+- Einfach zu allem passt
 - Die EVA-Zwischensohle bietet leichte Dämpfung bei jedem Schritt
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

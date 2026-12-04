@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft Blasser Garten 21586 | Spielzeug ab 7 Jahren Jungen & Mädchen Minecraft Figuren & Biom Mottenmann Creeper Skelett & Knarz Geschenk 243 Teile'
-date: 2026-12-02 19:34:40
+date: 2026-12-03 23:13:29
 image: 'https://m.media-amazon.com/images/I/51MSrcWWxeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDQ7YP/?tag=tolees0ca-21'
 descuento: '35.02'
-average: '12.779166666667001'
+average: '12.782054794520878'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

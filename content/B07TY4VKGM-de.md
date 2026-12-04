@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mit Kamilleextrakt und Kamilleduft
-- Reinigt sanft
 - Hautverträglichkeit dermatologisch bestätigt
+- Reinigt sanft
+- Mit Kamilleextrakt und Kamilleduft
 - Keine Tränen mehr Formulierung
 - 1 x 750 ml Penaten Bad mit Kamille
 

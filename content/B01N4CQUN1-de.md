@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Sechskant-Ausführung mit Haltemagnet
+- gefertigt aus Chrom-Vanadium-Stahl
 - Länge: 100 mm
 - Abtriebsprofil: Sechskant
 - 6,3 mm (1/4") Bohrmaschinenschaft
-- Sechskant-Ausführung mit Haltemagnet
-- gefertigt aus Chrom-Vanadium-Stahl
 - Schlüsselweite: 7 mm
 
 [🛒 Hier!!]({{< param buyurl >}})

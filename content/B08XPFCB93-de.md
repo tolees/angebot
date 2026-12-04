@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- PUMA Cat Logo als Thermodruck auf der Vorderseite
-- Rundhalsausschnitt
 - Mesh-Bündchen in Kontrastfarbe
-- Normale Passform
+- Rundhalsausschnitt
 - dryCELL: Technologie von PUMA zum Transport der Feuchtigkeit nach außen für trockenen Tragekomfort
+- Normale Passform
+- PUMA Cat Logo als Thermodruck auf der Vorderseite
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08XPFCB93{{</world>}}

@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Funktionen: Vorwärts / rückwärts / links / rechts / Stopp
-- Perfekt nachgebildete Details, detaillierter Innenraum, hochwertige Verarbeitung
 - Offiziell lizenziert
-- Bis zu 1 Stunde Fahrzeit bei ca. 11 Km/h
+- Perfekt nachgebildete Details, detaillierter Innenraum, hochwertige Verarbeitung
+- Funktionen: Vorwärts / rückwärts / links / rechts / Stopp
 - LED Licht
+- Bis zu 1 Stunde Fahrzeit bei ca. 11 Km/h
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07YBDJDSD{{</world>}}

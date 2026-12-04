@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Mit natürlichen ätherischen Ölen aus Cabreuva, Rosmarin & Pinus-Arten
+- Sanfte Pflege
 - Rezeptur ohne Mikroplastik
 - Milde Reinigung
 - Entspannung der Muskeln Dank wertvollem Extrakt der Arnika
-- Sanfte Pflege
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BGWXP2C8{{</world>}}

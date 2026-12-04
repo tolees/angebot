@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Verantwortungsvolle Inhaltsstoffe
-- Energiebooster im Alltag
 - Langlebig
+- Energiebooster im Alltag
 - Bringt Ihnen einen zusätzlichen Komfort
 
 [🛒 Hier!!]({{< param buyurl >}})

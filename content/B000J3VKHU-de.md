@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Facettiertes 50-ml-Tintenflacon mit bequemem Schraubverschluss
-- Hohe Qualität für ein erstklassiges Schreibergebnis
 - Mysterious Blue – direkt aus der bodenlosen Tiefe Ihrer Fantasie
-- Tinte für kräftige Farben
+- Hohe Qualität für ein erstklassiges Schreibergebnis
+- Facettiertes 50-ml-Tintenflacon mit bequemem Schraubverschluss
 - Mit allen Waterman Füllfederhaltern kompatibel
+- Tinte für kräftige Farben
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B000J3VKHU{{</world>}}

@@ -30,12 +30,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Ein story-basiertes, immersives Krimi-Spielerlebnis mit Twist: Einmal Ganove sein
 - Kooperativ Entscheidungen treffen und den weiteren Verlauf der Geschichte beeinflussen
-- Ein weiterer Titel der Brettspiel-Reihe Masters of Crime
 - Den Fall im karibischen Paradies lösen, um das eigene Drogenkartell zu schützen
+- Interaktive Website, Google und digitale Features nutzen, um den Fall zu lösen
+- Gemeinsam Beweise sichten, Rätsel lösen und Orte erkunden
 - Für 1-6 Spielerinnen und Spieler ab 14 Jahren
 - Exklusiv nur bei Amazon erhältlich
-- Gemeinsam Beweise sichten, Rätsel lösen und Orte erkunden
-- Interaktive Website, Google und digitale Features nutzen, um den Fall zu lösen
+- Ein weiterer Titel der Brettspiel-Reihe Masters of Crime
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CGDWH5S8{{</world>}}

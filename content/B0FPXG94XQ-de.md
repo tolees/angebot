@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO DUPLO Bluey: Pizza-Schwestern mit Muffin und Bluey 10469 | Spielzeug ab 2 Jahren für Jungen & Mädchen Montessori Set mit Auto 2 Figuren Baum und Schaukel Kinder Geschenk 44 Teile'
-date: 2026-12-02 11:08:23
+date: 2026-12-04 11:28:43
 image: 'https://m.media-amazon.com/images/I/51gXtD5s2EL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXG94XQ/?tag=tolees0ca-21'
 descuento: '32.51'
-average: '25.521935483871051'
+average: '25.610909090909171'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

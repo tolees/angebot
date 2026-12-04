@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO DREAMZzz 2in1 Dino-Düsenflieger 71514 | Spielzeug ab 9 Jahren Jungen & Mädchen in Stegosaurus verwandelbar 4 Minifiguren 2 Schatz-Kreaturen Geschenk 1007 Teile'
-date: 2026-12-02 15:38:54
+date: 2026-12-03 19:35:31
 image: 'https://m.media-amazon.com/images/I/51yxzUgmb0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

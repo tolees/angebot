@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Marke Beauty-Produkte
 - Maske produkte
+- Marke Beauty-Produkte
 - Marke CLINIQUE
 
 [🛒 Hier!!]({{< param buyurl >}})

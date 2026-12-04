@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Alle Aculon T02 sind absolut frei von Blei und Arsen (ECO Glas)
-- Mehrschichtenvergütung für hellere Bilder
-- Stylisch, kompaktes Design
 - Nikon Optik
+- Alle Aculon T02 sind absolut frei von Blei und Arsen (ECO Glas)
+- Stylisch, kompaktes Design
+- Mehrschichtenvergütung für hellere Bilder
 - Geringes Gewicht und einfach zu bedienen
 
 [🛒 Hier!!]({{< param buyurl >}})

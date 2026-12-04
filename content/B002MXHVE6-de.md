@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Packung die Größe: 13.1 L x 15.4 H x 14.6 W cm
-- Enthaltene Komponenten: Leuchtmittel enthalten
 - Wattage: 40.0
+- Enthaltene Komponenten: Leuchtmittel enthalten
 - Voltage: 230.0
 - Material: Metall
 

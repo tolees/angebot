@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Sohle: Gummi
+- Verschluss: Bungee
 - Obermaterial: Wildleder
 - Absatzhöhe: 1.5 cm
 - Innenmaterial: Leder
-- Sohle: Gummi
-- Verschluss: Bungee
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B003WQAH9S{{</world>}}

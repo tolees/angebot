@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Weite Passform
 - Reißverschlusstaschen
-- Kordelzug im Bund
 - Fleece-Material
+- Kordelzug im Bund
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08R3T4FWG{{</world>}}

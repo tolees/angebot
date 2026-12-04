@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago Jays Transformationsflitzer 71856 | Spielzeug ab 8 Jahren Jungen & Mädchen Ninja Truck 5 Minifiguren ink. Kai & Nya Shuriken & Schwerter Geschenk 387 Teile'
-date: 2026-12-02 15:37:21
+date: 2026-12-03 19:33:48
 image: 'https://m.media-amazon.com/images/I/517bKT0kNfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDLC39/?tag=tolees0ca-21'
 descuento: '34.03'
-average: '32.484878048780466'
+average: '32.48966183574877'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

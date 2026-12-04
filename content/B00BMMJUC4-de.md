@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Verschluss: Schnürsenkel
-- Sohle: Synthetik
-- Innenmaterial: Leder
 - Obermaterial: Smooth Leder
+- Verschluss: Schnürsenkel
+- Innenmaterial: Leder
+- Sohle: Synthetik
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00BMMJUC4{{</world>}}

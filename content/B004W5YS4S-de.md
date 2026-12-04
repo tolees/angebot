@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Einwegmodell
-- Schnell trocknende, weich-fließende Liquid Gel-Tinte
 - Schlankes Gehäuse mit Kappe
-- Metallspitze mit 0,35mm Strich
+- Einwegmodell
 - Gummierte Griffzone für optimalen Halt
+- Schnell trocknende, weich-fließende Liquid Gel-Tinte
+- Metallspitze mit 0,35mm Strich
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B004W5YS4S{{</world>}}

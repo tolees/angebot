@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Legendäres Piratenschiff 31387 | Spielzeug ab 9 Jahren Jungen & Mädchen Modellbau mit 2 Bauoptionen: Burg oder 2 Zwillingsboote Deko Geschenk 1074 Teile'
-date: 2026-12-02 19:34:53
+date: 2026-12-03 23:14:28
 image: 'https://m.media-amazon.com/images/I/51BYp8OkAhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGBPR6/?tag=tolees0ca-21'
 descuento: '35.00'
-average: '65.068717948717975'
+average: '65.064878048780514'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

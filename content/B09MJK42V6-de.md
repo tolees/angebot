@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Lang anhaltend
 - Ideale Produkte
+- Lang anhaltend
 - Einfache Bedienung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

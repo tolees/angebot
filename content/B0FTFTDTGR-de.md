@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Lionel Messi – Torjubel 43018 | Spielzeug ab 14 Jahren für Jugendliche DIY Deko 3D DIY Wandbild Set Teenager Fußball Geschenk für Sportfans 1427 Teile'
-date: 2026-12-02 15:29:40
+date: 2026-12-03 19:27:19
 image: 'https://m.media-amazon.com/images/I/51r8vFsu1fL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FTFTDTGR/?tag=tolees0ca-21'
 descuento: '47.22'
-average: '110.49692307692345'
+average: '110.32836956521777'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

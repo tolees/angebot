@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hält verschiedenen Wetterbedingungen stand
 - Geeignet für verschiedene Sportarten und Aktivitäten
+- Hält verschiedenen Wetterbedingungen stand
 - Redmi Buds 6 Active - Black
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

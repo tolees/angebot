@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sehr hohe Kompabilität (Auto, Handy, TV, Laptop, MP3, Tablet, Kopfhörer, ) dank allerneustem Bluetooth 5.2 Standard
-- 20 Akkulaufzeit für nahezu unbegrenzten Hörgenuss
 - Lieferumfang: Oehlbach BTR Innovation, 5.2 Y-Cinch auf 3,5 mm Klinken-Kabel, 2x 3,5 mm Klinke auf 3,5 mm Klinken-Kabel, USB-C auf USB-A Kabel, Bedienungsanleitung
+- 20 Akkulaufzeit für nahezu unbegrenzten Hörgenuss
+- Sehr hohe Kompabilität (Auto, Handy, TV, Laptop, MP3, Tablet, Kopfhörer, ) dank allerneustem Bluetooth 5.2 Standard
 - Herausragendes Klangbild in aptX Qualität dank hochwertigem Qualcomm QCC3040-Hauptchip
 - Von Oehlbach entwickeltes OLED Display für komfortable Bedienung
 

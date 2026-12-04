@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Schnelltrocknend
-- atmungsaktiv
 - Wasserdicht
 - 2-lagige Stoffkonstruktion
+- atmungsaktiv
 - winddicht
 
 [🛒 Hier!!]({{< param buyurl >}})

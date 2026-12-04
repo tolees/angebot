@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Leder: Smooth Leather
-- FlexibleFlexible
 - Verschluss: Thermoplastisches Polyurethan
+- FlexibleFlexible
+- Leder: Smooth Leather
 - 14.0157480172 inches
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,14 +28,14 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Regulär geschnitten
+- Zwischensohlen-Sprengung: 10 mm (Ferse: 32 mm / Vorfuß: 22 mm)
 - Schnürsenkel
-- LIGHTMOTION EVA-Zwischensohle
+- Regulär geschnitten
 - OrthoLite Einlegesohle und GORE-TEX Membran
+- Gewicht: 440 Gramm (Größe UK 8,5)
+- LIGHTMOTION EVA-Zwischensohle
 - Obermaterial aus Ripstop mit Overlays
 - Außensohle aus Continental Gummi
-- Gewicht: 440 Gramm (Größe UK 8,5)
-- Zwischensohlen-Sprengung: 10 mm (Ferse: 32 mm / Vorfuß: 22 mm)
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DHVWJ2F1{{</world>}}

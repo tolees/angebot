@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Geeignet für schwaches oder stumpfes Haar
-- Schützt schuppen
 - Multifunktionales abschlu-shampoo
+- Schützt schuppen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08SMH2DST{{</world>}}

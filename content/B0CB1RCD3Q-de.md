@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Zwischensohle in vulkanisierter Optik
-- Textilfutter
 - Obermaterial aus Synthetik-Nubuk
+- Textilfutter
 - Reguläre Passform
 - Schnürsenkel
 

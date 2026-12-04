@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Disney, Fan-Merch, Filme, Halloween, Horror, Jack Skellington
-- Das perfekte Merch für dein Zuhause!
-- Funko Pop! mit folgenden Eigenschaften:
 - Sammelfigur | Fan & Funmerch | Muster: Uni
+- Funko Pop! mit folgenden Eigenschaften:
+- Das perfekte Merch für dein Zuhause!
 - Größe: Onesize || Material: langlebig
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

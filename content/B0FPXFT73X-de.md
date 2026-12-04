@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions McLaren MasterCard F1 Team Lando Norris Helm - Fanartikel - Modellbau mit Minifigur zum Sammeln - Geschenk für Jungen ab 14 Jahren & Erwachsene Motorsportfans - 43023'
-date: 2026-12-02 15:37:28
+date: 2026-12-03 19:33:54
 image: 'https://m.media-amazon.com/images/I/41vV+toxfML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFT73X/?tag=tolees0ca-21'
 descuento: '34.45'
-average: '59.510937500000061'
+average: '59.502923076923139'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

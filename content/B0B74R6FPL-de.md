@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Kindersicherung: Wenn diese Funktion aktiviert ist, müssen Sie das Gerät ausschalten oder den Schalter viermal hintereinander drücken, um die Kindersicherung zudeaktivieren. Dadurch wird verhindert, dass Kinder den Schalter versehentlich betätigen.
 - Ultra-Mini-Größe: Unser Designer hat die Größe auf 4,4 x 4,4cm reduziert. Somit passen die Smart-Steckdosen nebeneinander in die Steckdosenleisten. Die Platzoptimierung bringt mehr Komfort in Ihr Leben.
-- Überwachung des Energieverbrauchs: Während der Nutzung des Smart Plugs können Sie auch den Stromverbrauch berechnen und Ihre Stromrechnung über die Smart Life App schätzen.
 - APP-Steuerung: Steuern Sie die Beleuchtung in Ihrem Haus aus der Ferne und stellen Sie regelmäßige Zeitpläne für Fernseher, Kaffeemaschine, Luftbefeuchter usw. ein. "Smart Home" macht nicht nur Spaß, es ist auch nützlich.
+- Überwachung des Energieverbrauchs: Während der Nutzung des Smart Plugs können Sie auch den Stromverbrauch berechnen und Ihre Stromrechnung über die Smart Life App schätzen.
+- Kindersicherung: Wenn diese Funktion aktiviert ist, müssen Sie das Gerät ausschalten oder den Schalter viermal hintereinander drücken, um die Kindersicherung zudeaktivieren. Dadurch wird verhindert, dass Kinder den Schalter versehentlich betätigen.
 - Sprachsteuerung: Der WLAN Steckdose ist kompatibel mit Alexa, Google Assistant & SmartThings. Bedienen Sie Ihr Gerät mit einem einfachen Sprachbefehl: "Alexa, schalte das Licht ein".
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

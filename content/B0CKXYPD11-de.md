@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schnürsenkel
 - Reguläre Passform
 - Verstärkter Zehenbereich
 - Textilfutter
+- Schnürsenkel
 - Obermaterial aus Leder
 
 [🛒 Hier!!]({{< param buyurl >}})

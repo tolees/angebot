@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Princess Arielles Königliches Hochzeitsboot 43299 | Spielzeug ab 6 Jahren Mädchen & Jungen 7 Figuren inkl. Arielle und Vanessa Zimmerdeko Geschenk für Kinder 519 Teile'
-date: 2026-12-02 11:04:53
+date: 2026-12-04 11:23:52
 image: 'https://m.media-amazon.com/images/I/51av-5ddn3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FQP5WHSC/?tag=tolees0ca-21'
 descuento: '32.88'
-average: '46.566428571428595'
+average: '46.585227272727302'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

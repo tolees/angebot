@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Eingrifftaschen mit breiter Paspel – Druckknopfverschluss
-- Hoher Kragen, gerippter Innenkragen – Druckknöpfe
 - Lange Ärmel, verstellbarer Riegel – Knöpfe
 - Verdeckte Brusttasche – seitlicher Eingriff
+- Eingrifftaschen mit breiter Paspel – Druckknopfverschluss
+- Hoher Kragen, gerippter Innenkragen – Druckknöpfe
 - Gefüttert, Innentasche, Hängeschlaufe
 
 [🛒 Hier!!]({{< param buyurl >}})

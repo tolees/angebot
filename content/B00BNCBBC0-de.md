@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Doppeltes LED-Licht zum Anklippen
 - Geeignet für Notenständer, Rednerpulte und DJ-Kabinen
+- Passend für k&m 10065 und 10062 Notenständer
 - Kommt mit verstellbarem Schultergurt.
 - Platz für ein Namensschild vorhanden.
-- Doppeltes LED-Licht zum Anklippen
-- Passend für k&m 10065 und 10062 Notenständer
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00BNCBBC0{{</world>}}

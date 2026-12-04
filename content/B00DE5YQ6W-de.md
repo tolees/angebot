@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- ZUCKERFREI: Auch ohne Zucker immer ein Genuss
 - UNWIDERSTEHLICH: Coppenrath Zuckerfrei Wiener Sandringe sind goldgelbe Spritzgebäckringe mit einer mürben, feinsandigen Krume
+- ZUCKERFREI: Auch ohne Zucker immer ein Genuss
 - EINE SUPER KOMBINATION: Passt hervorragend zu Kaffee und Tee
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Synthetikfutter
-- Obermaterial aus Synthetikleder
-- Reguläre Passform
 - Schnürsenkel
+- Synthetikfutter
+- Reguläre Passform
+- Obermaterial aus Synthetikleder
 - Gummi-Cupsohle
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - 100 % Polyester (recycelt)
-- Einheitsgröße
 - Mittelstark vorgeformter Schirm
+- Einheitsgröße
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CZCGZ8LP{{</world>}}

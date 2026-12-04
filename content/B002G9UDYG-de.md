@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Rib knit
 - Carhartt label on front
 - Fold-up cuff
-- Rib knit
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B002G9UDYG{{</world>}}

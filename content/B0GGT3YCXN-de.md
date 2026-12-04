@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ideas La Catrina 21372 | Bausatz für Erwachsene Modellbau mit Skelett Figur künstlichen Blumen & Monarchfalter Schmetterling Geschenk 1212 Teile'
-date: 2026-12-02 15:30:23
+date: 2026-12-03 19:27:58
 image: 'https://m.media-amazon.com/images/I/41iqVxlkcFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGT3YCXN/?tag=tolees0ca-21'
 descuento: '33.36'
-average: '79.92117647058825'
+average: '79.925263157894747'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

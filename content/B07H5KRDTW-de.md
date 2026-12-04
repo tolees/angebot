@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 2-fach Teleskopauszug
 - Bitte prüfen Sie die Kompatibilität dieses Zubehörs mit Ihrem Bosch Großgerät auf der Bosch Homepage
-- Farbe: Edelstahl
+- 2-fach Teleskopauszug
 - Zubehör für Backöfen
+- Farbe: Edelstahl
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07H5KRDTW{{</world>}}

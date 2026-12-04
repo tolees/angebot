@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Textilfutter
-- Obermaterial aus beschichtetem Leder
-- Vulkanisierte Gummiaußensohle
-- Dämpfende Zwischensohle
 - Reguläre Passform
+- Dämpfende Zwischensohle
+- Vulkanisierte Gummiaußensohle
+- Obermaterial aus beschichtetem Leder
+- Textilfutter
 - Schnürsenkel
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

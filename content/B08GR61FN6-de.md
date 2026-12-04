@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- 1000 Teile Puzzle
+- Spieleranzahl: ab 1 Spieler
+- Empfohlenes Alter: ab 12 Jahren
 - Puzzlemaße: 69,3 x 49,3 cm
 - SCHMIDT SPIELE Premium-Puzzles – mit Qualität, die Sie greifen können
-- Empfohlenes Alter: ab 12 Jahren
-- Spieleranzahl: ab 1 Spieler
-- 1000 Teile Puzzle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08GR61FN6{{</world>}}

@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Absatzform:Flach
 - Obermaterial: Leder
 - Verschluss:Schnüren
-- Innermaterial:Synthetic
 - Sohle:Gummi
-- Absatzform:Flach
+- Innermaterial:Synthetic
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07P2MYW26{{</world>}}

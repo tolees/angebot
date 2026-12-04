@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Lieferumfang: 12 St.
 - sehr schnell trocknende Gel-Tinte, daher ideal für Vielschreiber und Linkshänder
-- Pentel RECYCOLOGY Produkt, d. h. gefertigt aus mind. 50% recycelten Materialien
 - Schreibfarbe: grün, ausgestattet mit einer Metallspitze mit 0, 35 mm Strichstärke und nachfüllbar mit Pentel-Mine LR7
+- Pentel RECYCOLOGY Produkt, d. h. gefertigt aus mind. 50% recycelten Materialien
 - Pentel EnerGel Gel-Tintenroller überzeugen mit ihrem weichen Schreibgefühl, als würde der Stift über das Papier gleiten
 
 [🛒 Hier!!]({{< param buyurl >}})

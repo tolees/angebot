@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- lining: textil
 - heel type: flach
+- lining: textil
 - outer material: leder
 - closure: schnürsenkel
 

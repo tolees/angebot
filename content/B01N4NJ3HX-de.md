@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Icons Der Herr der Ringe: Saurons Helm 11373 | Bausatz für Erwachsene Modellbau zum Ausstellen inkl. dem Einen Ring & Sammler Minifigur Geschenk für Filmfans 538 Teile'
-date: 2026-12-02 19:32:04
+date: 2026-12-03 23:11:13
 image: 'https://m.media-amazon.com/images/I/41SMcQkyUPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B01N4NJ3HX/?tag=tolees0ca-21'
 descuento: '37.74'
-average: '49.306202531645539'
+average: '49.27349999999997'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

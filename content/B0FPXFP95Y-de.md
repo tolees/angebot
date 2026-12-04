@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Architecture New York City – The Big Apple 21066 | Bausatz für Erwachsene Miniatur Bauset 3D Regal Deko mit Wahrzeichen inkl. Empire State Building Geschenkidee 1465 Teile'
-date: 2026-12-02 15:36:57
+date: 2026-12-03 19:33:32
 image: 'https://m.media-amazon.com/images/I/51VEQgspKaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFP95Y/?tag=tolees0ca-21'
 descuento: '33.57'
-average: '93.403043478261'
+average: '93.394255319149053'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

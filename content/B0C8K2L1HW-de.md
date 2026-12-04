@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Better Outsoles,Natural Sustainable Innovation
-- Farbe: Dunkelgrau
 - Sohle: 51% recyceltes EVA - 49% EVA
+- Farbe: Dunkelgrau
 - Obermaterial: 63 % Textil (67 % Tencel - 29 % recyceltes PET - 4 % PU) 37 % Rindsleder
 
 [🛒 Hier!!]({{< param buyurl >}})

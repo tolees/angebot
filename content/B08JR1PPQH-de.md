@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Auslaufsicheres Mundstück mit aufsteckbarer Schutzkappe
-- Geschmacksneutral, sehr hygienisch und einfach zu reinigen
-- Große Öffnung für bequemes Befüllen und Säubern
 - 2 Liter Volumen
+- Geschmacksneutral, sehr hygienisch und einfach zu reinigen
+- Auslaufsicheres Mundstück mit aufsteckbarer Schutzkappe
+- Große Öffnung für bequemes Befüllen und Säubern
 - Grunge-Guard Beschichtung unterbindet die Ansiedlung von Bakterien im Trinksystem
 
 [🛒 Hier!!]({{< param buyurl >}})

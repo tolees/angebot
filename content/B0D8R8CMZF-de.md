@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gute Qualität
 - Langlebig
+- Gute Qualität
 - Frische Lebensmittel
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

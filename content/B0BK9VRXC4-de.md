@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Gummilaufsohle
+- Zwischensohle aus Gummi
 - Synthetisches Obermaterial
 - Mittelhoher Schaft
-- Zwischensohle aus Gummi
 - Einlegesohle aus softfoam
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

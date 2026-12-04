@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Innenmaterial: Leather
 - Sohle: Rubber
 - Obermaterial: Smooth Leather
-- Innenmaterial: Leather
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B01GWX27WM{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Nike Herren Court Vision Lo Nn Gymnastikschuh Black/White-Black 38.5 EU'
-date: 2026-11-04 19:57:58
+date: 2026-12-03 09:02:41
 image: 'https://m.media-amazon.com/images/I/31IxO3tOPOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B098PB4JV5/?tag=tolees0ca-21'
 descuento: '31.30'
-average: '52.205'
+average: '53.12'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
