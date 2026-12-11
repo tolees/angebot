@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schmaler deckel - weniger plastik
 - Bewahrt die feuchtigkeit der haut
-- 98 prozent biologisch abbaubare inhaltsstoffe
-- Rezeptur ohne mikroplastik
 - Kornblume und malve
+- Rezeptur ohne mikroplastik
+- 98 prozent biologisch abbaubare inhaltsstoffe
+- Schmaler deckel - weniger plastik
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CN4YS3PT{{</world>}}

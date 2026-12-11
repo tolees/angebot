@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Hersteller: Zyxel
+- Marke: Zyxel
+- Hersteller-Artikelnummer: XMG-108HP-EU0101F
 - Gefahrgutversand: Nein
 - Produktname für Otto: Zyxel Zyxel XMG-108 8 Port 10/2,5G MultiGig PoE++ XMG-108HP-EU0
-- Hersteller-Artikelnummer: XMG-108HP-EU0101F
-- Marke: Zyxel
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CLGXFV62{{</world>}}

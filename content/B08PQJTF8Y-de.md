@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Angenehmes Material
-- Bequem
-- Elastischer Bund
 - 3er-Pack
+- Angenehmes Material
+- Elastischer Bund
+- Bequem
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08PQJTF8Y{{</world>}}

@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Eternal Hails
-- Produkttyp: Abis Music
 - Marke: Peaceville
+- Produkttyp: Abis Music
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B093MTX8M5{{</world>}}

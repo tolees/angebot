@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Clinique
-- Hergestellt im Vereinigten Staaten
 - Extra gentle - Cleansing foam
+- Hergestellt im Vereinigten Staaten
+- Clinique
 - Reinigungsschaum
 
 [🛒 Hier!!]({{< param buyurl >}})

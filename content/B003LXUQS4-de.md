@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Material : Klinge aus rostfreiem Edelstahl
 - Verpackungsinhalt: 1
+- Material : Klinge aus rostfreiem Edelstahl
 - Farbe : Schwarz
 - Garantie : 1 Monat
 

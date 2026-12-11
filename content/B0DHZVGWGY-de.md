@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Reguläre Passform
-- Textilfutter
-- Schnürsenkel
-- Obermaterial aus Textil
 - Gummiaußensohle
+- Obermaterial aus Textil
+- Textilfutter
 - Cloudfoam Zwischensohle
+- Reguläre Passform
+- Schnürsenkel
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DHZVGWGY{{</world>}}

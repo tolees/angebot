@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'GASTROBACK 42424 Waffeleisen Advanced Control 5 Verschiedene Programme 7 Bräunungsstufen Steuerung über LCD–Display 1.600 Watt'
-date: 2026-11-13 16:02:26
+date: 2026-12-11 08:02:52
 image: 'https://m.media-amazon.com/images/I/51n3Fi7DKsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B07VCBYY4L/?tag=tolees0ca-21'
 descuento: '20.64'
-average: '56.134285714285717'
+average: '61.61625'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

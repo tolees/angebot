@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Ken Blocks 1965 Ford Mustang Hoonicorn V1 77262 | Spielzeug ab 9 Jahren Jungen & Mädchen Muscle Car Set Modellbau mit Minifigur Kinderzimmer Deko Geschenk 345 Teile'
-date: 2026-12-09 23:14:58
+date: 2026-12-11 11:29:22
 image: 'https://m.media-amazon.com/images/I/51vK8ZtR59L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGKBCS/?tag=tolees0ca-21'
 descuento: '41.09'
-average: '18.519999999999843'
+average: '18.493289473684058'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago Duell mit dem Ultradrachen 71872 | Spielzeug ab 12 Jahren Jungen & Mädchen Actionfigur Schlange & 4 Minifiguren Katanas Zimmer-Deko Geschenk 2178 Teile'
-date: 2026-11-20 22:22:20
+date: 2026-12-10 19:30:43
 image: 'https://m.media-amazon.com/images/I/51mfeimdQiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FPXDFRHC-de LEGO Ninjago Duell mit dem Ultradrachen 71872 | Spielzeug...'
 sku: 'B0FPXDFRHC-de'
 tags: [ '🇩🇪', ]
-actualPrice: 150.99 EUR
+actualPrice: 134.99 EUR
 currency: EUR
-price: 150.99
+price: 134.99
 comparePrice: 199.99 EUR
 prodname: 'LEGO Ninjago Duell mit dem Ultradrachen 71872 | Spielzeug ab 12 Jahren Jungen & Mädchen Actionfigur Schlange & 4 Minifiguren Katanas Zimmer-Deko Geschenk 2178 Teile'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDFRHC/?tag=tolees0ca-21'
-descuento: '24.50'
-average: '136.05451612903235'
+descuento: '32.50'
+average: '136.02125000000009'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

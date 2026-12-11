@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Charakter: TEMPERAMENT - geschmeidig, würzig, fruchtig! Ein ausdrucksvoller Tempranillo mit ausgeprägten Brombeeraromen.
 - Passt zu: Leichter Fisch
+- Charakter: TEMPERAMENT - geschmeidig, würzig, fruchtig! Ein ausdrucksvoller Tempranillo mit ausgeprägten Brombeeraromen.
 - Herkunft: Spanien > Kastilien-La Mancha > Castilla
 - Geschmack: Rote Beeren
 

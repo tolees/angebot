@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Kleines Sammlerstück, nicht unbedingt als Geschenk für Kinder geeignet
-- Ahsoka Tano
-- Ahsoka #150
 - Enthält 164 Teile
+- Ahsoka #150
+- Ahsoka Tano
 - LEGO Brickheadz Star Wars Set
+- Kleines Sammlerstück, nicht unbedingt als Geschenk für Kinder geeignet
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B09PKLMRLS{{</world>}}

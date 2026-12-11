@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic Bugatti Chiron Pur Sport Hypercar 42222 | Spielzeug ab 9 Jahren Jungen & Mädchen Sportwagen Modellauto mit Lenkung W16-Motor und Türen Rennauto Geschenk 771 Teile'
-date: 2026-12-09 23:11:03
+date: 2026-12-11 11:21:23
 image: 'https://m.media-amazon.com/images/I/51mzaW-XEGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDNXZH/?tag=tolees0ca-21'
 descuento: '33.85'
-average: '41.384516129032186'
+average: '41.409999999999926'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

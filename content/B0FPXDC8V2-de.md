@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Icons Ferrari F2004 und Michael Schumacher 11375 | Bausatz für Erwachsene Rennwagen F1 Modellauto Set mit V10-Motor & Fahrer Minifigur Formel 1 Geschenk 735 Teile'
-date: 2026-12-06 19:09:51
+date: 2026-12-11 11:19:50
 image: 'https://m.media-amazon.com/images/I/41Wg0bAL7fL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDC8V2/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '66.464615384615428'
+average: '66.0021428571429'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

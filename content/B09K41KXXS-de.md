@@ -28,12 +28,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- unterstützender, individuell einstellbarer Rücken
-- „Comfort Space“ zur Entlastung des empfindlichen unteren Rückenbereichs
-- ErgoShape-Women Schultergurte für optimale Bewegungsfreiheit auf Frauen bzw. kleinere Personen abgestimmt
-- hoher Tragekomfort durch rückenentlastendes Tragesystem
 - Sehr großer Trekkingrucksack für anspruchsvolles Trekking
+- ErgoShape-Women Schultergurte für optimale Bewegungsfreiheit auf Frauen bzw. kleinere Personen abgestimmt
+- „Comfort Space“ zur Entlastung des empfindlichen unteren Rückenbereichs
 - klimaneutral kompensiert; überwiegend aus recycelten Materialien hergestellt
+- hoher Tragekomfort durch rückenentlastendes Tragesystem
+- unterstützender, individuell einstellbarer Rücken
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B09K41KXXS{{</world>}}

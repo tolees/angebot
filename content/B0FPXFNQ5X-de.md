@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Sonic the Hedgehog Silvers Auto vs. Knuckles Monstertruck 77118 | Spielzeug ab 8 Jahren für Jungen & Mädchen mit 2 Flitzern und 2 Minifiguren Sonic Fanartikel Gaming Geschenk 378 Teile'
-date: 2026-12-09 23:11:16
+date: 2026-12-11 11:22:39
 image: 'https://m.media-amazon.com/images/I/513zxyeKIML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFNQ5X/?tag=tolees0ca-21'
 descuento: '33.23'
-average: '25.539591836734957'
+average: '25.562800000000259'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

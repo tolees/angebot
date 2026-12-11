@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Die folgenden Informationen gelten für jede Einheit pro Packung
-- Feuchtigkeitsspendende 3in1-Formel für Körper, Haar und Gesicht
-- Angereichert mit ätherischem Pfefferminz- und Orangenöl
-- Die Formulierung des 3in1 Duschgels ist dermatologisch getestet und vegan
-- Das adidas Ice Dive 3in1 Duschgel versprüht einen aquatischem Duft und erinnert an belebende Momente des Extremsports
 - Besonders nachhaltig: 100 Prozent recycelte Verpackung (ausgenommen Additive, Kappe und Etikett)
+- Die folgenden Informationen gelten für jede Einheit pro Packung
+- Die Formulierung des 3in1 Duschgels ist dermatologisch getestet und vegan
+- Angereichert mit ätherischem Pfefferminz- und Orangenöl
+- Feuchtigkeitsspendende 3in1-Formel für Körper, Haar und Gesicht
+- Das adidas Ice Dive 3in1 Duschgel versprüht einen aquatischem Duft und erinnert an belebende Momente des Extremsports
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CH3L6T8X{{</world>}}

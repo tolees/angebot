@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars AT-AT 75440 | Bausatz für Erwachsene Das Imperium Modellbau Snowspeeder Ständer & Namensschild DIY Deko fürs Regal Geschenk 525 Teile'
-date: 2026-12-09 23:12:38
+date: 2026-12-11 11:27:39
 image: 'https://m.media-amazon.com/images/I/41ldtujVBjL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFZXCN/?tag=tolees0ca-21'
 descuento: '38.47'
-average: '41.874730538922158'
+average: '41.852426035502958'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- manuelle Entriegelung des Garagentorantriebs
-- ideal für Garagen ohne separaten Zugang
 - ideales Zubehör für die Schellenberg Garagentorantriebe
 - keine Auswirkung auf die Einbruchsicherheit
+- ideal für Garagen ohne separaten Zugang
 - von innen und außen bedienbar
+- manuelle Entriegelung des Garagentorantriebs
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B001MJ6Y2Q{{</world>}}

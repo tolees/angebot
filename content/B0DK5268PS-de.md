@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Reguläre Passform
-- Textilfutter
 - Besteht zu mindestens 20 % aus recycelten Materialien
-- Gummi-Cupsohle
 - Obermaterial aus Wildleder
+- Reguläre Passform
+- Gummi-Cupsohle
+- Textilfutter
 - Schnürverschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Coin pocket in right front pocket; Two reinforced back pockets
 - Carhartt label sewn on pocket
+- Sits slightly below the waist; Long Trousers; Two front pockets
+- Coin pocket in right front pocket; Two reinforced back pockets
 - Triple stitched main seams; Stronger sewn-on-seam belt loops
 - SLIM FIT, TAPERED LEG; Rugged Flex Denim; Rugged Flex - Eases movement
-- Sits slightly below the waist; Long Trousers; Two front pockets
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B01MYC00T0{{</world>}}

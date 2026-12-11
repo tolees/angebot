@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Zum, Reinigen, Desinfizieren & Aufbewahren
-- Für weiche Kontaktlinsen
-- Super qualität
 - Mit Hyaluron für lang anhaltende Feuchtigkeit
-- Mit Hyaluron für langanhaltende Feuchtigkeit
+- Super qualität
 - Desinfektion
+- Mit Hyaluron für langanhaltende Feuchtigkeit
 - Für weiche Kontaktlinsen
+- Für weiche Kontaktlinsen
+- Zum, Reinigen, Desinfizieren & Aufbewahren
 - Reinigen und aufbewahren
 
 [🛒 Hier!!]({{< param buyurl >}})

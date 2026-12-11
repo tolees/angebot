@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago Duell mit Jays Drachen-Mech 71853 | Spielzeug ab 4 Jahren für Jungen & Mädchen Modellbau 2 Actionfiguren 2 Minifiguren Katana & Schwert Geschenk 107 Teile'
-date: 2026-12-09 23:11:09
+date: 2026-12-11 11:22:17
 image: 'https://m.media-amazon.com/images/I/51bUtT-QA0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDPNP7/?tag=tolees0ca-21'
 descuento: '35.02'
-average: '12.663943661971892'
+average: '12.672876712328828'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

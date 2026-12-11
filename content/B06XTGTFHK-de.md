@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Zertifiziert nach Öko-Tex Standard 100 (schadstoffgeprüft), bestens geeignet für Allergiker und empfindliche Babyhaut (Produktklasse 1)
-- Material: 100% samtweiche Premium Cotton Baumwolle mit einem luxuriösen Gewicht von 550 g/qm
 - Extraweicher Griff, hoher und dichter Flor mit maximalem Volumen
 - Edle Details: markante Biesenbordüre, hochwertig eingesticktes Markenlogo und praktischer Kordelaufhänger
+- Material: 100% samtweiche Premium Cotton Baumwolle mit einem luxuriösen Gewicht von 550 g/qm
+- Zertifiziert nach Öko-Tex Standard 100 (schadstoffgeprüft), bestens geeignet für Allergiker und empfindliche Babyhaut (Produktklasse 1)
 - Erhältlich in verschiedenen Farben, Waschbar bei 60° C und trocknergeeignet
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

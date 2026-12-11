@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Elastischer und pflegeleichter Materialmix
-- Regular Fit
 - 3/4-Ärmel mit Aufschlagriegel
+- Regular Fit
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B09Z6NJK59{{</world>}}

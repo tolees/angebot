@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- GaN-Technologie für höhere Energieeffizienz und ein kompaktes Design; weniger Wärme und mehr Leistung für einen zuverlässigen und dauerhaften Einsatz
+- Erweiterter Schutz vor Überladung und Kurzschluss für sicheres Laden; automatische Ladeoptimierung zur Verlängerung der Akkulaufzeit
 - 90 cm einziehbares USB-C-zu-USB-C-Kabel im Lieferumfang enthalten; beseitigt das Durcheinander herkömmlicher Kabel und sorgt in jeder Situation für Ordnung und Komfort
 - 65W USB-C-Ladegerät mit integriertem, 90 cm langem, einziehbarem Kabel; ideal zum schnellen Aufladen aller kompatiblen Geräte, einschließlich Laptops – überall, wo du bist
-- Erweiterter Schutz vor Überladung und Kurzschluss für sicheres Laden; automatische Ladeoptimierung zur Verlängerung der Akkulaufzeit
-- GaN-Technologie für höhere Energieeffizienz und ein kompaktes Design; weniger Wärme und mehr Leistung für einen zuverlässigen und dauerhaften Einsatz
 - Gleichzeitiges Laden von zwei Geräten dank zusätzlichem USB-C-Anschluss und intelligenter Leistungssteuerung; praktisch für Reisen oder die Arbeit
 
 [🛒 Hier!!]({{< param buyurl >}})

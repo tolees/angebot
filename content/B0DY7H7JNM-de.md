@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Durchmessertoleranz +/- 0.02mm
-- Druck Temperatur: 190-220℃;
-- 1kg Spool 1.75mm Filament PLA in der Vakuumverpackung
 - Umweltschutz, Hergestellt aus Stärke-Rohstoffen, die aus nachwachsenden Pflanzenressourcen stammen
+- 1kg Spool 1.75mm Filament PLA in der Vakuumverpackung
+- Druck Temperatur: 190-220℃;
+- Durchmessertoleranz +/- 0.02mm
 - Keine Verunreinigungen, Kein verstopft
 
 [🛒 Hier!!]({{< param buyurl >}})

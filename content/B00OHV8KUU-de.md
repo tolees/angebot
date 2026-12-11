@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Geeignet für Spülmaschine und Mikrowelle.
 - Aus hochwertigem, robustem gehärtetem Glas.
 - Modernes, elegantes Design.
 - Ideal für Tee- und Kaffeegenuß.
+- Geeignet für Spülmaschine und Mikrowelle.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00OHV8KUU{{</world>}}

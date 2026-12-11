@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hilft, den natürlichen pH-Wert der Haut zu erhalten
-- Reinigt sanft Boden, Hände und Gesichter
 - Dermatologisch getestet und frei von Alkohol
+- Hilft, den natürlichen pH-Wert der Haut zu erhalten
 - Mit Baby Fresh Duftlotion
+- Reinigt sanft Boden, Hände und Gesichter
 - Weich und stark für eine sanfte Reinigung
 
 [🛒 Hier!!]({{< param buyurl >}})

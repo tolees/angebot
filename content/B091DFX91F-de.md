@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Extreme Umgebungen in einer hochentwickelten physik-engine
 - Dutzende anspruchsvolle Missionen in einer vernetzten Welt
-- Spiele alleine oder im 4-spieler-koop
+- Extreme Umgebungen in einer hochentwickelten physik-engine
 - 40 Fahrzeuge zum freischalten, aufwerten und anpassen
+- Spiele alleine oder im 4-spieler-koop
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B091DFX91F{{</world>}}

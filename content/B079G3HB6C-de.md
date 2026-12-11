@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Innensohle: OrthoLite für Dämpfung
-- Obermaterial: Leder (Kalbsleder)
-- Farbe: Schwarz
-- Außensohle/Eigenschaften: EVA für leichtes Gewicht
 - XL EXTRALIGHT für Leichtigkeit und Stoßdämpfung
+- Außensohle/Eigenschaften: EVA für leichtes Gewicht
+- Innensohle: OrthoLite für Dämpfung
+- Farbe: Schwarz
+- Obermaterial: Leder (Kalbsleder)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B079G3HB6C{{</world>}}

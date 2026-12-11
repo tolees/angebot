@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Enger Schnitt, fällt eine Nummer kleiner aus
 - Zwei Taschen; Fleece Fütterung
+- Enger Schnitt, fällt eine Nummer kleiner aus
 - Ergonomische Kniepartie/vorgeformte Kniepartie
 - Material: 100 percent Polyester
 - Wasserdichte und winddichte Membrane

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Marvel Spider-Man-Figur 76346 | Superhelden Spielzeug ab 12 Jahren für Jungen & Mädchen mit Minifigur zum Sammeln DIY Deko Geschenk für Kinder 813 Teile'
-date: 2026-12-09 23:04:02
+date: 2026-12-10 23:07:34
 image: 'https://m.media-amazon.com/images/I/51BnAlIcMcL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FR9QQ1B1/?tag=tolees0ca-21'
 descuento: '33.50'
-average: '66.618571428571414'
+average: '66.609999999999985'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

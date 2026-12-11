@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Traktor 60498 | Spielzeug ab 6 Jahren Jungen & Mädchen Bauernhof Fahrzeug Modellbau mit Bauern Minifigur Geburtstagsgeschenk 204 Teile'
-date: 2026-12-09 11:09:38
+date: 2026-12-11 11:30:29
 image: 'https://m.media-amazon.com/images/I/51avXqe+o6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGS8Z3/?tag=tolees0ca-21'
 descuento: '34.12'
-average: '12.383050847457532'
+average: '12.408852459016302'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

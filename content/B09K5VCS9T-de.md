@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Für Ihre Nespresso Maschine
-- Bedenkenloser genuss Ihres Kaffees
-- Markenzeichen eines Unternehmens das nicht in Verbindung steht mit: Alois Dallmayr Kaffee OHG
 - Dallmayr Spitzenqualität in der aromageschützten Kapsel
+- Markenzeichen eines Unternehmens das nicht in Verbindung steht mit: Alois Dallmayr Kaffee OHG
+- Bedenkenloser genuss Ihres Kaffees
 - Für Ihre Kaffeekaiser
 
 [🛒 Hier!!]({{< param buyurl >}})

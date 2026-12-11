@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- LED Licht
+- Offiziell lizenziert
+- Funktionen: Vorwärts / rückwärts / links / rechts / Stopp
 - Bis zu 1 Stunde Fahrzeit bei ca. 11 Km/h
 - Perfekt nachgebildete Details, detaillierter Innenraum, hochwertige Verarbeitung
-- Offiziell lizenziert
-- LED Licht
-- Funktionen: Vorwärts / rückwärts / links / rechts / Stopp
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07YBDJDSD{{</world>}}

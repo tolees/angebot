@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Der Astromech-Droide BB-8 75452 | Spielzeug ab 10 Jahren für Jungen & Mädchen Sammelbares Spielzeug zum Spielen und Ausstellen DIY Deko Geschenk 569 Teile'
-date: 2026-12-09 23:12:22
+date: 2026-12-11 11:23:53
 image: 'https://m.media-amazon.com/images/I/51iUbZ5zTtL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FPXFW6PM-de LEGO Star Wars Der Astromech-Droide BB-8 75452 | Spielzeug...'
 sku: 'B0FPXFW6PM-de'
 tags: [ '🇩🇪', ]
-actualPrice: 59.98 EUR
+actualPrice: 49.99 EUR
 currency: EUR
-price: 59.98
+price: 49.99
 comparePrice: 89.99 EUR
 prodname: 'LEGO Star Wars Der Astromech-Droide BB-8 75452 | Spielzeug ab 10 Jahren für Jungen & Mädchen Sammelbares Spielzeug zum Spielen und Ausstellen DIY Deko Geschenk 569 Teile'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFW6PM/?tag=tolees0ca-21'
-descuento: '33.35'
-average: '57.991419558359283'
+descuento: '44.45'
+average: '57.941253918494958'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

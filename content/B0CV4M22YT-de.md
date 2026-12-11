@@ -28,14 +28,14 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Special feature : Geringes Gewicht.
-- Is assembly required : True
-- Theme : Film
 - Batteries required : False
+- Special feature : Geringes Gewicht.
+- Number of pieces : 113
+- Theme : Film
 - Manufacturer minimum age : 120.0
 - Material : Kunststoff
-- Number of pieces : 113
 - LEGO BrickHeadz Potted Groot – Kinder, Marvel-Fans und Jungen und Mädchen ab 10 Jahren können niedliche Baby-Groot im bunten BrickHeadz-Stil bauen
+- Is assembly required : True
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CV4M22YT{{</world>}}

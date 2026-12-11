@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DICKIE 203308371 Toys Fire Fighter Feuerwehrauto Spielzeugauto Feuerwehr mit Wasserspritzfunktion Leiter Seitenpanel zum Öffnen Licht & Sound inkl. Batterien 36 cm groß ab 3 Jahren'
-date: 2026-11-12 23:03:04
+date: 2026-12-10 18:04:05
 image: 'https://m.media-amazon.com/images/I/41yxASK73HL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B06VSL5HN1-de DICKIE 203308371 Toys Fire Fighter Feuerwehrauto...'
 sku: 'B06VSL5HN1-de'
 tags: [ '🇩🇪', ]
-actualPrice: 23.99 EUR
+actualPrice: 26.21 EUR
 currency: EUR
-price: 23.99
+price: 26.21
 comparePrice: 39.99 EUR
 prodname: 'DICKIE 203308371 Toys Fire Fighter Feuerwehrauto Spielzeugauto Feuerwehr mit Wasserspritzfunktion Leiter Seitenpanel zum Öffnen Licht & Sound inkl. Batterien 36 cm groß ab 3 Jahren'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B06VSL5HN1/?tag=tolees0ca-21'
-descuento: '40.01'
-average: '25.170000000000027'
+descuento: '34.46'
+average: '25.300000000000026'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

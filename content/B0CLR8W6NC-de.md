@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Zippered hand pockets.
+- Chin guard.
 - Omni-Shield advanced repellency.
 - 100% recycled polyester Thermarator insulation.
-- Chin guard.
 - Elastic cuffs.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

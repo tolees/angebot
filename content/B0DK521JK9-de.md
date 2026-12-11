@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial aus Synthetik- und Wildleder
+- Schnürsenkel
 - Gummi-Cupsohle
 - Reguläre Passform
-- Schnürsenkel
 - Textilfutter
+- Obermaterial aus Synthetik- und Wildleder
 - Klassisches T-förmiges Overlay im Zehenbereich
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schlichtes, robustes und langlebiges Design
-- Ein 12er-Pack stilvoller Kaffeelöffel
 - Aus hochwertigem Hochglanz-Edelstahl hergestellt
+- Ein 12er-Pack stilvoller Kaffeelöffel
+- Schlichtes, robustes und langlebiges Design
 - Eine stilvolle Art Kaffee zu trinken
 - Spülmaschinenfest; perfekt für Zuhause, Büros, Restaurants und Cafés
 

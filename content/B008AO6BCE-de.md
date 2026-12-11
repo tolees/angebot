@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Aus strapazierfähigem Vinyl (0,25 mm).
-- Zwei Griffe für sicheren Halt.
-- Größe: 152 x 114 cm.
 - Tragfähigkeit: 40 kg. Geeignet ab 3 Jahren.
+- Größe: 152 x 114 cm.
+- Zwei Griffe für sicheren Halt.
 - Reitbare Blaue Orca
+- Aus strapazierfähigem Vinyl (0,25 mm).
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B008AO6BCE{{</world>}}

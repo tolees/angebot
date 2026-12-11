@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mit abnehmbarer Kapuze
 - GANT-Badge aus Silikon auf der Brust
+- Schräge Seitentaschen mit Reißverschluss
+- Mit abnehmbarer Kapuze
 - Innen ist diese Jacke durchgehend gefüttert und wattiert
 - Windschutz-Bündchen
-- Schräge Seitentaschen mit Reißverschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CRL4N8JP{{</world>}}

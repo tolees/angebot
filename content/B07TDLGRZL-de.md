@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Vegetarisch
-- Geröstet und mit Honig verfeinert
 - Süß-salziger Mix aus Erdnüssen und Mandeln
 - Reich an Vitamin E
+- Vegetarisch
 - Der perfekte Snack zum Teilen und für jede Party
+- Geröstet und mit Honig verfeinert
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07TDLGRZL{{</world>}}

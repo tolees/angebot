@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Materialien: 43 % Polyester, 30 % Nylon und 27 % Gummi
-- Velcro Markenverschluss
 - Importiert
+- Velcro Markenverschluss
+- Materialien: 43 % Polyester, 30 % Nylon und 27 % Gummi
 - Mit Klettverschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

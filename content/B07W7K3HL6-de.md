@@ -34,8 +34,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 - Mehrere Computer, ein Workflow: Die MX Keys Mini mit der MX Master 3 für Mac oder der MX Anywhere 3 für Mac verbinden und auf mehreren Computern oder Laptops in einem flüssigen Workflow (1) tippen
 - Intelligente Beleuchtung: Die hintergrundbeleuchteten Tasten der Funktastatur leuchten auf, sobald sich die Hände annähern - dabei passt sich die Intensität automatisch den Lichtverhältnissen an
 - Multi-Mac-Konnektivität: Die kompakte MX Keys Mini Tastatur für Mac über Bluetooth Low Energy mit mehreren Mac-Computern und iPads verbinden und nahtlos zwischen ihnen umschalten
-- Wiederaufladbar über USB-C: Die MX Keys Mini Bluetooth-Tastatur kann bis zu 10 Tage mit einer vollen Ladung oder bis zu 5 Monate mit ausgeschalteter Hintergrundbeleuchtung genutzt werden (3)
 - Optimaler Tastenanschlag: Die Tastatur überzeugt durch Tasten, die den Fingerspitzen angepasst sind - mit Diktierfunktion für automatische Texteingabe, Mikrofonstummschaltung (1) und Emoji-Tasten
+- Wiederaufladbar über USB-C: Die MX Keys Mini Bluetooth-Tastatur kann bis zu 10 Tage mit einer vollen Ladung oder bis zu 5 Monate mit ausgeschalteter Hintergrundbeleuchtung genutzt werden (3)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07W7K3HL6{{</world>}}

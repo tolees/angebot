@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Vibration Control und Rotation Control sorgen für eine sicherere Handhabung und geringere Ermüdung
 - Kompaktes, handliches Design für beeindruckende 4-in-1-Leistung
+- Vibration Control und Rotation Control sorgen für eine sicherere Handhabung und geringere Ermüdung
 - Lieferumfang: 1 x Akku PBA 18V 4.0Ah;Ladegerät AL 1830 CV;Tiefenanschlag;Zusatzhandgriff;Tragekoffer
 - SDS plus-Universalbohrfutter für einen leichten, werkzeuglosen Wechsel von Bohrern und Meißeln
 - Pneumatisches Hammerwerk mit 2,0 J zum Bohren bis 16 mm Durchmesser und Meißeln in Beton

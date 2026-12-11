@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Marke: Feethit
 - Größe: 39 EU
-- Feethit Turnschuhe Damen Leichtgewichts Atmungsaktiv Sportschuhe Sneaker Weiß 39
 - Farbe: Weiß
+- Feethit Turnschuhe Damen Leichtgewichts Atmungsaktiv Sportschuhe Sneaker Weiß 39
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B09BHW4WRY{{</world>}}

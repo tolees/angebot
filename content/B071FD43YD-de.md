@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Materialzusammensetzung: Außenschicht: 85% Polyester, 15% Baumwolle; Futter: 85% Polyester, 15% Baumwolle
+- Kapuze
 - Langarm
 - Mantel
-- Kapuze
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B071FD43YD{{</world>}}

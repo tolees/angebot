@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Wilder Hai mit Schatztruhe 31381 | Spielzeug ab 8 Jahren Jungen & Mädchen Modellbausatz mit 3 Bauoptionen: Hai Figur & Meerestiere Geschenk 379 Teile'
-date: 2026-12-09 23:06:46
+date: 2026-12-11 11:18:19
 image: 'https://m.media-amazon.com/images/I/517dBbWhhfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXD42JJ/?tag=tolees0ca-21'
 descuento: '41.44'
-average: '22.489097222222277'
+average: '22.475310344827641'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

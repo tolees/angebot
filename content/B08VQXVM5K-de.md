@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Ein-/Ausschalten angeschlossener Geräte mit der Wiser Home App
 - Kompatibel mit Amazon Alexa, Google Assistant und Matter über Wiser Hub
 - Zeitplanung, Automatisierungen und Momente können aktiviert werden
 - Zur Integration in Ihr Wiser Smart Home System
-- Ein-/Ausschalten angeschlossener Geräte mit der Wiser Home App
 - Erfasst den Stromverbrauch angeschlossener Geräte
 
 [🛒 Hier!!]({{< param buyurl >}})

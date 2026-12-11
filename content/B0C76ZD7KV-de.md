@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'UGREEN FineCam Lite 1080P Dual-Mikrofon Fixfokus mit Privacy Cover | USB-A Webcam Full HD 1080P 30FPS 90° FOV 360° Drehung automatische Lichtkorrektur Rauschunterdrückung Plug and Play'
-date: 2026-12-04 18:07:11
+date: 2026-12-11 07:02:35
 image: 'https://m.media-amazon.com/images/I/41FxL8Vj6AL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0C76ZD7KV/?tag=tolees0ca-21'
 descuento: '23.09'
-average: '17.934000000000005'
+average: '18.120909090909095'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

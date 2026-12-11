@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - BRD
 - Junichi Sato; Kunihiko Ikuhara
-- 1075
 - Deutsch, Japanisch
+- 1075
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B088VVPL81{{</world>}}

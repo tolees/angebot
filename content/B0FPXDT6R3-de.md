@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Friends Lianns Familienhaus 42687 | Spielzeug ab 7 Jahren Mädchen & Jungen mit Garten 4 Minipuppen Axolotl- & Gecko Tierfigur & Zubehör Geschenk 946 Teile'
-date: 2026-12-09 23:11:43
+date: 2026-12-11 11:22:45
 image: 'https://m.media-amazon.com/images/I/51CJXqXKa9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDT6R3/?tag=tolees0ca-21'
 descuento: '35.72'
-average: '46.345185185185173'
+average: '46.320545454545439'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

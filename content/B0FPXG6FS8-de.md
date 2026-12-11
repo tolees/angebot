@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Icons Herbstlicher Landhausgarten 11372 | Bausatz für Erwachsene Modellbau im Landhausstil Tiere Minifiguren umgestaltbare Schreibtischdeko Geschenk 1102 Teile'
-date: 2026-12-09 23:13:31
+date: 2026-12-11 11:28:13
 image: 'https://m.media-amazon.com/images/I/517eaQxxcvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXG6FS8/?tag=tolees0ca-21'
 descuento: '34.97'
-average: '73.337560975609776'
+average: '73.294523809523838'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

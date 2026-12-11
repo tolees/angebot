@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Absatzhöhe: 3.1 cm
+- Obermaterial: Leder
 - Innenmaterial: No information
 - Sohle: Ethylen-Vinylacetat
 - Verschluss: Schnürung
-- Obermaterial: Leder
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08R7TSH5R{{</world>}}

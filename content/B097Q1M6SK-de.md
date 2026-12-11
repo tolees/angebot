@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Verstaubare Hüftflossen für legeres Tragen
 - Wasserdicht
+- Verstaubare Hüftflossen für legeres Tragen
 - Volumenerweiterung durch Roll-Top Verschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

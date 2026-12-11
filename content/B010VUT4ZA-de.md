@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- hochleistungs Gehäuselüfter
 - leuchtend gelbe LED
 - 140x140x25
+- hochleistungs Gehäuselüfter
 - Geräuschpegel: 22.1 dBA (mit LNC)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - EVA-Einlegesohle
-- Reguläre Passform
-- Bequemes Tragegefühl dank optimaler Dämpfung
 - Schnürsenkel
+- Reguläre Passform
 - Textilfutter
+- Bequemes Tragegefühl dank optimaler Dämpfung
 - Obermaterial aus Synthetikleder
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- exakt verzahnt mit 72 Zähnen
 - vier verschiedene Schlüsselweiten
 - gerade Form
-- mit Umschalthebel
-- exakt verzahnt mit 72 Zähnen
 - FlankTraction-Profil
+- mit Umschalthebel
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B005XW8AMU{{</world>}}

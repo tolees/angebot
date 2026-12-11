@@ -28,13 +28,13 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Herkunft: Sorgfältig ausgewählte Kaffeebohnen aus den besten Anbaugebieten
-- Besondere Merkmale: Ganze Bohnen für ein frisches und intensives Aroma; Ideal für Siebträgermaschinen und Kaffeevollautomaten geeignet
 - Geschmack: Aromatisch, nussig und mit einer erfrischenden Zitrusnote
-- 以下の情報は単品あたりの情報です。
-- Nachhaltigkeit: Unterstützt nachhaltige Anbaumethoden und die Reduzierung von Verpackungsmaterial durch das Common Grounds Projekt
 - Intensität: Mittelkräftige Intensität (6/10), ideal für Café Crema
+- Besondere Merkmale: Ganze Bohnen für ein frisches und intensives Aroma; Ideal für Siebträgermaschinen und Kaffeevollautomaten geeignet
+- Herkunft: Sorgfältig ausgewählte Kaffeebohnen aus den besten Anbaugebieten
+- 以下の情報は単品あたりの情報です。
 - Die folgenden Informationen gelten für jede Einheit pro Packung
+- Nachhaltigkeit: Unterstützt nachhaltige Anbaumethoden und die Reduzierung von Verpackungsmaterial durch das Common Grounds Projekt
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DK3W2NVX{{</world>}}

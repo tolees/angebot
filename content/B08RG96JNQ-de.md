@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- 120° Erfassungswinkel
 - Einstellen des Winkels des Sensors über die flexible Magnethalterung
+- Überwachen von Bewegung and Temperatur
 - Stromversorgung: Batterie CR2
 - Aeotec Smart Home Hub oder anderer Zigbee Hub zusätzlich erforderlich
-- 120° Erfassungswinkel
-- Überwachen von Bewegung and Temperatur
 - Zigbee 3.0
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

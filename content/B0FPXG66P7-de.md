@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO ǀ Disney Princess Das verzauberte Schloss von Belle und dem Biest - inkl. 2 Mini-Puppen und Lumière Figur - Geschenk für Mädchen ab 5 Jahren und Fans von Die Schöne und das Biest - 43289'
-date: 2026-12-09 23:13:22
+date: 2026-12-11 11:28:06
 image: 'https://m.media-amazon.com/images/I/51EiB8w6JWL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXG66P7/?tag=tolees0ca-21'
 descuento: '38.76'
-average: '25.940731707317067'
+average: '25.906190476190471'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Wednesday Nevermore Academy 76788 | Spielzeug ab 10 Jahren Mädchen & Jungen mit 3 Figuren inkl. Wednesday Addams Enid Sinclair & Zubehör Geschenk 890 Teile'
-date: 2026-12-09 23:04:53
+date: 2026-12-11 11:22:52
 image: 'https://m.media-amazon.com/images/I/51hZyZGLGvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGSV7TY4/?tag=tolees0ca-21'
 descuento: '32.86'
-average: '49.445'
+average: '48.626666666666665'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

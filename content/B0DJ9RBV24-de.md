@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Flacher Absatz
 - Abgerundete Zehe
+- Flacher Absatz
 - Schnürverschluss
 - Reguläre Passform
 

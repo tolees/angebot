@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Kälteschutz dank optimaler thermischer Isolierung
-- Ideal für die Stadt und Freizeit
-- Verbesserte Stoßdämpfung
 - Maximale Wasserundurchlässigkeit und Atmungsaktivität für optimalen Schutz auch bei starkem Regen
+- Verbesserte Stoßdämpfung
+- Ideal für die Stadt und Freizeit
+- Kälteschutz dank optimaler thermischer Isolierung
 - Breathable
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Einstellbares Thermostat: Ja
 - GehAuse: Thermoplastik
-- Weitere Funktionen: für 8 Personen
 - Kochfeld: Platte aus Aluguss mit Antihaftbeschichtung
+- Weitere Funktionen: für 8 Personen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00YCJSF20{{</world>}}

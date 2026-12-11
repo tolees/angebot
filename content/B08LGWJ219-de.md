@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Offiziell Microsoft lizensiert
+- kompatibel mit Xbox Series x|s, Xbox One und Windows 10
+- 270 Grad lenkradius mit justierbaren eingabeoptionen
 - Stabile Befestigung mit klammersystem
 - Maßstabsgetreues Lenkrad und fußpedale & Optimiert für ein authentisches Rennerlebnis
-- 270 Grad lenkradius mit justierbaren eingabeoptionen
-- kompatibel mit Xbox Series x|s, Xbox One und Windows 10
-- Offiziell Microsoft lizensiert
 - Hinweis: Um Softwareprobleme zu beheben, aktualisieren Sie auf die neueste Firmware.
 
 [🛒 Hier!!]({{< param buyurl >}})

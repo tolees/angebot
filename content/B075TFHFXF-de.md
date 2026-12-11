@@ -28,12 +28,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial: Synthetik
 - Sohle: Gummi
-- Nicht Wasserfest
 - Innenmaterial: Synthetik
-- Absatzform: Flach
+- Nicht Wasserfest
 - Verschluss: Drei Gurt
+- Obermaterial: Synthetik
+- Absatzform: Flach
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B075TFHFXF{{</world>}}

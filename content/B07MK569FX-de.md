@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Stabile Karten, extra für Kinderhände
 - Ab 4 Jahren
 - Schneller Spieleinstieg und kindgerechte Illustration
+- Stabile Karten, extra für Kinderhände
 - Alle spielen gleichzeitig
 - Einfaches Spiel für Spielanfänger
 

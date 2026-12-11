@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial: Leder
 - Absatzform:Kein Absatz
+- Obermaterial: Leder
 - Innermaterial:N/A
-- Sohle:Thermoplastisches Polyurethan
 - Verschluss:Reißverschluss
+- Sohle:Thermoplastisches Polyurethan
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0BM4Z83JN{{</world>}}

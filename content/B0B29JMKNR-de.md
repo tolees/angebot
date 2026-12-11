@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- NON GRAPHIC TEESMULTI-COLOR
-- Kragen mit Rippdetail
-- Weiches Jersey Tragegefühl
 - Kleines gesticktes Levis Housemark-Logo auf der Brust
+- Kragen mit Rippdetail
+- NON GRAPHIC TEESMULTI-COLOR
+- Weiches Jersey Tragegefühl
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0B29JMKNR{{</world>}}

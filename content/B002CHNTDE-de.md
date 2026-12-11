@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 25 Blatt, Box A4, 310g
-- Canson Infinity
-- aus 100% Baumwolle, kompatibel mit pigmentierten und farbstoffbasierten Tinten
-- ohne optische Aufheller, ISO 9706 konform, säurefrei, Wilhelm Imaging Research-zertifiziert, wasserabweisend, trocknet sofort
 - matte, weiche Textur
+- aus 100% Baumwolle, kompatibel mit pigmentierten und farbstoffbasierten Tinten
+- Canson Infinity
+- 25 Blatt, Box A4, 310g
+- ohne optische Aufheller, ISO 9706 konform, säurefrei, Wilhelm Imaging Research-zertifiziert, wasserabweisend, trocknet sofort
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B002CHNTDE{{</world>}}

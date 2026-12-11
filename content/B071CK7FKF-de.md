@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Maximales Packvolumen dank Erweiterungsfunktion
-- Erster Reißverschlusskoffer aus Polypropylen von American Tourister, der erweiterbar ist.
 - Integriertes 3-stelliges TSA-Zahlenschloss für zusätzliche Sicherheit
+- Erster Reißverschlusskoffer aus Polypropylen von American Tourister, der erweiterbar ist.
+- Maximales Packvolumen dank Erweiterungsfunktion
 - Doppelrollen für komfortable Leichtgängigkeit.
 - Leicht und widerstandsfähig zugleich: Schalen aus Polypropylen
 

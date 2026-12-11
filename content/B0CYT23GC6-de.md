@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Fortschrittliche Zwischensohle für überragenden Komfort
-- Strapazierfähige und stabile Sohle
 - Ideal für einen sportlichen Lebensstil
+- Strapazierfähige und stabile Sohle
+- Fortschrittliche Zwischensohle für überragenden Komfort
 - Obermaterial aus technischem Mesh
 - 360°-GEL-Dämpfung
 

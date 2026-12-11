@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Unser leichter Gant Classic Herren Rundhalspullover aus Baumwolle
 - Mit Rippenbündchen an Ärmeln und Saum
+- Unser leichter Gant Classic Herren Rundhalspullover aus Baumwolle
 - Gant-Logostickerei auf der Brust
 
 [🛒 Hier!!]({{< param buyurl >}})

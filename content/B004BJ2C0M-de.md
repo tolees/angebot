@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Innenmaterial : Ohne Futter
-- Obermaterial : Netz
 - Schuhweite : Normal
+- Obermaterial : Netz
 - Absatzform : Flach
+- Innenmaterial : Ohne Futter
 - Wasserbeständigkeitsgrad : Nicht Wasserfest
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

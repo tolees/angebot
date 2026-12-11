@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JACK & JONES Hoodie Herren mit Druck JWHLOGO Blocking Regular Fit Plus Size Kapuzenpullover Pullover Größe:L Farbe:Navy Blazer'
-date: 2026-11-13 11:03:57
+date: 2026-12-11 04:04:01
 image: 'https://m.media-amazon.com/images/I/41jtx9ghbaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FV2TTYZW/?tag=tolees0ca-21'
 descuento: '30.01'
-average: '34.917142857142856'
+average: '34.926249999999996'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

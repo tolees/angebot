@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hochwertige Produkte
+- Modellnummer: 93-1
 - Marke: BGS Do it yourself
 - Beste Qualität
-- Modellnummer: 93-1
+- Hochwertige Produkte
 - Original BGS Parallel-Abzieher, 2-armig | 50 - 140 mm
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

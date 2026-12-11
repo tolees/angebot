@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hauptfach und eine kleinere zusätzliche Tasche auf der Rückseite
 - Doppelreißverschluss
+- Hauptfach und eine kleinere zusätzliche Tasche auf der Rückseite
 - Verstellbarer Riemen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

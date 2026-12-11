@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Über 40 cm groß und enthält mehr als 15 Zubehörteile!
 - 24 Sound-Effekte und eine Gegensprechanlage!
+- Über 40 cm groß und enthält mehr als 15 Zubehörteile!
 - Die Figuren können auf der funktionierenden Rolltreppe in die zweite Etage fahren!
 - Hol dir mit dem Supermarkt-Spielset von Bluey den fantasievollen Spielspaß direkt zu dir nach Hause!
 - Enthält exklusive Figuren: Supermarkt-Bluey und Bingo mit ihrem Lolli.

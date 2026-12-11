@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Waterbased print
-- Elastic waistband
 - Kann groß ausfallen – es wird empfohlen, eine Größe kleiner zu wählen.
 - Regular fit
+- Elastic waistband
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CMTM12L7{{</world>}}

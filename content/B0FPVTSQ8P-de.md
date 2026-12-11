@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Princess Kakamora 43293 | Spielzeug ab 9 Jahren Mädchen & Jungen 2 Blumentopf Figuren mit Kunstblumen als Zimmerdeko Geschenk für Kinder 407 Teile'
-date: 2026-12-09 23:06:07
+date: 2026-12-11 11:13:30
 image: 'https://m.media-amazon.com/images/I/51nx7XJHMEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPVTSQ8P/?tag=tolees0ca-21'
 descuento: '33.28'
-average: '26.985753424657531'
+average: '26.981621621621621'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

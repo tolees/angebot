@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Täglicher Gebrauch
 - Lang anhaltend
+- Täglicher Gebrauch
 - Einfache Bedienung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

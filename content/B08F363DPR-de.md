@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gesticktes Nike-Logo
+- Sport: Laufen
 - Universelle Erwachsenengröße
 - Alternativer Schal
-- Sport: Laufen
 - Maximale Komfort
+- Gesticktes Nike-Logo
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08F363DPR{{</world>}}

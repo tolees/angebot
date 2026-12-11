@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Dies ist ein langlebiges Kleidungsstück, das Sie für die kommenden Jahreszeiten genießen werden
-- Wir bieten nur die hochwertigsten Materialien
 - Klassischer Stil – reguläre Passform
+- Wir bieten nur die hochwertigsten Materialien
 - Dieser Klassiker ist in einer Vielzahl von Größen erhältlich
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

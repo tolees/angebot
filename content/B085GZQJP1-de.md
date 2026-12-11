@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Der Stretchanteil sorgt für guten Tragekomfort
 - Paspeltaschen
-- Mit konischer Beinform
+- Der Stretchanteil sorgt für guten Tragekomfort
 - Gut für einen lässigen Look
+- Mit konischer Beinform
 - Low Rise, schmale Oberschenkel, Beinenden
 
 [🛒 Hier!!]({{< param buyurl >}})

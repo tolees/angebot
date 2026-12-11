@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Aktivitätsindex: A (Hiking)
-- komfortable Passform, griffiges Profil
-- Wanderschuh für Tagestouren
 - gut dämpfende, robuste Wandersohle
+- komfortable Passform, griffiges Profil
+- Aktivitätsindex: A (Hiking)
+- Wanderschuh für Tagestouren
 - wasserdicht, atmungsaktiv
 
 [🛒 Hier!!]({{< param buyurl >}})

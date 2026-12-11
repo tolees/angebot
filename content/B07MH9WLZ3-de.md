@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Adjustable shoulder straps
-- Main compartment (drawstring, magnetic)
-- Kipling logo
 - Water repellent
 - 2 functional compartments (phone + pen)
+- Adjustable shoulder straps
+- Kipling logo
+- Main compartment (drawstring, magnetic)
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07MH9WLZ3{{</world>}}

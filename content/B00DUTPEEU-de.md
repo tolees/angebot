@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Lieferumfang: Sharkoon X-Rest Pro
-- Abmessungen: 135 x 130 x 265 mm (L x B x H); Gewicht: 240g
-- Stabiler Metall-Aufsteller
 - Passend für eine Vielzahl von Headsets und Kopfhörern
 - Rutschfester und kippsicherer Standfuß; Inklusive höhenverstellbarer Führung für Mauskabel
+- Stabiler Metall-Aufsteller
+- Abmessungen: 135 x 130 x 265 mm (L x B x H); Gewicht: 240g
+- Lieferumfang: Sharkoon X-Rest Pro
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00DUTPEEU{{</world>}}

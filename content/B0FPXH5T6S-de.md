@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Waldpilze 11505 | Bausatz für Erwachsene inkl. Fliegenpilz und Kunstblumen für Wohnzimmer- oder Schlafzimmer Deko Geschenkidee 806 Teile'
-date: 2026-12-09 11:38:17
+date: 2026-12-11 11:31:02
 image: 'https://m.media-amazon.com/images/I/51CELD8djyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FPXH5T6S-de LEGO Botanicals Waldpilze 11505 | Bausatz für Erwachsene...'
 sku: 'B0FPXH5T6S-de'
 tags: [ '🇩🇪', ]
-actualPrice: 53.85 EUR
+actualPrice: 53.88 EUR
 currency: EUR
-price: 53.85
+price: 53.88
 comparePrice: 79.99 EUR
 prodname: 'LEGO Botanicals Waldpilze 11505 | Bausatz für Erwachsene inkl. Fliegenpilz und Kunstblumen für Wohnzimmer- oder Schlafzimmer Deko Geschenkidee 806 Teile'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXH5T6S/?tag=tolees0ca-21'
-descuento: '32.68'
-average: '50.27467741935488'
+descuento: '32.64'
+average: '50.331904761904802'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -31,8 +31,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 - Geruchshemmendes Material
 - schnelltrocknend und antibakteriell
 - Sonnenschutz - UPF 40 Schutz
-- optimaler Feuchtigkeitstransport
 - Rundhalsausschnitt
+- optimaler Feuchtigkeitstransport
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07JKHK3L9{{</world>}}

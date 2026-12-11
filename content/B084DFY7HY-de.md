@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Einfacher Aufbau mit bebilderter Anleitung garantiert Puzzlespaß für Einsteiger und Fortgeschrittene
 - 216 teils knickbare Kunststoff-Puzzleteile und passende Zubehörteile wachsen zu einem stabilen Bauwerk
-- Maße ca. 29,5 x 27,5 x 19 cm - Schwierigkeitsgrad 3/5
 - Inklusive LED-Leuchtmodul, welches das Bauwerk von innen erstrahlen lässt
+- Maße ca. 29,5 x 27,5 x 19 cm - Schwierigkeitsgrad 3/5
 - Die nummerierten Kunststoff-Puzzleteile passen dank Easyclick Technology perfekt zusammen
 
 [🛒 Hier!!]({{< param buyurl >}})

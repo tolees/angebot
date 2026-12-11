@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JACK & JONES JPSTBRADLEY Sweat Cargo Shorts GMS JNR'
-date: 2026-11-13 22:02:50
+date: 2026-12-11 14:02:18
 image: 'https://m.media-amazon.com/images/I/31OpFObhiLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CBT6LV1T-de JACK & JONES JPSTBRADLEY Sweat Cargo Shorts GMS JNR'
 sku: 'B0CBT6LV1T-de'
 tags: [ '🇩🇪', ]
-actualPrice: 10.52 EUR
+actualPrice: 16.05 EUR
 currency: EUR
-price: 10.52
+price: 16.05
 comparePrice: 22.99 EUR
 prodname: 'JACK & JONES JPSTBRADLEY Sweat Cargo Shorts GMS JNR'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0CBT6LV1T/?tag=tolees0ca-21'
-descuento: '54.24'
-average: '12.353333333333332'
+descuento: '30.19'
+average: '13.277499999999998'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

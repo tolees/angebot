@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Pixar Kevin und Dug 43290 | Spielzeug ab 9 Jahren Mädchen & Jungen Spielzeug-Golden Retriever Hund & exotischer Vogel Zimmer Deko Geschenk 628 Teile'
-date: 2026-12-09 23:12:27
+date: 2026-12-11 11:18:54
 image: 'https://m.media-amazon.com/images/I/51ZWDRfkmZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FPXDZ8VH-de LEGO Disney Pixar Kevin und Dug 43290 | Spielzeug ab 9...'
 sku: 'B0FPXDZ8VH-de'
 tags: [ '🇩🇪', ]
-actualPrice: 33.7 EUR
+actualPrice: 24.99 EUR
 currency: EUR
-price: 33.7
+price: 24.99
 comparePrice: 59.99 EUR
 prodname: 'LEGO Disney Pixar Kevin und Dug 43290 | Spielzeug ab 9 Jahren Mädchen & Jungen Spielzeug-Golden Retriever Hund & exotischer Vogel Zimmer Deko Geschenk 628 Teile'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDZ8VH/?tag=tolees0ca-21'
-descuento: '43.82'
-average: '36.964639175257673'
+descuento: '58.34'
+average: '36.842448979591779'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

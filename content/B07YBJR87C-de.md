@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Schreibfarbe schwarz. Nachfüllbar mit Ersatzmine LR7
 - Ausgestattet mit Druckmechanik. Strichstärke 0, 35mm (0, 7 mm Kugeldurchmesser)
 - Besonders weich schreibend, trocknet schnell und überzeugt mit unvergleichbar leichtem Schreibgefühl
-- Schreibfarbe schwarz. Nachfüllbar mit Ersatzmine LR7
 - Das ideale Geschenk für Sie und Ihn
 - Hochwertiges Metallgehäuse - Klassisches Design - Hochwertig verarbeitet
 

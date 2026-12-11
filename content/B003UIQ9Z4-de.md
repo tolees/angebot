@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- 21x29, 7cm
 - 96 Blatt 90g, kariert Kirschrot
+- Age Bag
 - Heft broschiert
 - DIN A4
-- 21x29, 7cm
-- Age Bag
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B003UIQ9Z4{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'HUGO Analog Quarzuhr für Herren mit Schwarzes Edelstahlarmband - 1530187'
-date: 2026-11-30 00:11:30
+date: 2026-12-11 10:04:59
 image: 'https://m.media-amazon.com/images/I/41ZPJQSK60L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B08X4LMQJ2/?tag=tolees0ca-21'
 descuento: '52.21'
-average: '112.07514285714468'
+average: '111.07277777777956'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

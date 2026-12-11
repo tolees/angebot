@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips Toaster Edelstahl 7 Bräunungsstufen | 2 Schlitze Brötchenaufsatz Mit Auftaufunktion Liftfunktion Abschaltautomatik für knusprige Toasts HD2637/90'
-date: 2026-11-13 10:02:06
+date: 2026-12-11 03:02:34
 image: 'https://m.media-amazon.com/images/I/31lhopWsTmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B01J5FFW9Y/?tag=tolees0ca-21'
 descuento: '20.00'
-average: '41.30125000000006'
+average: '41.155555555555608'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

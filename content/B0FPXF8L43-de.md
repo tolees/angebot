@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft Zombieverlies 21587 | Spielzeug ab 8 Jahren Jungen & Mädchen Spielset mit 3 Zombies Krieger & Videospielzubehör Gaming-Geschenk 284 Teile'
-date: 2026-12-09 23:13:15
+date: 2026-12-11 11:19:56
 image: 'https://m.media-amazon.com/images/I/41oTNU2BK6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXF8L43/?tag=tolees0ca-21'
 descuento: '36.68'
-average: '18.561731601732'
+average: '18.565407725322281'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -28,15 +28,15 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Textilfutter
-- PrimaLoft Isolation
 - Gewicht: 540 g (Größe 42 2/3)
-- Besteht zu mindestens 20 % aus recycelten und erneuerbaren Materialien
-- Reguläre Passform
-- Traxion Außensohle
-- Sprengung: 10 mm (Rückfußhöhe: 25 mm / Vorfußhöhe: 15 mm)
 - COLD.RDY und wasserabweisendes Finish
 - Obermaterial aus Wildleder
+- Textilfutter
+- Reguläre Passform
+- Sprengung: 10 mm (Rückfußhöhe: 25 mm / Vorfußhöhe: 15 mm)
+- Besteht zu mindestens 20 % aus recycelten und erneuerbaren Materialien
+- PrimaLoft Isolation
+- Traxion Außensohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CKXXYR2K{{</world>}}

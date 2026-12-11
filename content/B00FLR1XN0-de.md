@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Farblich abgesetzte TPR-Außensohle
 - Charakteristische Winkel
+- Farblich abgesetzte TPR-Außensohle
 - Atmungsaktives Obermaterial aus Mikrofaser
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

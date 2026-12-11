@@ -1,7 +1,7 @@
 ---
 layout: post
-title: 'AIMILER Wallbox 11kW mit App 400V 8-16A 3 phasig 7 6M Mobile Ladestation CE Typ 2 Ladekabel IP66 OLED EV Ladegerät Portabel/Wandmontage für Model Y/3 ID.3/4/5 MG4 Zoe und andere PHEV/EV Schwarz'
-date: 2026-11-13 10:02:00
+title: 'AIMILER Wallbox 11kW mit App 400V 8-16A 3 phasig 7 6M Mobile Ladestation Typ 2 Ladekabel IP66 OLED EV Ladegerät Portabel/Wandmontage für Model Y/3 ID.3/4/5 MG4 Zoe und andere PHEV/EV Schwarz'
+date: 2026-12-11 03:02:28
 image: 'https://m.media-amazon.com/images/I/417GN9uxXyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0F66SBFVZ-de AIMILER Wallbox 11kW mit App 400V 8-16A 3 phasig 7 6M...'
 sku: 'B0F66SBFVZ-de'
 tags: [ '🇩🇪', ]
-actualPrice: 199.99 EUR
+actualPrice: 184.28 EUR
 currency: EUR
-price: 199.99
+price: 184.28
 comparePrice: 239.99 EUR
-prodname: 'AIMILER Wallbox 11kW mit App 400V 8-16A 3 phasig 7 6M Mobile Ladestation CE Typ 2 Ladekabel IP66 OLED EV Ladegerät Portabel/Wandmontage für Model Y/3 ID.3/4/5 MG4 Zoe und andere PHEV/EV Schwarz'
+prodname: 'AIMILER Wallbox 11kW mit App 400V 8-16A 3 phasig 7 6M Mobile Ladestation Typ 2 Ladekabel IP66 OLED EV Ladegerät Portabel/Wandmontage für Model Y/3 ID.3/4/5 MG4 Zoe und andere PHEV/EV Schwarz'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0F66SBFVZ/?tag=tolees0ca-21'
-descuento: '16.67'
-average: '192.14000000000002'
+descuento: '23.21'
+average: '189.52'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

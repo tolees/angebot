@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Marvel Ultron vs. Iron Man 11209 | Spielzeug ab 4 Jahren für Jungen und Mädchen Superhelden Bausatz mit Mech Actionfigur & 2 Minifiguren Geschenk 96 Teile'
-date: 2026-12-09 23:16:25
+date: 2026-12-11 11:13:05
 image: 'https://m.media-amazon.com/images/I/51ANVbfNQfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXHGKFW/?tag=tolees0ca-21'
 descuento: '33.02'
-average: '13.446250000000028'
+average: '13.442941176470615'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

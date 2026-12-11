@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Doppelte kugelsichere Anti-Beschlag-Linse
 - Definierte Färbung entsprechend dem natürlichen Lichtgrad
+- Doppelte kugelsichere Anti-Beschlag-Linse
 - Universeller Ersatz für alle Leatt Speed-Masken
 
 [🛒 Hier!!]({{< param buyurl >}})

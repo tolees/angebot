@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Eisenquelle
 - Ohne Fett im Ofen geröstet und mit Salz verfeinert
 - Der extra feine Genuss zum Teilen und Anbieten
+- Eisenquelle
 - Feine Pistazien in Schale
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

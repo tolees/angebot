@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Yoda Büste 75438 | Bausatz für Erwachsene Modellbau mit grünem Lichtschwert und sammelbarer Jedi Minifigur DIY Deko Geschenk 399 Teile'
-date: 2026-12-01 11:30:42
+date: 2026-12-10 15:36:57
 image: 'https://m.media-amazon.com/images/I/41D7Q3smNnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFW8XB/?tag=tolees0ca-21'
 descuento: '37.51'
-average: '25.642222222222266'
+average: '25.607894736842145'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

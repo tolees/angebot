@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Robuster, pulverbeschichteter Stahlrahmen mit Querstreben und Rohr-in-Rohr-Verstärkung
+- 158 kg Tragfähigkeit
 - Zusammenklappbar für einen schnellen und einfachen Transport und Lagerung; mit extra Handgriff zum Tragen
 - Abriebfeste Fußkappen zum Schutz des Bodens und der Oberfläche
-- 158 kg Tragfähigkeit
-- Robuster, pulverbeschichteter Stahlrahmen mit Querstreben und Rohr-in-Rohr-Verstärkung
 - 4er-Set Klappstühle aus geformtem Kunststoff und Metall für zusätzliche Sitzgelegenheiten bei Partys, Veranstaltungen und mehr
 
 [🛒 Hier!!]({{< param buyurl >}})

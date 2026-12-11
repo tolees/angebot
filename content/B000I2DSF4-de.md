@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Strichstärke: 0,5mm
 - Mine für Druckbleistifte
+- Strichstärke: 0,5mm
 - Härtegrad: HB
 - Stabile und elastische Hi-Polymer SUPER Mine
 - Dose mit 12 Minen

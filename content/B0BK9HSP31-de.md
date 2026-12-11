@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gepolsterter Schuhkragen
 - Halbhoher Schaft
 - Formstrip an der Innen- und Außenseite
+- Gepolsterter Schuhkragen
 - Obermaterial aus Veloursleder
 
 [🛒 Hier!!]({{< param buyurl >}})

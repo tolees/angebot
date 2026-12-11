@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Super Mario: Mario Kart – Luigi & Turboflitzer 72050 | Bausatz für Erwachsene Nintendo Figur und Auto Modellbau sammelbares Gaming Merch Geschenkidee für Männer 2234 Teile'
-date: 2026-12-09 11:38:10
+date: 2026-12-10 15:37:19
 image: 'https://m.media-amazon.com/images/I/41A1pGeZ6jL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGBHMZ/?tag=tolees0ca-21'
 descuento: '36.17'
-average: '118.8411111111111'
+average: '118.446'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

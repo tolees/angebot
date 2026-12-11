@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Insta360 Mini-Akku-Griff'
-date: 2026-11-17 14:02:22
+date: 2026-12-10 22:04:44
 image: 'https://m.media-amazon.com/images/I/21gPmt2-SRL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -12,14 +12,14 @@ tags: [ '🇩🇪', ]
 actualPrice: 33.99 EUR
 currency: EUR
 price: 33.99
-comparePrice: 39.99 EUR
+comparePrice: 51.99 EUR
 prodname: 'Insta360 Mini-Akku-Griff'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FLDBN7W5/?tag=tolees0ca-21'
-descuento: '15.00'
-average: '44.49'
+descuento: '34.62'
+average: '42.39'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

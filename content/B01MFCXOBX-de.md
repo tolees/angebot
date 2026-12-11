@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Grüntee mit charakteristisch gerollten Blättern
-- Bioland-Qualität
 - Besitzt einen kräftig-herben Geschmack
-- Unfermentierter Tee
 - Höchsten Koffeingehalt unter den grünen Tees
+- Unfermentierter Tee
+- Bioland-Qualität
+- Grüntee mit charakteristisch gerollten Blättern
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B01MFCXOBX{{</world>}}

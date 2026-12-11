@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Olivia Rodrigos Geheimer Koffer 43030 | Spielzeug ab 10 Jahren Mädchen & Jungen Koffer Mikrofon Schallplatte Megafon Fernseher Minifigur Geschenk 1085 Teile'
-date: 2026-12-09 23:04:08
+date: 2026-12-10 23:07:40
 image: 'https://m.media-amazon.com/images/I/41MQFGldthL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGS919V3/?tag=tolees0ca-21'
 descuento: '37.50'
-average: '51.516000000000055'
+average: '51.478780487804933'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

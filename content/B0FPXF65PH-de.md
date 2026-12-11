@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions The Fast and The Furious Toyota Supra MK4 77260 | Spielzeug ab 10 Jahren Jungen & Mädchen Modellbau mit Bryan O Conner Minifigur Auto Spielzeug MINT Geschenk 292 Teile'
-date: 2026-12-10 08:51:42
+date: 2026-12-11 11:19:38
 image: 'https://m.media-amazon.com/images/I/51Sz6S8fQZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXF65PH/?tag=tolees0ca-21'
 descuento: '39.66'
-average: '18.481666666666673'
+average: '18.418000000000003'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

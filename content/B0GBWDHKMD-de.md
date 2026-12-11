@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hergestellt in den USA.
-- Die folgenden Informationen gelten für jede Einheit pro Packung
-- Die proprietäre Nanobehandlung von Ernie Ball weist Öle ab, widersteht Korrosion und hält Ihren Ton länger lebendig
-- Ultrahochfester Stahlkerndraht und glatte Saiten
 - Verstärkte Kugelenden minimieren ein Verrutschen und Brechen der einfachen Saiten.
 - Legendärer Slinky-Ton und Spielgefühl, gepaart mit ultimativer Stärke für lange Haltbarkeit
+- Die folgenden Informationen gelten für jede Einheit pro Packung
+- Ultrahochfester Stahlkerndraht und glatte Saiten
+- Hergestellt in den USA.
+- Die proprietäre Nanobehandlung von Ernie Ball weist Öle ab, widersteht Korrosion und hält Ihren Ton länger lebendig
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0GBWDHKMD{{</world>}}

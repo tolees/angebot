@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Ergonomische Stiftform liegt gut in der Hand
-- Zum Kleben nahezu aller Materialien: Papier, Textilien, Holz, Metall, Kunststoff, Stein
-- Optimale kabellose Bewegungsfreiheit: bis zu 6 Klebestifte können mit 1 Akkuladung geschmolzen werden
 - Lieferumfang: Micro-USB-Lader;4 Schmelzkleber UltraPower;Kartonschachtel
+- Zum Kleben nahezu aller Materialien: Papier, Textilien, Holz, Metall, Kunststoff, Stein
+- Ergonomische Stiftform liegt gut in der Hand
+- Optimale kabellose Bewegungsfreiheit: bis zu 6 Klebestifte können mit 1 Akkuladung geschmolzen werden
 - Sehr kurze Aufheizzeit, nach nur 15 Sekunden einsatzbereit
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

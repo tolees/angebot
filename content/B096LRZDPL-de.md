@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - 80 Minuten wasserfest
+- Natürlicher Piña Colada-Duft
+- Sunscreen Spray SPF 30
 - Breitspektrum-LSF 30 UVA/UVB-Schutz
 - Leichte Sprühanwendung, ideal für Outdoor-Aktivitäten
-- Sunscreen Spray SPF 30
-- Natürlicher Piña Colada-Duft
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B096LRZDPL{{</world>}}

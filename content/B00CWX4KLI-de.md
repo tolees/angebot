@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mit Polyester Faserspitze
-- Integrierter Radierer in der Kappe
-- Thermosensitive Tinte
 - Spitzenstärke: M
 - Tintenfluss über Mehrkanalsystem
+- Integrierter Radierer in der Kappe
+- Thermosensitive Tinte
+- Mit Polyester Faserspitze
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00CWX4KLI{{</world>}}

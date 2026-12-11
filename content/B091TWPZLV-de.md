@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JACK & JONES Herren Jjerush Blokerende Hood Bomber Jacke Navy XXL EU'
-date: 2026-11-29 14:11:08
+date: 2026-12-11 00:02:17
 image: 'https://m.media-amazon.com/images/I/31aFX8zJlZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B091TWPZLV-de JACK & JONES Herren Jjerush Blokerende Hood Bomber Jacke...'
 sku: 'B091TWPZLV-de'
 tags: [ '🇩🇪', ]
-actualPrice: 35.66 EUR
+actualPrice: 31.99 EUR
 currency: EUR
-price: 35.66
+price: 31.99
 comparePrice: 49.99 EUR
 prodname: 'JACK & JONES Herren Jjerush Blokerende Hood Bomber Jacke Navy XXL EU'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B091TWPZLV/?tag=tolees0ca-21'
-descuento: '28.67'
-average: '36.807894736842194'
+descuento: '36.01'
+average: '36.567000000000078'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

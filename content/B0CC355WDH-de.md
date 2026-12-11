@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mittlere Taille
-- Gürtelschlaufen
 - Materialzusammensetzung: 64% Viskose, 31% Polyester, 5% Elasthan
+- Gürtelschlaufen
 - Slim Fit
 - Chino Hose
+- Mittlere Taille
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CC355WDH{{</world>}}

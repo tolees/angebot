@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - 12 Stück selbstklebende Notizbücher
-- Jeder Block enthält 100 Blatt
 - Wiederverwendbar
+- Jeder Block enthält 100 Blatt
 - Insgesamt 1200 Blatt pro Packung.
 
 [🛒 Hier!!]({{< param buyurl >}})

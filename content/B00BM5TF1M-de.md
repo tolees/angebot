@@ -28,16 +28,16 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Auch für Fahrräder mit Oversize und Y-Rahmen bis Ø6 cm geeignet
+- Faltbar - mit Transporttasche
+- E-Bike geeignet (Lastverteilung beachten)
 - Zum Transportieren von Fahrrädern auf der Anhängerkupplung
+- Eigengewicht: ca. 21kg
+- Max. Reifenbreite in der Schiene: Bis 2,2 Zoll
+- Auch für Fahrräder mit Oversize und Y-Rahmen bis Ø6 cm geeignet
 - Nutzlast: 60kg
 - Abklappmechanismus mit Fußpedal-Bedienung
 - mit Schnellverschluss - Abschließbar
-- Eigengewicht: ca. 21kg
-- Faltbar - mit Transporttasche
 - komplett vormontiert
-- E-Bike geeignet (Lastverteilung beachten)
-- Max. Reifenbreite in der Schiene: Bis 2,2 Zoll
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B00BM5TF1M{{</world>}}

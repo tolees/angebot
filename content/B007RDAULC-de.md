@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Kenko Extension Tubes can conveniently turn a regular lens into a macro lens.
-- Mount: Micro 4/3 / Supported Sensor Size: APS-C
-- Made in Japan
 - Very useful for macro photography
+- Kenko Extension Tubes can conveniently turn a regular lens into a macro lens.
+- Made in Japan
+- Mount: Micro 4/3 / Supported Sensor Size: APS-C
 - Consisting of two rings in 10mm and 16mm
 
 [🛒 Hier!!]({{< param buyurl >}})

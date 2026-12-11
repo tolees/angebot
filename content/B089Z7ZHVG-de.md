@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Elastischer Bund mit Zugband für individuellen Komfort
 - Seitentaschen
-- PUMA Cat Logodruck mit Hitzetransfer-Technik auf dem linken Bein
 - Normale Passform
+- PUMA Cat Logodruck mit Hitzetransfer-Technik auf dem linken Bein
 - Beinabschluss über dem Knie
 
 [🛒 Hier!!]({{< param buyurl >}})

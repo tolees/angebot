@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Reguläre Passform
 - Abriebfeste Non Marking Gummiaußensohle
-- Textilfutter
 - Schnürsenkel
+- Textilfutter
 - Obermaterial aus Synthetikleder
+- Reguläre Passform
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0B31SY83G{{</world>}}

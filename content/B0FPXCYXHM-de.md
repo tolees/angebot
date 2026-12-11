@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Lightning McQueen 77255 | Spielzeug ab 9 Jahren für Jungen & Mädchen Auto Spielset von Cars DIY Deko für Kinderzimmer kreatives Geschenk 270 Teile'
-date: 2026-12-02 15:31:59
+date: 2026-12-11 11:17:59
 image: 'https://m.media-amazon.com/images/I/512VDBVzNiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCYXHM/?tag=tolees0ca-21'
 descuento: '35.73'
-average: '19.0163333333333'
+average: '18.99950819672128'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Fortnite KIT 77081 | Spielzeug ab 12 Jahren Jungen & Mädchen interaktive Figur mit Power Klaue Spitzhacke Deko Gamer Geschenk 1230 Teile'
-date: 2026-11-27 11:59:43
+date: 2026-12-10 15:35:34
 image: 'https://m.media-amazon.com/images/I/51cHtQM63YL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FPXCX3LT-de LEGO Fortnite KIT 77081 | Spielzeug ab 12 Jahren Jungen &...'
 sku: 'B0FPXCX3LT-de'
 tags: [ '🇩🇪', ]
-actualPrice: 64.99 EUR
+actualPrice: 61.97 EUR
 currency: EUR
-price: 64.99
+price: 61.97
 comparePrice: 99.99 EUR
 prodname: 'LEGO Fortnite KIT 77081 | Spielzeug ab 12 Jahren Jungen & Mädchen interaktive Figur mit Power Klaue Spitzhacke Deko Gamer Geschenk 1230 Teile'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCX3LT/?tag=tolees0ca-21'
-descuento: '35.00'
-average: '66.771923076923031'
+descuento: '38.02'
+average: '66.59407407407403'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

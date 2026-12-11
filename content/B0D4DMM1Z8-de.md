@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Dämpfende Zwischensohle
 - Vulkanisierte Gummiaußensohle
-- Textilfutter
 - Obermaterial aus Synthetikleder
+- Textilfutter
 - Reguläre Passform
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

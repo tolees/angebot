@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schlitz am Rücken
 - Extralanger Trenchcoat von ONLY
+- Schlitz am Rücken
 - Lässig weit geschnitten
 - Knopfleiste vorn - Zwei Schulterriegel
 

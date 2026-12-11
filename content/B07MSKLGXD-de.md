@@ -28,16 +28,16 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Absatzform: Flat
-- Absatzhöhe: 3.5 centimeters
-- Innenmaterial: Canvas
-- not_water_resistant
 - Verschluss: Lace-up
-- Fit: Bedenken Sie, dass Geox-Schuhe eine bequeme Passform haben, daher empfehlen wir, eine halbe Größe zu wählen
-- 28.5 centimeters
+- not_water_resistant
 - Sohle: Synthetic
+- 28.5 centimeters
 - 13 centimeters
+- Innenmaterial: Canvas
+- Absatzform: Flat
 - Obermaterial: Smooth Leather
+- Fit: Bedenken Sie, dass Geox-Schuhe eine bequeme Passform haben, daher empfehlen wir, eine halbe Größe zu wählen
+- Absatzhöhe: 3.5 centimeters
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07MSKLGXD{{</world>}}

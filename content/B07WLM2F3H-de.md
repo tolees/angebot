@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Material: Polyester
-- Reguläre Passform
-- Die Dri-FIT-Technologie sorgt für trockenen Tragekomfort
 - Age range description: Erwachsener
+- Die Dri-FIT-Technologie sorgt für trockenen Tragekomfort
+- Reguläre Passform
+- Material: Polyester
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07WLM2F3H{{</world>}}

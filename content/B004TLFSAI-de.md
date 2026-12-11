@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Teste deine Reaktionen, Schnelligkeit ist der Schlüssel
-- 2-4 Spieler
-- Ab 8 Jahren
 - Ligretto ist schnell, macht Spaß und ist leicht zu erlernen
 - Füge ein weiteres Pack hinzu und 4 weitere Spieler können mitspielen
+- Teste deine Reaktionen, Schnelligkeit ist der Schlüssel
+- Ab 8 Jahren
+- 2-4 Spieler
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B004TLFSAI{{</world>}}

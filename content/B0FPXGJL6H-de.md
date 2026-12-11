@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Cristiano Ronaldo – Fußball-Highlights 43012 | Spielzeug ab 10 Jahren Jungen & Mädchen 3D Modellbau mit Minifigur zum Sammeln Kinderzimmer Deko Geschenk 490 Teile'
-date: 2026-12-09 23:14:46
+date: 2026-12-11 11:29:09
 image: 'https://m.media-amazon.com/images/I/51J2i5B3lEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGJL6H/?tag=tolees0ca-21'
 descuento: '36.68'
-average: '20.04868686868684'
+average: '20.038099999999972'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

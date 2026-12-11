@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Äußerst effizient für Metallarbeiter: Lange Lebensdauer
+- Mit 22,23 mm Bohrungsdurchmesser für Standard Winkelschleifer mit Spannmutter
 - Konzipiert für das Schleifen von Metall
 - Zum Schleifen von Metall und Stahl, z. B. beim Entgraten und Abtragen von Schweißnähten
-- Mit 22,23 mm Bohrungsdurchmesser für Standard Winkelschleifer mit Spannmutter
 - Lieferumfang: PRO Metal Schruppscheibe, 230 x 6 x 22.23 mm
 
 [🛒 Hier!!]({{< param buyurl >}})

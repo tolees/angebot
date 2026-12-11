@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Seerosen 11511 | Spielzeug ab 9 Jahren Mädchen & Jungen Kunstblumen und künstliche Topfpflanzen in transparenten Vasen Geschenk 259 Teile'
-date: 2026-12-09 23:16:48
+date: 2026-12-11 11:14:23
 image: 'https://m.media-amazon.com/images/I/417NEn54koL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXL53FK/?tag=tolees0ca-21'
 descuento: '40.01'
-average: '26.226190476190503'
+average: '26.199882352941202'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

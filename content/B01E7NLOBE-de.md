@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Betriebstemperatur : 0 - 40 °C
-- Kabellose Aufnahmemöglichkeit - 4 Kanäle, 3 Gruppen
-- Bis zu 90° schwenkbar - Indirektes Blitzen für natürliche Aufnahmen mit weicher Ausleuchtung
-- LED Licht - für die Videoaufzeichnung oder bei schwacher Beleuchtung
 - Blitzgerät
+- LED Licht - für die Videoaufzeichnung oder bei schwacher Beleuchtung
+- Bis zu 90° schwenkbar - Indirektes Blitzen für natürliche Aufnahmen mit weicher Ausleuchtung
+- Kabellose Aufnahmemöglichkeit - 4 Kanäle, 3 Gruppen
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B01E7NLOBE{{</world>}}

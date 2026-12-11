@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Rieker 03354
 - Kombinierbar zu vielen Outfits
 - Warm
 - Gute Qualität
-- Rieker
 - Qualitativ hochwertige Materialien
-- Rieker 03354
+- Rieker
 - Passend für den Winter
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

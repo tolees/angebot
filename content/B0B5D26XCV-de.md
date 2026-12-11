@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- M Nk Df Acd23 Trk Jkt K
-- Gute Qualität
 - Leicht und atmungsaktiv
+- Gute Qualität
+- M Nk Df Acd23 Trk Jkt K
 - Weich und atmungsaktiv
 - Bietet hohe Atmungsaktivität
 

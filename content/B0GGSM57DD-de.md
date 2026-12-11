@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Princess Adventskalender 2026 | 43298 | Spielzeug ab 5 Jahren Mädchen & Jungen 24 Überraschungen mit 4 Minipuppen und 4 Tierfiguren Weihnachten 290 Teile'
-date: 2026-11-30 23:47:32
+date: 2026-12-10 15:35:20
 image: 'https://m.media-amazon.com/images/I/51Xnlis1BOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGSM57DD/?tag=tolees0ca-21'
 descuento: '48.59'
-average: '24.24'
+average: '22.096666666666664'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

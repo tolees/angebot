@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- ANWENDUNGSHINWEISE: Gib ein wenig Seife auf die nassen Hände, schäume sie auf und spüle sie gründlich ab.
-- HYGIENE: Hygienische Handseife
-- DERMATOLOGISCH GETESTET: Für jeden Hauttyp geeignet
 - 2 x 1000 ml NACHFÜLLPACK: 70 % weniger Verpackung als bei Flaschen
+- DERMATOLOGISCH GETESTET: Für jeden Hauttyp geeignet
 - REZEPTUR MIT PFLEGENDER FEUCHTIGKEIT: Schützt die Haut vor exzessiver Trockenheit, sodass sich die Hände genährt und weich anfühlen
+- HYGIENE: Hygienische Handseife
+- ANWENDUNGSHINWEISE: Gib ein wenig Seife auf die nassen Hände, schäume sie auf und spüle sie gründlich ab.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CS6CC4VY{{</world>}}

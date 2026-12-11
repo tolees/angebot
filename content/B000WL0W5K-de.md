@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Kein Spitzen erforderlich
 - Mine nach Gebrauch zum Schutz einschiebbar
-- Wasserlöslich
 - Nachfüllbar
+- Wasserlöslich
+- Kein Spitzen erforderlich
 - Druckstift mit bequemer Einhandbedienung
 
 [🛒 Hier!!]({{< param buyurl >}})

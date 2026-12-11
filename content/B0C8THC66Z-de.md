@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Elastische Schnürsenkel
-- Gummispitze
 - Schaumstoff-Zwischensohle
+- Gummispitze
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0C8THC66Z{{</world>}}

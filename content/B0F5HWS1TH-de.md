@@ -28,12 +28,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Für langanhaltenden Hochglanz, Angenehmer Vanilleduft
-- Schützt vor schädigenden Stoffen, die zu Rissbildung und Ausbleichen führen können
-- Die folgenden Informationen gelten für jede Einheit pro Packung
-- Extra-Glanzverstärker für intensiven, glatten, gleichmäßigen Glanz
-- Praktisch: kein Wischen, kein Abwaschen, kein Schmutz
 - La siguiente información se aplica a cada unidad del paquete
+- Extra-Glanzverstärker für intensiven, glatten, gleichmäßigen Glanz
+- Die folgenden Informationen gelten für jede Einheit pro Packung
+- Schützt vor schädigenden Stoffen, die zu Rissbildung und Ausbleichen führen können
+- Praktisch: kein Wischen, kein Abwaschen, kein Schmutz
+- Für langanhaltenden Hochglanz, Angenehmer Vanilleduft
 - Pflegt und erhält den satten Schwarzton Ihrer Reifen
 
 [🛒 Hier!!]({{< param buyurl >}})

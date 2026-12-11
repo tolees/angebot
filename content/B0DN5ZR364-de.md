@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Energieeffizienter Motor für kraftvolles Mähen
-- Lieferumfang: UniversalRotak 37-555, Karton
 - Sauberes Mähen an Kanten und Wänden
+- Lieferumfang: UniversalRotak 37-555, Karton
 - Klappbare Griffe zum Verstauen an engen Orten
 - Tragegriff zum einfachen Anheben der leichten Maschine
 

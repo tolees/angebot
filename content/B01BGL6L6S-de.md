@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Up to 120 decibel
-- Very samll, very light
-- Easy to carry, you can put it on a keychain
 - Upgraded high quality material, very strong
+- Easy to carry, you can put it on a keychain
+- Very samll, very light
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B01BGL6L6S{{</world>}}

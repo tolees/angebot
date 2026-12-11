@@ -28,14 +28,14 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gewicht: 291 g (Größe 42 2/3)
-- Reguläre Passform
-- Schnürsenkel
-- Adiwear Außensohle
-- Sprengung: 9 mm (Rückfußhöhe 33 mm / Vorfußhöhe 24 mm)
-- Futter aus Synthetik und Textil
 - LIGHTMOTION Dämpfung
 - Obermaterial aus Synthetik und Textil-Mesh
+- Sprengung: 9 mm (Rückfußhöhe 33 mm / Vorfußhöhe 24 mm)
+- Reguläre Passform
+- Schnürsenkel
+- Futter aus Synthetik und Textil
+- Adiwear Außensohle
+- Gewicht: 291 g (Größe 42 2/3)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CYTBNLTZ{{</world>}}

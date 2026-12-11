@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - HELLY TECH-SCHUTZ
+- Gedrucktes HH-Logo
 - Verstellbare Manschette mit Druckknöpfen
 - Verstellbare Kapuze
 - YKK-VISLON
-- Gedrucktes HH-Logo
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BKLRMNFC{{</world>}}

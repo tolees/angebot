@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- FotoUltra Isdin
-- Sunscreen
 - 690018049
+- Sunscreen
+- FotoUltra Isdin
 - Marke Beauty-Produkte ISDIN
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

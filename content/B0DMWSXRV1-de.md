@@ -30,9 +30,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Selbstaufladung mit bis zu 90W für effizientes Wiederaufladen
 - Zwei Anschlüsse mit einer Gesamtausgangsleistung von bis zu 165W
+- Schlankes Design mit farbiger Akkustatusanzeige
 - Bis zu 120W Ausgangsleistung über integriertes Kabel
 - Intelligente Temperaturregelung Bleibt kühl für sicheren Gebrauch
-- Schlankes Design mit farbiger Akkustatusanzeige
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DMWSXRV1{{</world>}}

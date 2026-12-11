@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Passend für die Schneider-Schirme: Monaco 300 x 300 cm, Barbados, Bermuda, Rhodos Junior-Serie, Rhodos Twist-Serie, Rhodos, Rhodos Blacklight, Rhodos Rondo und Rhodos Smart
-- Gesamthöhe ca. 55 cm
 - Universal-Bodendübel zum Eindrehen
+- Gesamthöhe ca. 55 cm
 - Zur stabilen und sicheren Befestigung von Ampelschirmen
+- Passend für die Schneider-Schirme: Monaco 300 x 300 cm, Barbados, Bermuda, Rhodos Junior-Serie, Rhodos Twist-Serie, Rhodos, Rhodos Blacklight, Rhodos Rondo und Rhodos Smart
 - Montageplatte ca. 16 x 16 cm
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Gefüllt: Ja
+- Artikelbezeichnung: Zettelkasten Trend
 - Breite: 100 mm
 - Verwendung für Papiergrößen: 90x90mm
-- Gefüllt: Ja
 - max. Anzahl der Blätter: 800 Stück
-- Artikelbezeichnung: Zettelkasten Trend
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B005HF4VUI{{</world>}}

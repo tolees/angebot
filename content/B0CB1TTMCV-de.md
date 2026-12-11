@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Skechers Logo
 - Flaches, weiches Obermaterial aus Funktionsmesh mit Bungee-Schnürung
+- Skechers Logo
 - Leichte, flexible und stoßdämpfende Zwischensohle
 - Flexible Traktionslaufsohle aus Gummi
 - Drei cm hoher Absatz

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Meerestiere: Wunderschöne Delfine 31385 | Spielzeug ab 9 Jahren für Mädchen & Jungen 3 Bauoptionen: Delfine Seepferdchen oder Krabbe Geschenk für Kinder 542 Teile'
-date: 2026-12-09 23:06:27
+date: 2026-12-11 11:14:08
 image: 'https://m.media-amazon.com/images/I/51RJH7TslJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXBJSJ8/?tag=tolees0ca-21'
 descuento: '34.01'
-average: '32.837622950819814'
+average: '32.838861788618033'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

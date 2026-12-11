@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - 50 ml Creme
-- freiverkäuflich
 - PZN-04853573
+- freiverkäuflich
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B002WDIKAK{{</world>}}

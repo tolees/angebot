@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Angriffskreuzer der Venator-Klasse 75441 | Bausatz für Erwachsene Modellbau-Set des republikanischen Kriegsschiffs Deko für Wohnzimmer & Regal Geschenk 643 Teile'
-date: 2026-12-09 23:06:33
+date: 2026-12-11 11:14:16
 image: 'https://m.media-amazon.com/images/I/41k0sIDeezL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXBMXFN/?tag=tolees0ca-21'
 descuento: '37.93'
-average: '51.618875000000053'
+average: '51.594567901234619'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

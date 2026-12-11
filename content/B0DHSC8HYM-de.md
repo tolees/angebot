@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Rebel U-Wing Starfighter 75399 | Spielzeug ab 8 Jahren Jungen & Mädchen mit 3 Minifiguren inkl. Cassian Andor & K-2SO Droidenfigur Geschenk 594 Teile'
-date: 2026-12-08 23:22:39
+date: 2026-12-10 19:29:02
 image: 'https://m.media-amazon.com/images/I/51caaOulH8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0DHSC8HYM/?tag=tolees0ca-21'
 descuento: '35.72'
-average: '46.030512820512449'
+average: '46.004499999999638'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

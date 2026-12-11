@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Deutsche Verpackung. Deutsche Anleitung. Deutsch spielbar.
 - Zerstöre gigantische Maschinen und vernichte Mutanten mit deinen Fähigkeiten und fortschrittlichen Waffen.
-- AT PEGI 18 UNCUT Edition. Kein USK Logo auf der Verpackung
 - Instinktiv geführte, spektakuläre und unerbittlich harte Kämpfe.
+- AT PEGI 18 UNCUT Edition. Kein USK Logo auf der Verpackung
 - Eine gleichermaßen irrsinnige und grandiose utopische Welt.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

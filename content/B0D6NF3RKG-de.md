@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Breathable
 - Leichte Schuhe
+- Breathable
 - Verschluss mit Schnürsenkeln und Reißverschluss, Herausnehmbare Innensohle
 - Schnelles und einfaches Anziehen
 

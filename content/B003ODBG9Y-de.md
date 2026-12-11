@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- für alle Sportarten
 - verschafft sofortige Linderung, Schmerzlinderung
+- Kältespray, Eisspray
 - sofortiger Kühleffekt
 - handlich klein
-- Kältespray, Eisspray
-- für alle Sportarten
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B003ODBG9Y{{</world>}}

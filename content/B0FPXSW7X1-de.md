@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars 75423 SMART Play: Luke s Red Five X-Wing - All-in-One Interactive Toy Set incl. SMART Brick 5 Tags 2 Minifigures & Charger - Gift Idea for 6+ Year Old Boys Girls & Adult Fans'
-date: 2026-12-09 23:17:04
+date: 2026-12-11 11:14:52
 image: 'https://m.media-amazon.com/images/I/51Rzh9aF+7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXSW7X1/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '68.298787878787849'
+average: '68.054411764705847'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

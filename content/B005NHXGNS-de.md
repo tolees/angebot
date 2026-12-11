@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Die Schneideklingen sind geeignet für den Dremel VersaTip 2000 als Alternative zum klassischen Lötkolben.
-- Die Dremel Lötspitzen sind für anspruchsvolle Detaillarbeiten wie für die Verzierung von Leder, Spanplatten, Hartzholz sowie Weichholz geeignet.
-- Lieferumfang: 4x Dremel Lötspitzen (204)
 - Mit den Schneideklingen können unterschiedliche Anwendungen ausgeführt werden, wie beispielsweise das Zeichnen, Schattieren oder Streifen.
+- Die Dremel Lötspitzen sind für anspruchsvolle Detaillarbeiten wie für die Verzierung von Leder, Spanplatten, Hartzholz sowie Weichholz geeignet.
+- Die Schneideklingen sind geeignet für den Dremel VersaTip 2000 als Alternative zum klassischen Lötkolben.
+- Lieferumfang: 4x Dremel Lötspitzen (204)
 - Die Schneidespitzen eignen sich für verschiedene Aufgaben, dank der unterschiedlichen Formen: Zeichen-Spitze · Schattieren-Spitze · Markieren-Spitze · Muster-Spitze.
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- AEROREADY
+- 100 % Polyester (recycelt)
 - Regulär geschnitten
 - Reißverschlusstaschen
-- 100 % Polyester (recycelt)
-- AEROREADY
 - Durchgehender Reißverschluss; Stehkragen
 
 [🛒 Hier!!]({{< param buyurl >}})

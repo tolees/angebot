@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Hinten länger als vorn
 - Einem angenehmen Tragegefühl und der weichen Haptik
 - Ärmel : Tief angesetzte Schulter
-- Hinten länger als vorn
 - Passform : Locker geschnitten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

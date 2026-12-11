@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- ghd max Profi Glätteisen mit breiten Platten für langes Haar
 - 99350169222
+- ghd max Profi Glätteisen mit breiten Platten für langes Haar
 - Zubehör
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
