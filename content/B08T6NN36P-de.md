@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Obermaterial aus Leder
 - Laufsohle aus Gummi
-- Gestanzte EVA-Zwischensohle und -Einlegesohle
 - Kragenfutter aus Stoff
+- Gestanzte EVA-Zwischensohle und -Einlegesohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08T6NN36P{{</world>}}

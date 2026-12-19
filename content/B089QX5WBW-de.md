@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Verpackungsgewicht: 40 g
-- Farbe: schwarz
 - Verpackungsabmessungen (L x B x H): 1.524 zm x 8.89 zm x 16.764 zm
+- Farbe: schwarz
 - Herkunftsland:- China
 
 [🛒 Hier!!]({{< param buyurl >}})

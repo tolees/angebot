@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Harry Potter Schloss Hogwarts: Kräuterkunde-Pflanzen 76474 | Interaktives Spielzeug ab 12 Jahren Jungen & Mädchen künstliche Topfpflanzen mit Blumen DIY Deko Geschenk 817 Teile'
-date: 2026-12-17 11:10:59
+date: 2026-12-18 15:09:10
 image: 'https://m.media-amazon.com/images/I/51pvAzSHAVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFR4XB/?tag=tolees0ca-21'
 descuento: '33.00'
-average: '64.546595744680744'
+average: '64.597499999999897'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

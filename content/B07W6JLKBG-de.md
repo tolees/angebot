@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Flüssiges Tipperlebnis
-- Intelligentere Beleuchtung
-- Multi-Device, Multi OS Bluetooth-Tastatur
 - Sich wiederholende Aufgaben automatisieren
+- Multi-Device, Multi OS Bluetooth-Tastatur
+- Intelligentere Beleuchtung
 - Mehr Komfort, tieferer Fokus
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

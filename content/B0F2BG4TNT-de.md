@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Erkunde, interagiere und unterhalte dich mit einzigartigen Charakteren
-- Passe deinen Zug an, indem du Waggons mit den verschiedensten Möbeln ausstattest!
-- Bediene deine Passagiere, um ihnen eine angenehme Reise zu ermöglichen
 - Biete deinen Passagieren das bestmögliche Reiseerlebnis
+- Bediene deine Passagiere, um ihnen eine angenehme Reise zu ermöglichen
+- Erkunde, interagiere und unterhalte dich mit einzigartigen Charakteren
 - Kümmere dich um deinen Zug und bereite ihn für die nächste Reise vor
+- Passe deinen Zug an, indem du Waggons mit den verschiedensten Möbeln ausstattest!
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0F2BG4TNT{{</world>}}

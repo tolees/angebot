@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Physischer Film
 - Warner Bros. Universal Pictures Deutschland GmbH
 - Matrix Deutschland Blu-ray Auferstehungen
+- Physischer Film
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B09NRD7LN3{{</world>}}

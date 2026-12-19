@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hitzespeichernd für konstante Grillergebnisse
-- Deluxe Plancha für Spirit 300 Serie & SmokeFire EX / EPX / EX6 / EPX6
 - Große Gusseisenfläche für gleichmäßige Hitzeverteilung
+- Deluxe Plancha für Spirit 300 Serie & SmokeFire EX / EPX / EX6 / EPX6
 - Emaillebeschichtung erleichtert Reinigung
+- Hitzespeichernd für konstante Grillergebnisse
 - Perfekt für Fleisch, Fisch und Gemüse
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 18 lebendige und hellste Farben in 4 verschiedenen Kombinationen erhältlich.
 - 100 % plastikfrei. Umweltfreundlich
-- Schnell trocknende, ultrapigmentierte Gel-Tinte mit fließendem und glattem Schreiben
+- 18 lebendige und hellste Farben in 4 verschiedenen Kombinationen erhältlich.
 - Einzigartiger und innovativer Büroklammer, der auf mehrere Halterungen passt.
+- Schnell trocknende, ultrapigmentierte Gel-Tinte mit fließendem und glattem Schreiben
 - 0,7 mm Spitze. Mittlerer Strich
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

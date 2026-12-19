@@ -31,8 +31,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 - 2200 Watt max.
 - Edelstahlgehäuse
 - Füllmenge bis zu 1,5 Liter
-- Verdecktes Edelstahlheizelement
 - BPA-frei
+- Verdecktes Edelstahlheizelement
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B079D9HDHP{{</world>}}

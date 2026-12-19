@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 5 Jahre freiwillige Herstellergarantie auf ein Produkt, das nach höchsten Qualitätsstandards gefertigt wurde
-- Extra nachhaltig: EcoSmart+ nutzt nur 4 l/min (bei 3 bar) und damit 20 % weniger Wasser als hansgrohe EcoSmart
-- Flexibel: Der Griff kann bei Montage des Grundsets links oder rechts vom Auslauf positioniert werden
-- Exklusives Ambiente: An der Wand montierte Waschtisch-Armatur mit einer Ausladung von 16,5 cm
 - Tecturis S kombiniert ein schlankes, puristisches Design mit großem Komfort
 - Diese Armatur reichert Wasser mit Luft an – für einen vollen Wasserstrahl, der weniger spritzt (AirPower)
+- Exklusives Ambiente: An der Wand montierte Waschtisch-Armatur mit einer Ausladung von 16,5 cm
 - Vorteil Unterputz-Installation: Mehr Platz am Waschbecken. Grundset zur Installation benötigt: #13622180
+- Flexibel: Der Griff kann bei Montage des Grundsets links oder rechts vom Auslauf positioniert werden
+- Extra nachhaltig: EcoSmart+ nutzt nur 4 l/min (bei 3 bar) und damit 20 % weniger Wasser als hansgrohe EcoSmart
+- 5 Jahre freiwillige Herstellergarantie auf ein Produkt, das nach höchsten Qualitätsstandards gefertigt wurde
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CGRP271K{{</world>}}

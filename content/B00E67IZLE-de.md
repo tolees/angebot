@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Zieht schnell ein
-- Ohne Duftstoffe
-- Schützende Handcreme für arbeitende und strapazierte Hände
 - Schützt u. a. vor Wasser, Seifen und Reinigungsmitteln
+- Ohne Duftstoffe
+- Zieht schnell ein
+- Schützende Handcreme für arbeitende und strapazierte Hände
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B00E67IZLE{{</world>}}

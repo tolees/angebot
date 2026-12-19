@@ -28,15 +28,15 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sprengung: 10 mm (Rückfußhöhe: 25 mm / Vorfußhöhe: 15 mm)
 - Traxion Außensohle
-- Besteht zu mindestens 20 % aus recycelten und erneuerbaren Materialien
 - PrimaLoft Isolation
-- COLD.RDY und wasserabweisendes Finish
+- Sprengung: 10 mm (Rückfußhöhe: 25 mm / Vorfußhöhe: 15 mm)
+- Reguläre Passform
 - Gewicht: 540 g (Größe 42 2/3)
 - Obermaterial aus Wildleder
+- Besteht zu mindestens 20 % aus recycelten und erneuerbaren Materialien
+- COLD.RDY und wasserabweisendes Finish
 - Textilfutter
-- Reguläre Passform
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CKXXYR2K{{</world>}}

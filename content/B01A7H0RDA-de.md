@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- POP! Vinylfigur
-- Agent 13
 - Yes
+- Agent 13
+- POP! Vinylfigur
 - Marvel: Captain America CW
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

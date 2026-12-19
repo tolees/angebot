@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Klingeneinstellhebel für ein exaktes Einstellen der Schneidklinge
-- Schere, Kamm, Reinigungsbürste und Nackenhaarbürste inklusive
 - 9 farbige Aufsteckkämme für eine einfache Längeneinstellung (1,5-25 mm), Netzbetrieb
+- Schere, Kamm, Reinigungsbürste und Nackenhaarbürste inklusive
 - 2 Aufsteckkämme zum einfachen Schneiden der Seiten, Gummierter Griff
+- Klingeneinstellhebel für ein exaktes Einstellen der Schneidklinge
 - Qualitativ hochwertige, selbstschärfende Edelstahlklingen, 0,5 mm Präzisionsklinge
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

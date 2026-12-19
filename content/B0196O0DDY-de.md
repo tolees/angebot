@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- laminierter Zeltboden resistent gegen Ameisensäure
+- verstellbare seitliche Bodenbelüftung
+- 1 Apsis
+- ultraleichte Überwurf-Konstruktion
 - Klimaneutral: Die Emissionen aus Materialien, Herstellungsprozess und Versand wurden ganzheitlich ermittelt und systematisch reduziert. Aktuell nicht vermeidbare Emissionen wurden vollständig über die unabhängige Non-Profit-Organisation „myclimate“ kompensiert
 - mehr Kopffreiheit durch überarbeitete Gestängekonstruktion
-- verstellbare seitliche Bodenbelüftung
-- ultraleichte Überwurf-Konstruktion
-- 1 Apsis
-- laminierter Zeltboden resistent gegen Ameisensäure
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0196O0DDY{{</world>}}

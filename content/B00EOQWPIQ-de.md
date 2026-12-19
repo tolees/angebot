@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Flexible Gestaltung
-- EAN 4042146431627
 - Ecl@ss-Nr. 21040803
+- EAN 4042146431627
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00EOQWPIQ{{</world>}}

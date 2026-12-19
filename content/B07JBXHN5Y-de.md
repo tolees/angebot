@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Alnatura Quinoa stammt aus biologischer Landwirtschaft und ist glutenfrei
 - Proteinreich - geeignet für eine Low-Carb-Ernährung
+- Alnatura Quinoa stammt aus biologischer Landwirtschaft und ist glutenfrei
 - Leichte und schnelle Zubereitung
 - Haselnussartiger Geschmack
 

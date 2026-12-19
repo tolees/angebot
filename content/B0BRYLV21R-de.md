@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gefüttert, Innentasche, Hängeschlaufe
-- Eingrifftaschen mit breiter Paspel – Druckknopfverschluss
-- Verdeckte Brusttasche – seitlicher Eingriff
 - Lange Ärmel, verstellbarer Riegel – Knöpfe
+- Eingrifftaschen mit breiter Paspel – Druckknopfverschluss
+- Gefüttert, Innentasche, Hängeschlaufe
 - Hoher Kragen, gerippter Innenkragen – Druckknöpfe
+- Verdeckte Brusttasche – seitlicher Eingriff
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0BRYLV21R{{</world>}}

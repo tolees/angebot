@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Blühender Kaktus 11509 | Spielzeug ab 9 Jahren Mädchen & Jungen Kunstpflanze mit 2 Kakteen und künstlichen Blüten DIY Deko Geschenkidee 482 Teile'
-date: 2026-12-17 11:11:32
+date: 2026-12-18 15:08:50
 image: 'https://m.media-amazon.com/images/I/41PSZZvpGDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXF7TZV/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '18.97646511627897'
+average: '18.985806451612806'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

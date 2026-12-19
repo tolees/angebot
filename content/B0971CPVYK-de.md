@@ -30,9 +30,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Erweiterte Personalisierung mit der HyperX NGENUITY Software, Interner Speicher für drei Profile
 - Überwältigende RGB-Beleuchtung mit dynamischen Effekten
-- Ultrakompaktes TKL-Design (tenkeyless) mit abnehmbarem USB-C-Kabel
-- Mechanische HyperX Switches*, Gaming-Mode, 100% Anti-Ghosting und N-Key Rollover-Funktionen
 - Vollaluminiumgehäuse in Flugzeugqualität, Drei einstellbare Tastaturwinkel
+- Mechanische HyperX Switches*, Gaming-Mode, 100% Anti-Ghosting und N-Key Rollover-Funktionen
+- Ultrakompaktes TKL-Design (tenkeyless) mit abnehmbarem USB-C-Kabel
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0971CPVYK{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Wilde Tiere: Überraschungsspinne 31159 | Spielzeug ab 7 Jahren Jungen & Mädchen Tierfigur umbaubar in Skorpion oder Schlange Geschenk für Kinder 153 Teile'
-date: 2026-11-25 16:07:19
+date: 2026-12-18 19:26:40
 image: 'https://m.media-amazon.com/images/I/51MXrhRlIyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0DHSFJQK5/?tag=tolees0ca-21'
 descuento: '31.33'
-average: '8.862857142857143'
+average: '8.870000000000001'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

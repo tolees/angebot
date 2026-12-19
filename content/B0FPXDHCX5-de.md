@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Gefangenentransporter 60479 | Spielzeug ab 6 Jahren Jungen & Mädchen Spielzeug LKW Bauset mit Motorrad 3 Minifiguren Geburtstagsgeschenk 198 Teile'
-date: 2026-12-17 15:34:56
+date: 2026-12-18 19:27:30
 image: 'https://m.media-amazon.com/images/I/51vDrsDhs3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDHCX5/?tag=tolees0ca-21'
 descuento: '40.02'
-average: '12.432323232323318'
+average: '12.423564356435728'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

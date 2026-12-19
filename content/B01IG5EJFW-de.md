@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Klassischer Camper Beetle Sneaker
-- Die versiegelte Konstruktion des Beetle für Herren ist leicht und flexibel
 - Sportlicher Camper Sneaker
+- Die versiegelte Konstruktion des Beetle für Herren ist leicht und flexibel
 - Die anatomische Passform mit einem charakteristischen Design
 - Aus Leder mit elastischen Schnürsenkeln
 

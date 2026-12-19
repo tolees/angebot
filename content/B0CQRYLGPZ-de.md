@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sammelfigur | Fan & Funmerch | Muster: Uni
-- Disney, Fan-Merch, Filme, Halloween, Horror, Jack Skellington
 - Das perfekte Merch für dein Zuhause!
-- Funko Pop! mit folgenden Eigenschaften:
+- Disney, Fan-Merch, Filme, Halloween, Horror, Jack Skellington
+- Sammelfigur | Fan & Funmerch | Muster: Uni
 - Größe: Onesize || Material: langlebig
+- Funko Pop! mit folgenden Eigenschaften:
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CQRYLGPZ{{</world>}}

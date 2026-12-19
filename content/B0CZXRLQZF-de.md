@@ -28,13 +28,13 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Regulär geschnitten
-- Besteht zu mindestens 70 % aus recycelten und erneuerbaren Materialien
-- Rippbündchen
+- Mittelhoher Bund
 - Elastischer Bund mit Kordelzug
 - 55 % Baumwolle / 36 % Polyester (recycelt) / 9 % Viskose
+- Rippbündchen
 - Taschen auf der Vorderseite
-- Mittelhoher Bund
+- Regulär geschnitten
+- Besteht zu mindestens 70 % aus recycelten und erneuerbaren Materialien
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CZXRLQZF{{</world>}}

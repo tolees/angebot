@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Robust, flexibel und ideale Passform
 - Extra weiche Innensohle
+- Robust, flexibel und ideale Passform
 - Leichte, dämpfende PU-Sohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

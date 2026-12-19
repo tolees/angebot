@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Leicht zu reinigen
 - Geeignet für verschiedene Garten- und Rasenpflegeaufgaben
 - Einfache Handhabung
-- Hält verschiedenen Wetterbedingungen stand
 - 2 separat regelbare Edelstahlbrenner für direktes und indirektes Grillen
-- Leicht zu reinigen
+- Hält verschiedenen Wetterbedingungen stand
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DGTN2CXP{{</world>}}

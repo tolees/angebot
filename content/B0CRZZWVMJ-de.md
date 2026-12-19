@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hoher Kragen, Rippdesign innen
 - Innentasche und Hängeschlaufe
-- Elastisches Design an Ärmelenden und Saum
 - Eingrifftaschen mit Gewebeband, Druckknopfverschluss
+- Elastisches Design an Ärmelenden und Saum
+- Hoher Kragen, Rippdesign innen
 - Reißverschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

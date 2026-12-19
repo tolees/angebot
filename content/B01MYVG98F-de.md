@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO DUPLO Wir Bauen Tiere 10472 | Spielzeug ab 3 Jahren für Jungen & Mädchen Montessori Set Figuren & Karten Farben & Formen sortieren Geschenk 94 Teile'
-date: 2026-12-17 11:09:45
+date: 2026-12-18 15:04:25
 image: 'https://m.media-amazon.com/images/I/41KIrcH6KqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B01MYVG98F/?tag=tolees0ca-21'
 descuento: '38.01'
-average: '32.11399999999999'
+average: '32.043749999999996'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

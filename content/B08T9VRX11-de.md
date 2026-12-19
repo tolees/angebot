@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial: Synthetik
 - Innenmaterial: Synthetik
+- Obermaterial: Synthetik
 - Verschluss: Synthetisch
 
 [🛒 Hier!!]({{< param buyurl >}})

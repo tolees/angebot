@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Marvel The Fantastic Four H.E.R.B.I.E. 76339 | Spielzeug ab 10 Jahren Jungen & Mädchen Marvel-Sammlerstück Zimmerdeko zum Film beweglicher Roboter Geschenk 747 Teile'
-date: 2026-12-17 23:05:16
+date: 2026-12-18 23:19:42
 image: 'https://m.media-amazon.com/images/I/41LbWzVGCQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGSL87HR/?tag=tolees0ca-21'
 descuento: '42.99'
-average: '40.827115384615418'
+average: '40.809622641509471'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

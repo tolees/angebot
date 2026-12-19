@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Shrek: Shrek Esel und Der Gestiefelte Kater 72423 | Bausatz für Erwachsene Ausstellungsset mit 3 Figuren als DIY Deko für Regal oder Schreibtisch Geschenkidee 1403 Teile'
-date: 2026-12-17 15:37:13
+date: 2026-12-18 19:27:25
 image: 'https://m.media-amazon.com/images/I/41cvkUzD7TL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0G2XLJR3R/?tag=tolees0ca-21'
 descuento: '33.37'
-average: '85.532857142857182'
+average: '85.160666666666714'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

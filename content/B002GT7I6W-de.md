@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Hersteller: LTB
-- Produktart: Jeans
 - Gender: Männer Herren
-- LTB Herren Jeans Tinman Bootcut Blau - 2 Years Wash
 - Zustand: Neu
+- LTB Herren Jeans Tinman Bootcut Blau - 2 Years Wash
+- Produktart: Jeans
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B002GT7I6W{{</world>}}

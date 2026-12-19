@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Zur dekorativen Gestaltung und ideal als Grundierung für Foto Transfer Potch und Serviettentechnik
-- Zum Lasieren unbehandelter Holzgegenstände, wie Tabletts, Bilderrahmen, Tische, Stühle, Kommoden und Holzdosen
+- Natürlich, farbintensive Acryl - Holzlasur in weiß
 - Fließend - flüssig, untereinander mischbar
 - Auf Wasserbasis, speichelecht
-- Natürlich, farbintensive Acryl - Holzlasur in weiß
+- Zur dekorativen Gestaltung und ideal als Grundierung für Foto Transfer Potch und Serviettentechnik
+- Zum Lasieren unbehandelter Holzgegenstände, wie Tabletts, Bilderrahmen, Tische, Stühle, Kommoden und Holzdosen
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0012F5ZUC{{</world>}}

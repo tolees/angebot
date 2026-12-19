@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Langanhaltender Duft
-- Einzigartiges Dufterlebnis
 - Kraftvolle Notenkombination
+- Einzigartiges Dufterlebnis
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B09G25ZJV4{{</world>}}

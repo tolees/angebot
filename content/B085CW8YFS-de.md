@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- ARABICA: Italienisches Kultgetränk mit fruchtigem Espresso aus reinen südamerikanischen Arabica-Bohnen für feinsten Genuss
+- MACCHIATO: Aromatisch, kräftiger Espresso und feiner Milchschaum in drei verwöhnenden Schichten machen unseren Latte Macchiato zum wahren Kaffee-Genuss
+- STÄRKE: Aromatischer Espresso aus reinem Arabica Kaffee mit großzügig portioniertem Milchschaum in Tassengröße von 220ml lange und intensiv genießen
 - MILCHSCHAUM: Heiße Milch, kombiniert mit vollmundigem Kaffee und dichtem, lockeren Milchschaum für ein unnachahmliches Geschmackserlebnis
 - SCHNELL: Einfache und schnelle Zubereitung für den persönlichen Coffee-Shop-Genuss zu Hause mit über 30 verschiedenen leckeren Sorten
-- STÄRKE: Aromatischer Espresso aus reinem Arabica Kaffee mit großzügig portioniertem Milchschaum in Tassengröße von 220ml lange und intensiv genießen
-- MACCHIATO: Aromatisch, kräftiger Espresso und feiner Milchschaum in drei verwöhnenden Schichten machen unseren Latte Macchiato zum wahren Kaffee-Genuss
-- ARABICA: Italienisches Kultgetränk mit fruchtigem Espresso aus reinen südamerikanischen Arabica-Bohnen für feinsten Genuss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B085CW8YFS{{</world>}}

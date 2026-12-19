@@ -28,15 +28,15 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Absatzform: Flach
-- Nicht Wasserfest
 - Obermaterial: Leder
-- Fit: Bedenken Sie, dass Geox-Schuhe eine bequeme Passform haben, daher empfehlen wir, eine halbe Größe zu wählen
+- Lining: Kalt gefüttert
+- Material: Anderes Leder
+- Absatzform: Flach
 - Verschluss: Gummi
 - Innenmaterial: Synthetik
-- Material: Anderes Leder
+- Fit: Bedenken Sie, dass Geox-Schuhe eine bequeme Passform haben, daher empfehlen wir, eine halbe Größe zu wählen
+- Nicht Wasserfest
 - Schuhweite: mittel
-- Lining: Kalt gefüttert
 - Absatzhöhe: 3,5 cm
 
 [🛒 Hier!!]({{< param buyurl >}})

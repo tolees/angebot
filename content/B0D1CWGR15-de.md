@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - IdealER GENUSS: Als Beilage zu Fleisch und Gemüse
-- ECHT NATÜRLICH: Aus teilausgemahlenem Hartweizengrieß
 - ECHT ITALIENISCH: Typisch italienischer Pasta-Geschmack
+- ECHT NATÜRLICH: Aus teilausgemahlenem Hartweizengrieß
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0D1CWGR15{{</world>}}

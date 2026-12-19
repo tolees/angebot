@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Innenmaterial: Textil
 - Absatzform: Flach
-- Verschluss: Klettverschluss
 - Obermaterial: Leder
+- Verschluss: Klettverschluss
 - Sohle: Gummi
 
 [🛒 Hier!!]({{< param buyurl >}})

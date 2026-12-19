@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Gepolsterter Schaft
-- Schnürsenkel
-- Reguläre Passform
 - Textilfutter
 - Dämpfende Zwischensohle
+- Schnürsenkel
+- Reguläre Passform
 - Obermaterial aus Synthetikleder
 
 [🛒 Hier!!]({{< param buyurl >}})

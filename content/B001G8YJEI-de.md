@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Höhe: 13cm
 - Pflanzvolumen: 5l
-- Wasserreservoir: 1,6l
 - Durchmesser: 30cm
+- Wasserreservoir: 1,6l
 - raue Natursteinoptik
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Cordura Textil Omni-Tech-wasserdichte, atmungsaktive Konstruktion. 200 g Isolierung
-- Leichte Techlite-Zwischensohle für lang anhaltenden Komfort, hervorragende Dämpfung und hohe Energierückgabe
 - Omni-Heat reflektierendes Futter.
+- Leichte Techlite-Zwischensohle für lang anhaltenden Komfort, hervorragende Dämpfung und hohe Energierückgabe
+- Cordura Textil Omni-Tech-wasserdichte, atmungsaktive Konstruktion. 200 g Isolierung
 - Omni-Grip abriebfester Traktionsgummi
 
 [🛒 Hier!!]({{< param buyurl >}})

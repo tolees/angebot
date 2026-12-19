@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Ergonomisches Design
 - 0–2 Jahre
 - Verstellbare Einstellungen
+- Ergonomisches Design
 - 3,5–13 kg, ab 53 cm
 
 [🛒 Hier!!]({{< param buyurl >}})

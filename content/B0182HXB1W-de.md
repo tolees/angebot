@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - lining: textil
 - closure: schnürsenkel
-- outer material: leder
 - heel type: flach
+- outer material: leder
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0182HXB1W{{</world>}}

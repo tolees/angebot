@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- USK ab 12 Freigaben
+- Nicht kompatibel mit Nintendo Switch 2
+- Altersempfehlung: ab 12 Jahren.
 - "Für Zelda - Fans"
 - The Legend of Zelda: Breath of the Wild
 - Nintendo Switch
-- USK ab 12 Freigaben
-- Altersempfehlung: ab 12 Jahren.
-- Nicht kompatibel mit Nintendo Switch 2
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B01MT8ERQW{{</world>}}

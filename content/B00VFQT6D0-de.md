@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Ultraleicht und mit starken, komfortablen Komponenten ausgestattet. Bodenfach mit Gurten und einer Seitentasche mit Reißverschluss
 - Begrenzte 10 jährige globale Garantie
+- Ultraleicht und mit starken, komfortablen Komponenten ausgestattet. Bodenfach mit Gurten und einer Seitentasche mit Reißverschluss
 - Made in Europe
 - Schlagabsorbierendes Design mit besonders widerstandsfähigen Ecken
 - Hergestellt aus dem Material Curv: extrem stark, unglaublich leicht.

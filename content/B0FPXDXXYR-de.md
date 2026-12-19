@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Zeitmaschine aus Zurück in die Zukunft 77256 | Spielzeug ab 9 Jahren Jungen & Mädchen Modellauto & 2 Minifiguren Marty McFly & Doc Brown kreatives Geschenk 357 Teile'
-date: 2026-12-14 11:50:07
+date: 2026-12-18 19:27:41
 image: 'https://m.media-amazon.com/images/I/51mJkNx1lLL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FPXDXXYR-de LEGO Speed Champions Zeitmaschine aus Zurück in die...'
 sku: 'B0FPXDXXYR-de'
 tags: [ '🇩🇪', ]
-actualPrice: 17.99 EUR
+actualPrice: 18.4 EUR
 currency: EUR
-price: 17.99
+price: 18.4
 comparePrice: 27.99 EUR
 prodname: 'LEGO Speed Champions Zeitmaschine aus Zurück in die Zukunft 77256 | Spielzeug ab 9 Jahren Jungen & Mädchen Modellauto & 2 Minifiguren Marty McFly & Doc Brown kreatives Geschenk 357 Teile'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDXXYR/?tag=tolees0ca-21'
-descuento: '35.73'
-average: '19.016626506024238'
+descuento: '34.26'
+average: '19.009285714285856'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

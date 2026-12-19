@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schnürverschluss
 - Obermaterial aus Wildleder
-- Reguläre Passform
+- Schnürverschluss
 - Gummi-Cupsohle
 - Textilfutter
+- Reguläre Passform
 - Besteht zu mindestens 20 % aus recycelten Materialien
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

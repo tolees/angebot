@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Hohe Qualität für ein erstklassiges Schreibergebnis
+- Mit allen Waterman Füllfederhaltern kompatibel
 - Mysterious Blue – direkt aus der bodenlosen Tiefe Ihrer Fantasie
 - Tinte für kräftige Farben
-- Mit allen Waterman Füllfederhaltern kompatibel
 - Facettiertes 50-ml-Tintenflacon mit bequemem Schraubverschluss
-- Hohe Qualität für ein erstklassiges Schreibergebnis
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B000J3VKHU{{</world>}}

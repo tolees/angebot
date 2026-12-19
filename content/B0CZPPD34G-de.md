@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Durchgehender Reißverschluss und Stehkragen
-- 100 % Polyester (recycelt)
 - Jacke und Hose: Bündchen und Saum gerippt
-- Jacke und Hose: Taschen auf der Vorderseite
 - Regulär geschnitten; Hose mit mittelhohem Bund
+- Durchgehender Reißverschluss und Stehkragen
+- Jacke und Hose: Taschen auf der Vorderseite
+- 100 % Polyester (recycelt)
 - Hose: Elastischer Bund mit Kordelzug
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

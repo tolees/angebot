@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Fan-Merch, Filme, Halloween, Horror, TV-Serien
-- Größe: Onesize || Material: langlebig
 - Funko Pop! mit folgenden Eigenschaften:
-- Adventskalender || Fan & Funmerch || Muster: Uni
+- Größe: Onesize || Material: langlebig
 - Das perfekte Merch für dein Zuhause!
+- Adventskalender || Fan & Funmerch || Muster: Uni
+- Fan-Merch, Filme, Halloween, Horror, TV-Serien
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DJRZQYZX{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars SMART Play: Millennium Falke 75426 | SMART Brick Nicht enthalten Kompatibles Set 4 Tags 4 Minifiguren Geschenk für Jungen & Mädchen ab 9 Jahren 885 Teile'
-date: 2026-12-17 15:36:38
+date: 2026-12-18 19:26:45
 image: 'https://m.media-amazon.com/images/I/51PzUATUUKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXQLVBV/?tag=tolees0ca-21'
 descuento: '40.00'
-average: '65.031346153846101'
+average: '64.936226415094282'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

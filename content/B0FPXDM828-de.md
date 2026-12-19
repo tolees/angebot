@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Spaß am Strand mit Lilo und Stitch 43280 | Spielzeug ab 4 Jahren für Jungen & Mädchen Lernspielzeug mit Raumschiff Fahrgeschäft und 2 Minifiguren Geschenk 113 Teile'
-date: 2026-12-17 23:01:59
+date: 2026-12-18 23:18:47
 image: 'https://m.media-amazon.com/images/I/51JDKFfLqfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDM828/?tag=tolees0ca-21'
 descuento: '35.02'
-average: '13.290000000000001'
+average: '13.266923076923078'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

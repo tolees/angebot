@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 100 % Polyester (recycelt)
-- Regulär geschnitten
-- CLIMACOOL
 - Besteht zu mindestens 70 % aus recycelten und erneuerbaren Materialien
+- Regulär geschnitten
 - Durchgehender Reißverschluss
+- CLIMACOOL
+- 100 % Polyester (recycelt)
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CZXYTP5N{{</world>}}

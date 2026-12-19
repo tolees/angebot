@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Olivia Rodrigos Schallplatte 43028 | Spielzeug ab 10 Jahren für Mädchen & Jungen Minifigur und Zubehör Zimmer Wand oder Regal Deko Musik Geschenk 360 Teile'
-date: 2026-12-17 23:05:27
+date: 2026-12-18 23:19:53
 image: 'https://m.media-amazon.com/images/I/41-rNruShPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGSMGRJF/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '19.838857142857147'
+average: '19.843055555555559'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

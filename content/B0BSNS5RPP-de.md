@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Highly detailed
+- Electrostatic paint coating
 - 1:43 scale size
 - Diecast model of a Bugatti Bolide
-- Electrostatic paint coating
-- Highly detailed
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0BSNS5RPP{{</world>}}

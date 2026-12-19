@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Microfilter-Staubbox reduziert Staub für mehr Sauberkeit im Arbeitsbereich
 - Zum Schleifen von Möbeln, Türen, Rahmen, Regalen und Holzspielzeug
+- Microfilter-Staubbox reduziert Staub für mehr Sauberkeit im Arbeitsbereich
 - Klettverschlusssystem ermöglicht einfache Schleifpapierwechsel
 - Lieferumfang: 3 Schleifblätter;Kunststoffkoffer
 - Ideal zum Schleifen von Ecken, Kanten und kleineren flachen Oberflächen

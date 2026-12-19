@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Sohle: Rubber
 - Verschluss: Lace-up
-- Obermaterial: Smooth Leather
 - Innenmaterial: Canvas
+- Obermaterial: Smooth Leather
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00DWSLGXW{{</world>}}

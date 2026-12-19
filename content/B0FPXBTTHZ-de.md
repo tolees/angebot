@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Sternenschiff der Anzellaner 75445 | Spielzeug ab 9 Jahren für Jungen & Mädchen Spielset mit 3 Figuren und Droiden Werkstatt Geschenk für Fans 701 Teile'
-date: 2026-12-17 23:00:37
+date: 2026-12-18 23:17:17
 image: 'https://m.media-amazon.com/images/I/51EW8lLaLFL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXBTTHZ/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '50.532352941176548'
+average: '50.521923076923152'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

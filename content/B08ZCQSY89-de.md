@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Tinte auf Wasserbasis
-- Gehäuse mit Metallic-Effekt
 - Robuste, metallgefasste Pinselspitze ermöglicht eine variable Strichstärke
-- Ideal für Kalligrafie, Illustrationen & Skizzen
 - Faserschreiber mit flexibler Pinselspitze
+- Gehäuse mit Metallic-Effekt
+- Ideal für Kalligrafie, Illustrationen & Skizzen
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08ZCQSY89{{</world>}}

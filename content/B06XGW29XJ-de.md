@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- atmungsaktiv
+- winddicht
 - 2-lagige Stoffkonstruktion
 - Wasserdicht
 - Schnelltrocknend
-- atmungsaktiv
-- winddicht
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B06XGW29XJ{{</world>}}

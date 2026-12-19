@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial aus mindestens 50 % recycelten Materialien
 - Adiwear Außensohle
-- 1 Nummer größer kaufen
-- Gepolsterter Schaft
-- Textilfutter
-- Obermaterial aus offenporigem Mesh
 - EVA-Zwischensohle
+- Obermaterial aus mindestens 50 % recycelten Materialien
+- Obermaterial aus offenporigem Mesh
+- Textilfutter
+- Gepolsterter Schaft
+- 1 Nummer größer kaufen
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0C4PLFC9R{{</world>}}

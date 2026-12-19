@@ -30,10 +30,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Rotation apassung Dampf
 - Cappuccino-System
-- Automatische Abschaltung
 - Abtropftablett Geschirrbrause mit Tropfschutz für eine leichte Reinigung
-- -Filter Crema "
 - Wasserbehälter mit einer Kapazität von 1 l
+- -Filter Crema "
+- Automatische Abschaltung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00W506FIY{{</world>}}

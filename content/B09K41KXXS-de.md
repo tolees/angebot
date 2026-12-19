@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- klimaneutral kompensiert; überwiegend aus recycelten Materialien hergestellt
+- Sehr großer Trekkingrucksack für anspruchsvolles Trekking
 - hoher Tragekomfort durch rückenentlastendes Tragesystem
+- klimaneutral kompensiert; überwiegend aus recycelten Materialien hergestellt
 - ErgoShape-Women Schultergurte für optimale Bewegungsfreiheit auf Frauen bzw. kleinere Personen abgestimmt
 - „Comfort Space“ zur Entlastung des empfindlichen unteren Rückenbereichs
-- Sehr großer Trekkingrucksack für anspruchsvolles Trekking
 - unterstützender, individuell einstellbarer Rücken
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Innenvierkant nach DIN 3121 / ISO 1174
-- für Maschinenbetätigung
 - 12-kant
 - lange Ausführung
+- für Maschinenbetätigung
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B00QU7KREG{{</world>}}

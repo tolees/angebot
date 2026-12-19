@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - INNOVANT : LOSRAM LED Superstar impressionne par son design innovant et offre une solution déclairage moderne grâce à sa technologie à filament LED.
-- Dekorativ: für Anwendungen im Haushalt. Allgemeinbeleuchtung
 - Langlebig: sehr hohe Anzahl an Schaltzyklen
+- Dekorativ: für Anwendungen im Haushalt. Allgemeinbeleuchtung
 - Energiesparend: Energieeffizienzklasse A
 - Effektiv: sofort 100 % Licht, keine Aufwärmzeit
 

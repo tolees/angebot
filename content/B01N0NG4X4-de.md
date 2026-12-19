@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Vinyl with Velour Top Layer
 - In-and-Outdoor use
+- Vinyl with Velour Top Layer
 - Komfortable Matratzenhöhe von 25 cm
-- Intex Fiber Technology Dura Beam
 - Lightweight Airbed
+- Intex Fiber Technology Dura Beam
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B01N0NG4X4{{</world>}}

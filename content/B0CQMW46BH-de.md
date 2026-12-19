@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Weiche und herausnehmbare Einlegesohle
 - Flauschiges und warmes Samtvelour-Futter
+- Weiche und herausnehmbare Einlegesohle
 - Robuste, flexible Eigenschaft und ideale Passform
 - Griffige und flexible Sohle
 

@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Chrom Vanadium
 - in stabilem Kunststoffkoffer
-- 6-kant
+- Chrom Vanadium
 - FlankTraction-Profil
 - matt satiniert
+- 6-kant
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00DEGW6D6{{</world>}}

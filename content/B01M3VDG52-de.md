@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Nussige Note
-- Bio-Qualität (Demeter)
 - Nährstoffreich und besonders gut bekömmlich
 - Körner werden geschält und gedämpft
+- Nussige Note
 - Beste Demeter-Qualität
+- Bio-Qualität (Demeter)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B01M3VDG52{{</world>}}

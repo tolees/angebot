@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Puma Formstrip an der Seite
 - Puma Branding-Details auf Zunge, Ferse und Obermaterial
 - Gummilaufsohle
-- Puma Formstrip an der Seite
 - Geschichtete Zwischensohle aus Gummi
 
 [🛒 Hier!!]({{< param buyurl >}})

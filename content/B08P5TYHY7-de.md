@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Obermaterial: Leder
-- Verschluss: Schnürsenkel
 - Sohle: Gummi
+- Verschluss: Schnürsenkel
 - Innenmaterial: Synthetik
 
 [🛒 Hier!!]({{< param buyurl >}})

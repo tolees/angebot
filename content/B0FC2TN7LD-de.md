@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Abenteuer zwischen Raum und Zeit
 - Eine epische Geschichte über Verbindungen
+- Abenteuer zwischen Raum und Zeit
 - Strategische, rundenbasierte Kämpfe
 
 [🛒 Hier!!]({{< param buyurl >}})

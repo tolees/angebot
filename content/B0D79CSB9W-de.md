@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Farbe: Pastellgrau
 - Futter: 63% Schweinsleder - 37% Stoff (100% recyceltes Polyester)
 - Laufsohle: 100% vulkanisiertes Gummi
-- Farbe: Pastellgrau
 - Obbermaterial: 75 % recyceltes Polyester - 25 % synthetisch (80 % TPU - 20 % PU)
 
 [🛒 Hier!!]({{< param buyurl >}})

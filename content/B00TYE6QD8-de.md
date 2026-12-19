@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - In Deutschland angebaut
-- Mit praktischem BVS Drehverschluss
+- Moderne, internationale Rebsorte
 - Wird in frustfreier Verpackung verschickt
 - Leicht zu öffnen und wiederverschließbar
-- Moderne, internationale Rebsorte
+- Mit praktischem BVS Drehverschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00TYE6QD8{{</world>}}

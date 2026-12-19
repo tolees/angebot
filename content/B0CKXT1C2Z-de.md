@@ -28,15 +28,15 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sprengung: 10 mm (Rückfußhöhe 33 mm / Vorfußhöhe 23 mm)
-- OrthoLite Einlegesohle
-- Gewicht: 290 g (Größe 42 2/3)
-- Textilfutter
-- Schnürsenkel
-- Obermaterial aus Mesh
-- Cloudfoam Zwischensohle
 - Breite Passform
+- OrthoLite Einlegesohle
+- Schnürsenkel
+- Cloudfoam Zwischensohle
 - Adiwear Außensohle
+- Obermaterial aus Mesh
+- Textilfutter
+- Sprengung: 10 mm (Rückfußhöhe 33 mm / Vorfußhöhe 23 mm)
+- Gewicht: 290 g (Größe 42 2/3)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CKXT1C2Z{{</world>}}

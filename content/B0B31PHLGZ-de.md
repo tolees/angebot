@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Reguläre Passform
-- Synthetikfutter
-- Gummiaußensohle
 - Obermaterial aus Synthetikleder
 - Schnürsenkel
+- Synthetikfutter
+- Gummiaußensohle
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0B31PHLGZ{{</world>}}

@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Edelstahl
 - Anzahl der Stücke: 3.0
+- Edelstahl
 - Ca. 4 mm Dicke
 - Damit sind Ihrer Küchenhelfer immer griffbereit aufbewahrt
 

@@ -29,16 +29,16 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - PFAS-freie, wasserdichte Membran, die den Fuß trocken hält
+- Der Shank bietet die zusätzliche Stabilität, die Sie auf den Trails brauchen
+- Federung und Energierückgabe dank weicher, ultra-leichter PHORENE Zwischensohle
+- Shank provides the additional stability you need when hitting the trails
+- ECCO’s own PFC-free waterproof membrane keeps your foot dry and cosy
+- Polsterung und Flexibilität dank der ECCO FLUIDFORM Direct Comfort Technologie
 - Soft, ultra-light PHORENE midsole for bounce and energy return
 - Innovative, unverwechselbare Laufsohle mit Michelin-Gummi, multidirektionalen Rillen und zwei unterschiedlichen Zonen, die Griffigkeit, Strapazierfähigkeit und Halt bietet
-- ECCO’s own PFC-free waterproof membrane keeps your foot dry and cosy
-- Gefertigt aus einer Mischung aus Premium-Leder und Textil
-- Polsterung und Flexibilität dank der ECCO FLUIDFORM Direct Comfort Technologie
-- Fully PFC-free to reduce the environmental impact
-- Der Shank bietet die zusätzliche Stabilität, die Sie auf den Trails brauchen
 - Modern, lighter look with a mix of oiled nubuck and nubuck leathers made in ECCOs gold-rated tanneries using water-saving DriTan Technology, and a premium textile
-- Shank provides the additional stability you need when hitting the trails
-- Federung und Energierückgabe dank weicher, ultra-leichter PHORENE Zwischensohle
+- Gefertigt aus einer Mischung aus Premium-Leder und Textil
+- Fully PFC-free to reduce the environmental impact
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0B3NFM45X{{</world>}}

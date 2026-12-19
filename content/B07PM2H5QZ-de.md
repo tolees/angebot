@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Auffangbehälter aus antistatischem Borosilikatglas, damit sich das feine Kaffeepulver nicht versehentlich löst.
-- Nahtlose Mahlung, fein (für Espresso) bis grob (ideal für einen Kaffeebereiter)
 - Dieses kleine, platzsparende Gerät kann auch größere Mengen mit einem Fassungsvermögen von 220 Gramm mahlen.
-- Mit konischem Mahlwerk, damit die Körner schnell, schonend und gleichmässig gemahlen werden
 - Mit einstellbarer Timerfunktion für noch einfachere Handhabung.
+- Nahtlose Mahlung, fein (für Espresso) bis grob (ideal für einen Kaffeebereiter)
+- Mit konischem Mahlwerk, damit die Körner schnell, schonend und gleichmässig gemahlen werden
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07PM2H5QZ{{</world>}}

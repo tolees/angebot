@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Deutsch, Japanisch
 - BRD
 - Masaharu Watanabe
+- Deutsch, Japanisch
 - 125
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

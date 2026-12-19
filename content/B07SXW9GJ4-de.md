@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Officially licensed title
-- Built-in speaker with volume control
 - Powered by either 4 AA batteries (not included) or by a USB-C cable (not included)
 - High resolution 2.75" full color display
 - 3.5 mm headphone port to connect your headphones
+- Built-in speaker with volume control
 - Removeable joystick
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

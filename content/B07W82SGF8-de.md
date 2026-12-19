@@ -30,9 +30,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Dri-fit-technologie
 - Mesh-einsätze am Rücken
-- Perfekte Atmungsaktivität
-- Rundhalsausschnitt
 - Standard Passform
+- Rundhalsausschnitt
+- Perfekte Atmungsaktivität
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07W82SGF8{{</world>}}

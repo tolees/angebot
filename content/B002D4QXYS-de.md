@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 3 weitere Fächer mit Reißverschluss
-- Außenmaße (LxBxH): 28cm x 12cm x 48cm
-- Verschlussart: Reißverschluss
-- Serie: Louis
 - Volumen in L ca.: 11-20
+- Außenmaße (LxBxH): 28cm x 12cm x 48cm
+- Serie: Louis
+- Verschlussart: Reißverschluss
+- 3 weitere Fächer mit Reißverschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B002D4QXYS{{</world>}}

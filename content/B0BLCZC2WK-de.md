@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Material der Sohle: Gummi
-- Absatzart: flach
 - Verschluss: Schnürsenkel
+- Absatzart: flach
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BLCZC2WK{{</world>}}

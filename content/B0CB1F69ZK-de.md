@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'INIU USB C Ladegerät 100W 3-Port Laptop Schnellladegerät mit 1.5m Kabel | GaN Mehrfach Netzteil für MacBook Neo Air iPad iPhone Duo 18 17 Pro Max Samsung Galaxy S26 Ultra Pixel 10 Switch 2 etc'
-date: 2026-12-17 02:02:39
+date: 2026-12-18 06:02:26
 image: 'https://m.media-amazon.com/images/I/41K6Aqd3PoL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0CB1F69ZK/?tag=tolees0ca-21'
 descuento: '19.74'
-average: '30.945624999999922'
+average: '30.907575757575678'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

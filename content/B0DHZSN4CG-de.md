@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- E
+- Textilfutter
+- Synthetik-Obermaterial
 - Schnürverschluss
 - Regulär geschnitten
-- Synthetik-Obermaterial
-- Textilfutter
-- E
 - Gummiaußensohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

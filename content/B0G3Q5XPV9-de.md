@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schlägerfach
 - Hauptfach
 - Neues Design passend zu all unseren Schlägern
 - Zwei Seitentaschen aus Mesh
+- Schlägerfach
 - Große Fronttasche mit Reißverschluss
 
 [🛒 Hier!!]({{< param buyurl >}})

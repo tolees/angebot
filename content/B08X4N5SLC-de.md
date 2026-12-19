@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Multifunktions-Quarz-Uhrwerk
-- Gehäusedicke 11,75mm, Durchmesser des Gehäuses: 46 mm
 - Schwarzes Zifferblatt mit Kordelstruktur
+- Multifunktions-Quarz-Uhrwerk
 - Wasserabweisend bis 5 bar Sie kann beim Duschen oder Schwimmen getragen werden, jedoch nicht beim Tauchen.
+- Gehäusedicke 11,75mm, Durchmesser des Gehäuses: 46 mm
 - Edelstahl-Gliederarmband
 
 [🛒 Hier!!]({{< param buyurl >}})

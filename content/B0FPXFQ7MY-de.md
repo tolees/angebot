@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic Monster Jam Grave Digger Feuer und Eis 42219 | Spielzeug ab 7 Jahren Jungen & Mädchen Monstertruck Modellbau & Konstruktionsbauset mit Rückziehmotor Geschenk 263 Teile'
-date: 2026-12-17 23:04:04
+date: 2026-12-18 23:20:42
 image: 'https://m.media-amazon.com/images/I/51COuZkyZ2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFQ7MY/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '19.15931034482789'
+average: '19.165627376426158'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

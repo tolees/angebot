@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Luftgekühlter Memory-Schaum, entspannte Passform.
+- Goga Mat-Fußrücken.
 - Der Schaft misst ungefähr vom Fußrücken aus.
 - Zum Hineinschlüpfen.
-- Goga Mat-Fußrücken.
 - Streetwear.
 - Gummisohle.
 

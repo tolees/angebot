@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Klassischer Rundhalsausschnitt
+- Reguläre Passform
 - Hergestellt aus reinster Baumwolle
 - Plakativer Logo-Druck vorne
 - Cooles T-Shirt von Lonsdale
-- Reguläre Passform
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08X7DVKPQ{{</world>}}

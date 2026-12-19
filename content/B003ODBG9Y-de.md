@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - sofortiger Kühleffekt
-- verschafft sofortige Linderung, Schmerzlinderung
 - Kältespray, Eisspray
+- verschafft sofortige Linderung, Schmerzlinderung
 - handlich klein
 - für alle Sportarten
 

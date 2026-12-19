@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Tetsuro Araki
 - 450
+- Tetsuro Araki
 - BRD
 - Deutsch, Japanisch
 

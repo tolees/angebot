@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Magnolienzweige 11510 | Bausatz für Erwachsene Kunstblumen Set 5 künstliche Magnolien Deko im Wohn- oder Schlafzimmer Geschenkidee 435 Teile'
-date: 2026-12-17 23:01:08
+date: 2026-12-18 23:20:51
 image: 'https://m.media-amazon.com/images/I/514AjXwrBKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFW392/?tag=tolees0ca-21'
 descuento: '40.01'
-average: '31.559090909090674'
+average: '31.547293233082474'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

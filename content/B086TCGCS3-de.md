@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Langlebig
 - Robustheit
 - Qualität/Haltbarkeit
+- Langlebig
 - Flexible Gestaltung
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Playshoes Faltbare Regenjacke'
-date: 2026-12-08 05:09:14
+date: 2026-12-19 03:04:34
 image: 'https://m.media-amazon.com/images/I/41slcW489FL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0FV381WT9-de Playshoes Faltbare Regenjacke'
 sku: 'B0FV381WT9-de'
 tags: [ '🇩🇪', ]
-actualPrice: 22.79 EUR
+actualPrice: 16.11 EUR
 currency: EUR
-price: 22.79
+price: 16.11
 comparePrice: 30.99 EUR
 prodname: 'Playshoes Faltbare Regenjacke'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FV381WT9/?tag=tolees0ca-21'
-descuento: '26.46'
-average: '19.149999999999995'
+descuento: '48.02'
+average: '18.643333333333327'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

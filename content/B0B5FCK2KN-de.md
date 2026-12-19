@@ -28,13 +28,13 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mehr Licht dank des groÃŸen Z-Bajonetts
-- Unübersehbar in 4K
-- Intuitive kreative Steuerung
-- Platz für bis zu 125 Minuten ununterbrochenes Filmmaterial
-- Item Weight: 945.0 Grams
 - Kristallklarer, deutlicher Ton
 - Optischer zoom: 0.23 multiplier_x
+- Intuitive kreative Steuerung
+- Item Weight: 945.0 Grams
+- Unübersehbar in 4K
+- Platz für bis zu 125 Minuten ununterbrochenes Filmmaterial
+- Mehr Licht dank des groÃŸen Z-Bajonetts
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0B5FCK2KN{{</world>}}

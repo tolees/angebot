@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Gestricktes Gewebe
 - Locker geschnitten
 - Viertelreißverschluss
-- Gestricktes Gewebe
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CXQVCF1K{{</world>}}

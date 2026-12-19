@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Stitch und Scrump 43296 | Spielzeug ab 9 Jahren für Mädchen & Jungen 2 Figuren mit Zubehör Ukulele als Zimmerdeko Geburtstagsgeschenk 713 Teile'
-date: 2026-12-17 11:12:00
+date: 2026-12-18 15:07:58
 image: 'https://m.media-amazon.com/images/I/51+uk3IpxML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FQP58M4R/?tag=tolees0ca-21'
 descuento: '40.72'
-average: '46.373421052631684'
+average: '46.310000000000109'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Umweltschutz, Hergestellt aus Stärke-Rohstoffen, die aus nachwachsenden Pflanzenressourcen stammen
-- Keine Verunreinigungen, Kein verstopft
 - Durchmessertoleranz +/- 0.02mm
+- Umweltschutz, Hergestellt aus Stärke-Rohstoffen, die aus nachwachsenden Pflanzenressourcen stammen
 - Druck Temperatur: 190-220℃;
+- Keine Verunreinigungen, Kein verstopft
 - 1kg Spool 1.75mm Filament PLA in der Vakuumverpackung
 
 [🛒 Hier!!]({{< param buyurl >}})

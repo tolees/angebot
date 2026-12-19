@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO ONE PIECE Woogey vs. Boogey – Riesen aus Little Garden 75644 | Interaktives Spielzeug ab 9 Jahren für Jungen & Mädchen mit 2 Actionfiguren & 5 Minifiguren Geschenk für Kinder 733 Teile'
-date: 2026-12-17 23:05:11
+date: 2026-12-18 23:19:37
 image: 'https://m.media-amazon.com/images/I/51Q1P91KGeL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGSL5HLJ/?tag=tolees0ca-21'
 descuento: '33.75'
-average: '54.282549019607885'
+average: '54.257692307692345'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

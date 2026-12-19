@@ -28,12 +28,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- ohne Verschluss
-- lange Ärmel mit Rippbündchen
-- Detail: Logo
-- Rückenlänge beträgt bei Größe L ca. 75
-- V-Ausschnitt
 - Passform: Regular Fit
+- lange Ärmel mit Rippbündchen
+- V-Ausschnitt
+- Rückenlänge beträgt bei Größe L ca. 75
+- ohne Verschluss
+- Detail: Logo
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CDLB1GSC{{</world>}}

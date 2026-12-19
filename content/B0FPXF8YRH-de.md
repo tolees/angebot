@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Rettungsboot der Küstenwache mit Hubschrauber 60504 | Spielzeug ab 7 Jahren Jungen & Mädchen 5 Minifiguren & Hundefigur mit schwimmendem Schiff Geburtstagsgeschenk 742 Teile'
-date: 2026-12-11 23:51:50
+date: 2026-12-18 15:08:56
 image: 'https://m.media-amazon.com/images/I/51nNDOk3iiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXF8YRH/?tag=tolees0ca-21'
 descuento: '27.28'
-average: '76.521875000000051'
+average: '76.725882352941227'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

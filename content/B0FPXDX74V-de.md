@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Harry Potter Schloss Hogwarts: Auswahlzeremonie Sprechenden Hut 76460 | Spielzeug ab 7 Jahren Jungen & Mädchen Patronus Hermine und Draco Malfoy Minifiguren mit Zauberstäben Geschenk 124 Teile'
-date: 2026-12-17 23:02:41
+date: 2026-12-18 23:19:25
 image: 'https://m.media-amazon.com/images/I/51jo5dUJpPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDX74V/?tag=tolees0ca-21'
 descuento: '33.36'
-average: '10.706666666666669'
+average: '10.651538461538465'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

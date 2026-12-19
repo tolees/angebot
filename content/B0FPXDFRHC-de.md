@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago Duell mit dem Ultradrachen 71872 | Spielzeug ab 12 Jahren Jungen & Mädchen Actionfigur Schlange & 4 Minifiguren Katanas Zimmer-Deko Geschenk 2178 Teile'
-date: 2026-12-17 23:01:44
+date: 2026-12-18 23:18:41
 image: 'https://m.media-amazon.com/images/I/51mfeimdQiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDFRHC/?tag=tolees0ca-21'
 descuento: '35.00'
-average: '135.72684210526325'
+average: '135.57974358974366'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

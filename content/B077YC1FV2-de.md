@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Höhe: 14 cm
 - Die Heiligen Drei Könige: Sie folgten einem Stern und entdeckten das Licht der Welt
+- Höhe: 14 cm
 - Maße: höchste 21,6 cm
 - Geburt Christi: Erblicke die Ehrfurcht und das Wunder der Weihnachtsgeschichte
 

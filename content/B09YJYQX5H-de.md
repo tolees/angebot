@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Rundhalsausschnitt
 - Logo-Stickerei
+- Rundhalsausschnitt
 - Verpackung: Box
 - Regular Fit
 

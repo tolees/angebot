@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Kombinationsset Flugzeug Wartungsfahrzeug Luftkissenboot 60505 | Spielzeug ab 7 Jahren Jungen & Mädchen Mix & Match Fahrzeug-Modellbau mit 3 Minifiguren Geburtstagsgeschenk 990 Teile'
-date: 2026-12-17 23:00:46
+date: 2026-12-18 23:17:37
 image: 'https://m.media-amazon.com/images/I/516wPg6gqXL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCRR93/?tag=tolees0ca-21'
 descuento: '39.09'
-average: '45.555274725274472'
+average: '45.523478260869311'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

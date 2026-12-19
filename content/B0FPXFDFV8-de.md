@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Editions Scuderia Ferrari HP Charles Leclerc Helm 43014 | Spielzeug ab 14 Jahren für Jugendliche F1 Modellbausatz mit sammelbarer Minifigur Formel 1 Geschenk 886 Teile'
-date: 2026-12-17 23:03:35
+date: 2026-12-18 23:20:25
 image: 'https://m.media-amazon.com/images/I/411bv4++bhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFDFV8/?tag=tolees0ca-21'
 descuento: '36.67'
-average: '60.530232558139545'
+average: '60.489540229885066'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

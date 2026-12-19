@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Normale Passform
 - Weicher und warmer Stoff
+- Normale Passform
 - Kapuze mit Kordelzug
 
 [🛒 Hier!!]({{< param buyurl >}})

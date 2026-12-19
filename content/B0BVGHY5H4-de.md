@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - T-Shirt mit kurzen Ärmeln
-- Zweiteiliges Set
 - Shorts mit elastischem Bund
+- Zweiteiliges Set
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BVGHY5H4{{</world>}}

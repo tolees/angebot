@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'OnMeto Fahrradlicht vorne IPX5 Wasserdicht Frontfahrrad Lampe Fahrrad licht，USB Type-C Wiederaufladbares Fahrradleuchten für Fahrrad'
-date: 2026-11-22 09:35:18
+date: 2026-12-18 17:02:27
 image: 'https://m.media-amazon.com/images/I/31XVKXPH+aL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CYT3B6MG-de OnMeto Fahrradlicht vorne IPX5 Wasserdicht Frontfahrrad...'
 sku: 'B0CYT3B6MG-de'
 tags: [ '🇩🇪', ]
-actualPrice: 14.18 EUR
+actualPrice: 14.92 EUR
 currency: EUR
-price: 14.18
+price: 14.92
 comparePrice: 18.99 EUR
 prodname: 'OnMeto Fahrradlicht vorne IPX5 Wasserdicht Frontfahrrad Lampe Fahrrad licht，USB Type-C Wiederaufladbares Fahrradleuchten für Fahrrad'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0CYT3B6MG/?tag=tolees0ca-21'
-descuento: '25.33'
-average: '15.033333333333333'
+descuento: '21.43'
+average: '15.005'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

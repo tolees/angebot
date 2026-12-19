@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Skechers Logodetail
-- Flexible Traktionslaufsohle
 - Stoßdämpfende Zwischensohle
+- Flexible Traktionslaufsohle
 - Legerer Jogging-Sneaker im Vintage-Stil
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial: Synthetik
-- Innenmaterial: Textil
 - Verschluss: Schnüren
+- Innenmaterial: Textil
+- Obermaterial: Synthetik
 - Sohle: Gummi
 
 [🛒 Hier!!]({{< param buyurl >}})

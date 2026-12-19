@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gummierte Griffzone für sicheren Halt, Kappe mit Clip
 - Schreiben und Dekorieren auf farbigen und dunklen Papieren
+- Gummierte Griffzone für sicheren Halt, Kappe mit Clip
 - Pentel Hybrid Gel Grip Pastell - der Klassiker unter den Gel-Tintenrollern
 - Strichstärke 0,4mm
 

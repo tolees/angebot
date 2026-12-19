@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Basics 25W Qi2.2 Magsafe Ladegerät Kabelloses Ladepad Magnetisch Kompatibel mit iPhone 17/16/15/14/13/12 Android Google Smartphones 1 5m Kabel Schwarz'
-date: 2026-12-16 12:33:59
+date: 2026-12-18 00:46:06
 image: 'https://m.media-amazon.com/images/I/31jMKjeEwlL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

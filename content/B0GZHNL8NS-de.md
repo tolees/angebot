@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Einhell E-Case 2445-tlg. Schrauben-Set | Universalschrauben | T10-T30 | Senkkopf | 20–120-mm-Länge | Systemkoffer |inkl. 10-tlg. Impact-Bit-Set'
-date: 2026-11-21 14:01:50
+date: 2026-12-18 01:02:28
 image: 'https://m.media-amazon.com/images/I/412-SyPMq4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GZHNL8NS/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '69.99'
+average: '67.49'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

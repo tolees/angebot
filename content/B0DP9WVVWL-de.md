@@ -30,9 +30,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Verstärkte Schuhspitze und Ferse
 - Breathable
-- Herausnehmbare Innensohle
 - Breathable
 - Kälteschutz dank optimaler thermischer Isolierung
+- Herausnehmbare Innensohle
 - Maximale Wasserundurchlässigkeit und Atmungsaktivität für optimalen Schutz auch bei starkem Regen
 
 [🛒 Hier!!]({{< param buyurl >}})

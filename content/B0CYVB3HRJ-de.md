@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Skechers Logo
 - Modischer Sneaker zum Schnüren
 - Geprägtes Obermaterial aus synthetischem Durasuede
-- Skechers Logo
 - Flexible Traktionslaufsohle
 
 [🛒 Hier!!]({{< param buyurl >}})

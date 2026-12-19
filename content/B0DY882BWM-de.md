@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Baumwolle
-- hat einen Regular Fit
-- Ärmel mit Rippbündchen, mit langen Ärmeln
-- hat einen Rundhalsausschnitt
 - Strick
+- hat einen Regular Fit
+- hat einen Rundhalsausschnitt
+- Ärmel mit Rippbündchen, mit langen Ärmeln
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DY882BWM{{</world>}}

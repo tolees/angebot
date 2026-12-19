@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Steingut Geschirrset 6 Personen Ibiza 24 tlg. Made in Portugal Mediterranes Steingut Geschirr Set Schüssel- und Teller Set Tafelservice 6 Personen Pure Living in Stone Steingrau'
-date: 2026-12-12 01:54:43
+date: 2026-12-18 03:02:42
 image: 'https://m.media-amazon.com/images/I/516U3PikNcL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0CHS6SLWK/?tag=tolees0ca-21'
 descuento: '23.09'
-average: '119.95142857143016'
+average: '118.87027027027177'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

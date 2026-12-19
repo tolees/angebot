@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Große Weihnachtsmann-Minifigur 40820 | Spielzeug ab 10 Jahren Jungen & Mädchen feierlicher Bausatz mit Weihnachtsmann Figur weihnachtliches Geschenk 761 Teile'
-date: 2026-12-17 10:45:07
+date: 2026-12-18 11:40:23
 image: 'https://m.media-amazon.com/images/I/41WImQemDyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FTX2GX3N/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '41.173617021276577'
+average: '41.125306122448961'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

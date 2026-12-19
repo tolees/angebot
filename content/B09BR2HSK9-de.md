@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Zwei Außentaschen mit Reißverschluss
-- Im Kragen verstaubare, verstellbare Kapuze
 - Arm- und Saumabschluss verstellbar
+- Im Kragen verstaubare, verstellbare Kapuze
 - 1-Wege Front Reißverschluss
 
 [🛒 Hier!!]({{< param buyurl >}})

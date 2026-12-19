@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Süßegrad: süß
-- Herkunft: Deutschland
-- Passt zu: asiatische Küche und Nachtisch
 - Aromen: traubig, exotische Früchte
+- Passt zu: asiatische Küche und Nachtisch
+- Herkunft: Deutschland
+- Süßegrad: süß
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0F3JWVW9M{{</world>}}

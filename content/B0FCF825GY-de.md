@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'OrderlyGo Küchenwagen Schmal 4 Ebenen Mit Rollen Und Holzplatte Schwarz'
-date: 2026-11-22 05:03:26
+date: 2026-12-18 14:01:54
 image: 'https://m.media-amazon.com/images/I/51qtcQqarIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FCF825GY/?tag=tolees0ca-21'
 descuento: '40.01'
-average: '20.49'
+average: '21.656666666666666'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

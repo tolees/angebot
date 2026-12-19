@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Glattleder
 - Lining: 42% Textil (60% PU, 40% Polyester), 33% Baumwolle, 25% Textil (60% Nylon, 40% PU)
-- Gummilaufsohle: guter Halt
+- Glattleder
 - Lederbezogene Innensohle: bequemer zu tragen
+- Gummilaufsohle: guter Halt
 - Farbe: schwarz
 
 [🛒 Hier!!]({{< param buyurl >}})

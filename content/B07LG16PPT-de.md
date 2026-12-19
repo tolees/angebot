@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Verschluss: Slip-on
 - Sohle: Synthetic
-- Innenmaterial: Synthetic
 - Obermaterial: Smooth Leather
+- Innenmaterial: Synthetic
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07LG16PPT{{</world>}}

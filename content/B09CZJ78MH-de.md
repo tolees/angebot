@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Straffungslotion verbessert die Elastizität der Haut bereits in 10 Tagen
-- Hautverträglichkeit dermatologisch bestätigt
 - Lotion für trockene Haut
 - Formel Bronzing Lotion mit Coenzym Q10
+- Straffungslotion verbessert die Elastizität der Haut bereits in 10 Tagen
+- Hautverträglichkeit dermatologisch bestätigt
 - Die Body Lotion spendet 48 Stunden Feuchtigkeit und einen angenehmen Duft
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

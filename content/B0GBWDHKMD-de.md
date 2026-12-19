@@ -30,9 +30,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Verstärkte Kugelenden minimieren ein Verrutschen und Brechen der einfachen Saiten.
 - Hergestellt in den USA.
-- Legendärer Slinky-Ton und Spielgefühl, gepaart mit ultimativer Stärke für lange Haltbarkeit
 - Die folgenden Informationen gelten für jede Einheit pro Packung
 - Die proprietäre Nanobehandlung von Ernie Ball weist Öle ab, widersteht Korrosion und hält Ihren Ton länger lebendig
+- Legendärer Slinky-Ton und Spielgefühl, gepaart mit ultimativer Stärke für lange Haltbarkeit
 - Ultrahochfester Stahlkerndraht und glatte Saiten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

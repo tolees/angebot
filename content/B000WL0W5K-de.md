@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Druckstift mit bequemer Einhandbedienung
-- Wasserlöslich
-- Mine nach Gebrauch zum Schutz einschiebbar
 - Kein Spitzen erforderlich
+- Wasserlöslich
 - Nachfüllbar
+- Mine nach Gebrauch zum Schutz einschiebbar
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B000WL0W5K{{</world>}}

@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Sohle: Textil
-- Innenmaterial: Textil
 - Absatzform: Flach
+- Innenmaterial: Textil
 - Obermaterial: Textil
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

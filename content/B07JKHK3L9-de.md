@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Rundhalsausschnitt
-- optimaler Feuchtigkeitstransport
 - Sonnenschutz - UPF 40 Schutz
+- optimaler Feuchtigkeitstransport
+- Rundhalsausschnitt
 - schnelltrocknend und antibakteriell
 - Geruchshemmendes Material
 

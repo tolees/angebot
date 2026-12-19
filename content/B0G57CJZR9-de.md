@@ -28,12 +28,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Spaghetti Nr. 12
+- Die folgenden Informationen gelten für jede Einheit pro Packung
+- Italienische Pasta
 - 500 gr. Packung
 - Hartweizengrießnudeln
-- Italienische Pasta
 - De Cecco
-- Die folgenden Informationen gelten für jede Einheit pro Packung
-- Spaghetti Nr. 12
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0G57CJZR9{{</world>}}

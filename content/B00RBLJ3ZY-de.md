@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - flache, stabile Ausführung
-- Feststellschraube
 - gehärtete Anreißkante
 - rostfreier Stahl, mattiert
+- Feststellschraube
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B00RBLJ3ZY{{</world>}}

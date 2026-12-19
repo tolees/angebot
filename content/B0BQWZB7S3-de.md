@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Wadenlang
-- Fußgewölbeunterstützung
 - Sechs Paar pro Packung
 - Gebondete Zehennähte
+- Wadenlang
+- Fußgewölbeunterstützung
 - 62 % Baumwolle / 36 % recycelter Polyester / 1 % Elastan / 1 % recyceltes Nylon
 
 [🛒 Hier!!]({{< param buyurl >}})

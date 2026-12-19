@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Textilfutter
-- Synthetik-Obermaterial
-- Gummiaußensohle
 - Reguläre Passform
+- Synthetik-Obermaterial
+- Textilfutter
+- Gummiaußensohle
 - Schnürsenkel
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

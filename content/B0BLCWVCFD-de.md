@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- PUMA Formstrip an der Innen- und Außenseite
 - Getrommeltes Material in Leder-Optik auf dem Obermaterial
 - Doppelschichtige Ösenleisten
-- PUMA Formstrip an der Innen- und Außenseite
 - PUMA Wordmark auf der Ferse
 - Perforation am Zehenbereich
 

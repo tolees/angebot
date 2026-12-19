@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Better Outsoles,Recycled Synthetics
+- Obermaterial: 100 % recyceltes PET
 - Farbe: Mittelgrün
 - Sohle: 80% EVA - 20% recyceltes EVA
-- Obermaterial: 100 % recyceltes PET
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0C8K2WCQF{{</world>}}

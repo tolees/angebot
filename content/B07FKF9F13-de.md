@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hergestellt aus weicher baumwolle, die komfort bietet und den schwei entfernt und sie den ganzen tag trocken und kühl hält
-- Die kurzen ärmel bieten einen besseren bewegungsumfang
 - Klassisches, aufgesticktes logo auf der linken brust
 - Standardpassform für ein unkompliziertes, relaxtes tragegefühl
+- Die kurzen ärmel bieten einen besseren bewegungsumfang
+- Hergestellt aus weicher baumwolle, die komfort bietet und den schwei entfernt und sie den ganzen tag trocken und kühl hält
 - Entworfen mit einer regulären passform, die eine perfekte balance zwischen bewegungsfreiheit bietet
 
 [🛒 Hier!!]({{< param buyurl >}})

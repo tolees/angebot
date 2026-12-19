@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Lockere Passform
+- Front-Artwork
+- Ripped cuffs on sleeves and hem
 - Rundhalsausschnitt
 - Langärmelig
-- Ripped cuffs on sleeves and hem
-- Front-Artwork
+- Lockere Passform
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DQJSLVR5{{</world>}}

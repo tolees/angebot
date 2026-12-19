@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Zubehörtasche vorne
 - Verstellbarer Riemen
+- Zubehörtasche vorne
 - Interne Trennhülle
 
 [🛒 Hier!!]({{< param buyurl >}})

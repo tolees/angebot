@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Für 3 bis 8 Spieler Ab 6 Jahren
-- Charmant und anregend, um mit Freunden und Familie gleichermaßen zu genießen.
 - Enthält 84 Karten
+- Für 3 bis 8 Spieler Ab 6 Jahren
 - Zum Spielen wird eine Kopie von Dixit benötigt.
+- Charmant und anregend, um mit Freunden und Familie gleichermaßen zu genießen.
 - Dixit ... ein erstaunliches Spiel
 
 [🛒 Hier!!]({{< param buyurl >}})

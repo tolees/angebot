@@ -1,7 +1,7 @@
 ---
 layout: post
-title: 'Anker Smart Ladegerät Anker Nano 45W USB C Ladegerät mit Display GaN | Mit integriertem Schonmodus kompaktes GaN Netzteil für iPhone 18/17/16/15 Serie iPad MacBook'
-date: 2026-11-21 15:01:28
+title: 'Anker Smart Ladegerät Anker Nano 45W USB C Ladegerät mit Display GaN | Kompaktes GaN-Netzteil mit Schonmodus für iPhone 18/17 iPad und MacBook Displayanzeige Nicht für iPhone 18 unterstützt.'
+date: 2026-12-18 02:01:36
 image: 'https://m.media-amazon.com/images/I/21SWJYu-0CL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GQLKGD1F-de Anker Smart Ladegerät Anker Nano 45W USB C Ladegerät mit...'
 sku: 'B0GQLKGD1F-de'
 tags: [ '🇩🇪', ]
-actualPrice: 25.99 EUR
+actualPrice: 27.98 EUR
 currency: EUR
-price: 25.99
+price: 27.98
 comparePrice: 39.99 EUR
-prodname: 'Anker Smart Ladegerät Anker Nano 45W USB C Ladegerät mit Display GaN | Mit integriertem Schonmodus kompaktes GaN Netzteil für iPhone 18/17/16/15 Serie iPad MacBook'
+prodname: 'Anker Smart Ladegerät Anker Nano 45W USB C Ladegerät mit Display GaN | Kompaktes GaN-Netzteil mit Schonmodus für iPhone 18/17 iPad und MacBook Displayanzeige Nicht für iPhone 18 unterstützt.'
 country: 'de'
 flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GQLKGD1F/?tag=tolees0ca-21'
-descuento: '35.01'
-average: '28.701428571428544'
+descuento: '30.03'
+average: '28.611249999999977'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Google Pixel 10a – 7 Jahre Betriebssystem- und Sicherheitsupdates mehr als 30 Stunden Akkulaufzeit Kamera-Coach Gemini Live Pixel-Sicherheitsfunktionen - Obsidian 128GB'
-date: 2026-12-16 19:01:38
+date: 2026-12-18 08:03:20
 image: 'https://m.media-amazon.com/images/I/31h4nMkWgnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGCDV1Q1/?tag=tolees0ca-21'
 descuento: '22.19'
-average: '402.01375000000041'
+average: '403.4952941176474'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

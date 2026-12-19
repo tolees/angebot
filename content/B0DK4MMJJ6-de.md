@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Brusttasche mit Reißverschluss
 - Eingriffstaschen
-- Hergestellt aus recycelten Inhaltsstoffen
-- Stretcheinfassung am Kragen
 - Stretcheinfassung an Bündchen und Saum.
+- Stretcheinfassung am Kragen
+- Brusttasche mit Reißverschluss
+- Hergestellt aus recycelten Inhaltsstoffen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DK4MMJJ6{{</world>}}

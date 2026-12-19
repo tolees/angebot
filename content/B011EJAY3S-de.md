@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Ohne Zusatz von Farbstoffen
 - Einmalige Frische
 - Besonders knackige Walnusskerne
-- Packung die Größe: 35 L x 175 H x 144 W (cm)
 - Ohne Zusatz von Konservierungsstoffen
+- Packung die Größe: 35 L x 175 H x 144 W (cm)
+- Ohne Zusatz von Farbstoffen
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B011EJAY3S{{</world>}}

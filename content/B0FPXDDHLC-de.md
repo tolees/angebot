@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Friends Tierklinik 42696 | Spielzeug ab 4 Jahren für Jungen & Mädchen 2 Mini Puppen Hund- Kaninchen- und Katzenfigur & Zubehör Geschenk 141 Teile'
-date: 2026-12-17 23:01:31
+date: 2026-12-18 23:18:30
 image: 'https://m.media-amazon.com/images/I/51MgD2XsdGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDDHLC/?tag=tolees0ca-21'
 descuento: '40.01'
-average: '19.361960784313823'
+average: '19.351284046692701'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

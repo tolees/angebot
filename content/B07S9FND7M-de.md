@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Aus atmungsaktiver und weicher Baumwolle
 - Passform: Regular Fit, Rückenlänge bei Größe L ca. 70 cm
 - Basic Pullover in Unifarben mit tonaler Logo-Stickerei auf der Brust. Mit Rippbündchen am Saum.
+- Aus atmungsaktiver und weicher Baumwolle
 - Langärmlig mit V-Ausschnitt
 
 [🛒 Hier!!]({{< param buyurl >}})

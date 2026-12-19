@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Reguläre Passform
-- Obermaterial aus beschichtetem Leder
 - Schnürsenkel
 - Leichte Adibouncy EVA-Einlegesohle
 - Gummiaußensohle; Textilfutter
+- Reguläre Passform
+- Obermaterial aus beschichtetem Leder
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07SBZ17JM{{</world>}}

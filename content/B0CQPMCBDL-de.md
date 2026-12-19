@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Zwei Modi der drahtlosen Konnektivität
-- Einfache Bewegung für ruhige Siege
 - Klein und leistungsstark
-- Bis zu 100 Stunden Laufzeit
+- Zwei Modi der drahtlosen Konnektivität
 - Unglaublich präziser 26K HyperX Sensor, strapazierfähige und angenehme HyperX Schalter, reibungsarme Gleiter, einzigartige Anti-Rutsch, personalisierbar mit der HyperX NGENUITY Software
+- Bis zu 100 Stunden Laufzeit
+- Einfache Bewegung für ruhige Siege
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CQPMCBDL{{</world>}}

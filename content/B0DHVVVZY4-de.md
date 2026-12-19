@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schnürverschluss
-- Obermaterial aus Leder und Textil
 - Textilfutter
+- Schnürverschluss
 - Normale Passform
+- Obermaterial aus Leder und Textil
 - Gummi-Außensohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Stromversorgung: Batterie CR2
 - Zigbee 3.0
-- Einstellen des Winkels des Sensors über die flexible Magnethalterung
+- 120° Erfassungswinkel
 - Aeotec Smart Home Hub oder anderer Zigbee Hub zusätzlich erforderlich
 - Überwachen von Bewegung and Temperatur
-- Stromversorgung: Batterie CR2
-- 120° Erfassungswinkel
+- Einstellen des Winkels des Sensors über die flexible Magnethalterung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08RG96JNQ{{</world>}}

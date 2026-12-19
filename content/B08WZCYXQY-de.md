@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Mitsuhisa Ishikawa
-- Deutsch, Japanisch
-- BRD
 - 88
+- BRD
+- Deutsch, Japanisch
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08WZCYXQY{{</world>}}

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- IMMER DER RICHTIGE MOMENT – Als erfrischender Snack nach dem Sport, als Abendgenuss oder wann immer du eine Auszeit mit Schokolade und Minze brauchst
+- MINZE TRIFFT SCHOKOLADE – Kühlende Minzcreme, Schokoladenfüllung und ein intensiver Zartbitterüberzug – ein Riegel, der sich anfühlt wie eine Auszeit
 - WENIGER ALS 2 G ZUCKER – Minzig-schokoladiger Genuss bei minimalem Zuckergehalt – erfrischend anders
 - ZERTIFIZIERT IM RAHMEN DES INFORMED SPORT-PROGRAMMS – Regelmäßig auf Qualität und Reinheit geprüft – die sichere Wahl für ambitionierte Sportler, die regelmäßig auf verbotene Substanzen getestet werden
-- MINZE TRIFFT SCHOKOLADE – Kühlende Minzcreme, Schokoladenfüllung und ein intensiver Zartbitterüberzug – ein Riegel, der sich anfühlt wie eine Auszeit
-- IMMER DER RICHTIGE MOMENT – Als erfrischender Snack nach dem Sport, als Abendgenuss oder wann immer du eine Auszeit mit Schokolade und Minze brauchst
 - HOHER PROTEINGEHALT – über 20 g Protein pro Riegel – die klassische After-Eight-Kombi, jetzt als Proteinriegel
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

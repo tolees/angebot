@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Breite Passform
-- Eine Nummer größer kaufen
 - TPU-Verstärkung im Mittelfußbereich
+- Breite Passform
 - Dual Density EVA-Zwischensohle
 - Gewirktes Obermaterial aus Textil
+- Eine Nummer größer kaufen
 - Schnürsenkel
 
 [🛒 Hier!!]({{< param buyurl >}})

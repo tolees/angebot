@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hergestellt in Italien
-- Kühl und trocken lagern
-- Die folgenden Informationen gelten für jede Einheit pro Packung
-- Packung enthält ca. 6 portionen
 - Für eine vegetarische und vegane ernährung geeignet
+- Packung enthält ca. 6 portionen
 - Teigwaren aus hartweizengrieß
+- Kühl und trocken lagern
+- Hergestellt in Italien
+- Die folgenden Informationen gelten für jede Einheit pro Packung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DSWKVGQZ{{</world>}}

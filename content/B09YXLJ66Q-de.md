@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Aktualisiertes Eyestay-Design
-- Spitzenverschluss für eine gute Passform
 - Obermaterial aus Wildleder
+- Spitzenverschluss für eine gute Passform
+- Aktualisiertes Eyestay-Design
 - Durchgenähter und gepolsterter Kragen
 - PUMA Nr. 1 Logo auf der Zunge
 

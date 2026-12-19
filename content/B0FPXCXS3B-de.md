@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Sallys Blumentopf 43288 | Spielzeug ab 9 Jahren Mädchen & Jungen DIY Deko mit 2 Kunstblumen 2 Minipuppen Geburtstagsgeschenk 346 Teile'
-date: 2026-12-17 23:01:03
+date: 2026-12-18 23:17:53
 image: 'https://m.media-amazon.com/images/I/51rujneaWxL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCXS3B/?tag=tolees0ca-21'
 descuento: '34.01'
-average: '33.48428571428574'
+average: '33.461818181818202'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

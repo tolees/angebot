@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Langlebig
 - Gutes Preis-Leistungs-Verhältnis
+- Langlebig
 - Design
 
 [🛒 Hier!!]({{< param buyurl >}})

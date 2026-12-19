@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial: Synthetik
-- Verschluss: Klettverschluss
 - Sohle: Gummi
-- Absatzform: Flach
 - Innenmaterial: Synthetik
+- Absatzform: Flach
+- Verschluss: Klettverschluss
+- Obermaterial: Synthetik
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BN6NHKJH{{</world>}}

@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 2 x 500 ml DUSCHGEL
-- AKTIVKOHLE: Duschgel mit tiefenwirksamer Reinigung für Herren, mit Aktivkohle
 - DERMATOLOGISCH GETESTET: Für jeden Hauttyp geeignet
+- 2 x 500 ml DUSCHGEL
 - ANWENDUNGSHINWEISE: Gel auf nasse Handflächen oder Schwamm geben, einmassieren, dann abspülen
+- AKTIVKOHLE: Duschgel mit tiefenwirksamer Reinigung für Herren, mit Aktivkohle
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CS654CY1{{</world>}}

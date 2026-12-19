@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Für eine vegetarische und vegane Ernährung geeignet
 - Mittlere Röstung, mittlere Farbe
-- Rainforest Alliance-zertifiziert. Weitere Informationen finden Sie unter ra.org
-- Unter Schutzatmosphäre verpackt
 - Geröstet und abgepackt in Belgien
+- Rainforest Alliance-zertifiziert. Weitere Informationen finden Sie unter ra.org
+- Für eine vegetarische und vegane Ernährung geeignet
+- Unter Schutzatmosphäre verpackt
 - Geeignet für alle Zubereitungsarten, je nach Mahlgrad. Espressomaschine = Feiner Mahlgrad, Filterkaffeemaschine = Mittlerer Mahlgrad, Espressokanne = Mittlerer Mahlgrad, Kaffeepresse= Grober Mahlgrad
 - Intensität 3/5 - Medium
 

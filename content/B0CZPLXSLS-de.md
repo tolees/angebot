@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Elastischer Bund
 - Eng anliegend geschnitten
+- Elastischer Bund
 - 90 % Baumwolle / 10 % Elasthan
 - Hoher Bund
 

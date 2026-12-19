@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Darth Vader Büste 75439 | Bausatz für Erwachsene Modellbau inkl. sammelbarer Minifigur mit rotem Lichtschwert Eine neue Hoffnung Geschenk 349 Teile'
-date: 2026-12-16 23:07:09
+date: 2026-12-18 11:10:20
 image: 'https://m.media-amazon.com/images/I/41j94WnidfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFNK5R/?tag=tolees0ca-21'
 descuento: '38.01'
-average: '32.157391304347861'
+average: '32.108750000000029'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

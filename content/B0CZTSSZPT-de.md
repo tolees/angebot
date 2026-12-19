@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Taschen auf der Vorderseite
 - Regulär geschnitten
+- Taschen auf der Vorderseite
 - 100 % Polyester (recycelt)
 - Elastischer Bund mit Kordelzug
 

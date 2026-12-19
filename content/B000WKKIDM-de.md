@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Im praktischen Pappspender
-- Lösungsmittelfrei
 - Selbstklebend
+- Lösungsmittelfrei
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B000WKKIDM{{</world>}}

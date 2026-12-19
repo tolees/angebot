@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Volumen: 83,6 l
-- Hauptmaterial: 100% Polyester(100% Recycelt) / Futter: 100% Polyester(100% Recycelt) / Wattierung: 100% Polyethylen
-- Maße: 33,5 cm x 69 cm
 - Strapazierfähiges, einfach gewebtes Material
+- Hauptmaterial: 100% Polyester(100% Recycelt) / Futter: 100% Polyester(100% Recycelt) / Wattierung: 100% Polyethylen
+- Volumen: 83,6 l
+- Maße: 33,5 cm x 69 cm
 - Reißverschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

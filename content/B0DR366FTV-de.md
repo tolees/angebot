@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Farbe: Dunkelblau
-- Laufsohle: 100% vulkanisiertes Gummi
 - Obbermaterial: 85% Rindsleder 15 % recyceltes PET
+- Laufsohle: 100% vulkanisiertes Gummi
 - Hochwertigen Materialien gefertigt
 - Das klassisch-kräftige Profil des Norte wird von einer griffigen Laufsohle aus Gummi abgerundet
 - Kinderstiefel aus Leder, mit einer OrthoLite Innensohle und einer Laufsohle aus 100 prozent Gummi

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Blink Outdoor 2K+ Kameras mit Sync Module Core Blink Videotürklingel 2K+ Batterie neueste Generation inklusive'
-date: 2026-11-22 11:02:38
+date: 2026-12-18 20:03:00
 image: 'https://m.media-amazon.com/images/I/21LVBbuWJbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GZQS8P6D/?tag=tolees0ca-21'
 descuento: '71.58'
-average: '242.6566666666667'
+average: '208.99'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

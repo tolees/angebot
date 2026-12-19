@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Schmaler Deckel - weniger Plastik
+- 98% biologisch abbaubare Inhaltsstoffe (gem. OECD oder äquivalenten Methoden)
 - vegan* *Dem Produkt wurden keine tierischen Bestandteile zugesetzt.
 - Granatapfel & Kakao
 - Bewahrt die Feuchtigkeit der Haut
-- Schmaler Deckel - weniger Plastik
-- 98% biologisch abbaubare Inhaltsstoffe (gem. OECD oder äquivalenten Methoden)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BGXD8ZDP{{</world>}}

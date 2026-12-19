@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Weicher Schaumstoff plus Einlegesohle für Halt und Komfort
 - Stabilitätsrahmen für seitliche und mediale Unterstützung
 - Variofoam Zwischensohle
-- Weicher Schaumstoff plus Einlegesohle für Halt und Komfort
 - Variomesh-Obermaterial bietet Atmungsaktivität und Komfort
 - Gummi-Außensohle
 

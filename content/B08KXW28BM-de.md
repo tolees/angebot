@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Einfarbiges Sweatshirt
 - Basic Sweatshirt
+- Schlichtes Sweatshirt
 - Sweatshirt mit rundem Halsausschnitt
 - Sweatshirt mit nachhaltigem Material
-- Schlichtes Sweatshirt
-- Einfarbiges Sweatshirt
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08KXW28BM{{</world>}}
