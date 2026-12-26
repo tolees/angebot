@@ -1,0 +1,33 @@
+---
+layout: post
+title: 'G-STAR Herren Skinny Chino 3.0'
+date: 2026-12-18 17:02:21
+image: 'https://m.media-amazon.com/images/I/31f7iJykAYL._SL500_._SL400_.jpg'
+comments: true
+category: ofertas
+author: 'tole.es'
+slug: 'B0CRZHS8N7-de G-STAR Herren Skinny Chino 3.0'
+sku: 'B0CRZHS8N7-de'
+tags: [ '🇩🇪', ]
+actualPrice: 74.1 EUR
+currency: EUR
+price: 74.1
+comparePrice: 99.95 EUR
+prodname: 'G-STAR Herren Skinny Chino 3.0'
+country: 'de'
+flag: '🇩🇪'
+brand: ''
+buyurl: 'https://www.amazon.de/dp/B0CRZHS8N7/?tag=tolees0ca-21'
+descuento: '25.86'
+average: '74.666666666666671'
+---
+
+Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
+
+[![{{< param prodname >}}]({{< param image >}})]({{< param buyurl >}})
+
+ℹ️:
+
+
+[🛒 Hier!!]({{< param buyurl >}})
+{{<world>}}B0CRZHS8N7{{</world>}}
