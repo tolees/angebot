@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech G G502 HERO High-Performance Gaming-Maus | Hero 25K Sensor LIGHTSYNC RGB Gewichtstuning 11 programmierbare Tasten Profile PC/Mac - Schwarz'
-date: 2026-12-21 17:04:20
+date: 2026-12-25 17:20:23
 image: 'https://m.media-amazon.com/images/I/3195+qA+vgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B07GS6ZS8J/?tag=tolees0ca-21'
 descuento: '50.01'
-average: '35.393299999999812'
+average: '35.287352941176287'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

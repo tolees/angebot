@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Lieferumfang: 12 Stifte
 - in 12 Farben erhältlich
-- metallgefasste, formstabile Schreibspitze für Strichstärken von 0, 8 - 2, 0mm
 - beliebt bei Grafikern und Künstlern für Skizzen, Zeichnungen, Illustrationen und vielem mehr
+- metallgefasste, formstabile Schreibspitze für Strichstärken von 0, 8 - 2, 0mm
 - Pentel Sign Pen Faserschreiber: der Profi unter den Faserschreibern
 
 [🛒 Hier!!]({{< param buyurl >}})

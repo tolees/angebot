@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon Pikachu und Pokéball 72152 | Bausatz für Erwachsene Modellbau mit beweglicher Anime Figur & dynamischem Ständer DIY Zimmer Deko Geschenk 2050 Teile'
-date: 2026-12-23 19:16:39
+date: 2026-12-25 23:40:51
 image: 'https://m.media-amazon.com/images/I/41cGbRLMgaL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGC6YG/?tag=tolees0ca-21'
 descuento: '40.00'
-average: '133.91878787878787'
+average: '133.12285714285713'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

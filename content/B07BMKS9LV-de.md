@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sehr effizient
 - Maße (B x T x H): 60 × 49 × 100 cm
+- Sehr effizient
 - Einfach zu verwenden
 
 [🛒 Hier!!]({{< param buyurl >}})

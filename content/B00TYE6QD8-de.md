@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Wird in frustfreier Verpackung verschickt
 - In Deutschland angebaut
+- Wird in frustfreier Verpackung verschickt
 - Moderne, internationale Rebsorte
 - Leicht zu öffnen und wiederverschließbar
 - Mit praktischem BVS Drehverschluss

@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Offiziell lizenziert von Sony
+- Sichere Montage mit stabilem Klemmsystem
 - 270 Grad Lenkradius mit einstellbaren Output-Optionen
 - Kompatibel mit Playstation 5, Playstation 4 und PC
-- Sichere Montage mit stabilem Klemmsystem
-- Offiziell lizenziert von Sony
 - Maßstabsgetreues Lenkrad und Fußpedale, optimiert für ein authentisches Rennerlebnis
 
 [🛒 Hier!!]({{< param buyurl >}})

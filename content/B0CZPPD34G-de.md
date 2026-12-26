@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Regulär geschnitten; Hose mit mittelhohem Bund
 - Hose: Elastischer Bund mit Kordelzug
-- 100 % Polyester (recycelt)
+- Regulär geschnitten; Hose mit mittelhohem Bund
 - Durchgehender Reißverschluss und Stehkragen
 - Jacke und Hose: Bündchen und Saum gerippt
+- 100 % Polyester (recycelt)
 - Jacke und Hose: Taschen auf der Vorderseite
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

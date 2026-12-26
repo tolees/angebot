@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Rundhalsausschnitt | Langarm
-- Aus einem weichen Single-Jersey-Stoff aus Baumwolle.
 - Basic Longsleeve in Unifarben mit kleiner Logo-Stickerei auf der Brust. Mit Rippbündchen am Ausschnitt und den Ärmelabschlüssen. Aus einem weichen Single-Jersey-Stoff aus Baumwolle.
+- Aus einem weichen Single-Jersey-Stoff aus Baumwolle.
+- Rundhalsausschnitt | Langarm
 - Passform: Regular Fit, Rückenlänge bei Größe M ca. 72 cm;
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

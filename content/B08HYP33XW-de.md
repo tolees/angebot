@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Abmessungen: 330 x 100 x 60 mm
-- Digitaler TRUE-RMS Spannungsprüfer
 - Optimaler Schutz für Ihren Benning DUSPOL
+- Digitaler TRUE-RMS Spannungsprüfer
 - Anzahl der Packungen : 1
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Eines der kultigsten Logos überhaupt
 - Sieht einfach perfekt aus
+- Eines der kultigsten Logos überhaupt
 - Superweicher Jersey
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

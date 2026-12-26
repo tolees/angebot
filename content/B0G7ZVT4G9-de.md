@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Spieldauer ca 30 Minuten
 - Für 1 bis 4 Spieler, ab 8 Jahren
 - Das beliebte Kartenspiel in einer neuen Dimension. Gemeinsam legt ihr eure Plättchen, um die abwechslungsreichen Aufgaben zu erfüllen. Doch der Platz wird schnell knapp.
+- Spieldauer ca 30 Minuten
 - 3D-Bau sorgt für Spannung.
 
 [🛒 Hier!!]({{< param buyurl >}})

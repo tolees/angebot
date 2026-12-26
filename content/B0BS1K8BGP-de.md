@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Platzsparend & robust - Dank des klappbaren Führungholms lässt sich der Akku-Vertikutierer-Lüfter mit seinem robusten, wartungsfreundlichen Kunststoffgehäuse platzsparend verstauen.
+- Präzise Arbeit - Flexibel und sehr präzise arbeitet der Akku-Vertikutierer-Lüfter dank der 3-stufigen Arbeitstiefeneinstellung mit zusätzlicher Transportposition.
+- Ergonomisch - Durch den höhenverstellbaren Führungsholm lässt sich das Gerät ergonomisch an die Körpergröße anpassen. Die großen, integrierten Räder schonen den Rasen.
+- Hochwertige Messerwalze - Mit der kugelgelagerten, 35 cm langen Messerwalze mit 16 rotierenden Messern wird das Entfernen von Moos, Unkraut und Rasenfilz zum echten Kinderspiel.
 - Power X-Change - Der Akku-Vertikutierer-Lüfter GE-SA 36/35 Li-Solo ist Teil der Einhell Power X-Change Familie, in der Akkus, Ladegeräte und Systemgeräte flexibel kombiniert werden können.
 - Lieferung ohne Akku - Der Akku-Vertikutierer-Lüfter GE-SA 36/35 Li-Solo wird ohne Power X-Change Akku und Ladegerät geliefert. Diese sind separat erhältlich.
-- Hochwertige Messerwalze - Mit der kugelgelagerten, 35 cm langen Messerwalze mit 16 rotierenden Messern wird das Entfernen von Moos, Unkraut und Rasenfilz zum echten Kinderspiel.
-- Platzsparend & robust - Dank des klappbaren Führungholms lässt sich der Akku-Vertikutierer-Lüfter mit seinem robusten, wartungsfreundlichen Kunststoffgehäuse platzsparend verstauen.
-- Ergonomisch - Durch den höhenverstellbaren Führungsholm lässt sich das Gerät ergonomisch an die Körpergröße anpassen. Die großen, integrierten Räder schonen den Rasen.
-- Präzise Arbeit - Flexibel und sehr präzise arbeitet der Akku-Vertikutierer-Lüfter dank der 3-stufigen Arbeitstiefeneinstellung mit zusätzlicher Transportposition.
 - 3-in-1-Gerät - Der Akku-Vertikutierer-Lüfter ist außerdem mit einer 35 cm langen, kugelgelagerten Lüfterwalze mit 26 Krallen und einem Fangsack mit 28 Liter Volumen ausgestattet.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

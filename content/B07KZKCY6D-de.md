@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- PHYSICAL_MOVIE
 - Universal Pictures Germany GmbH
+- PHYSICAL_MOVIE
 - Der Weg Nach El Dorado [Blu-Ray] [Import]
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

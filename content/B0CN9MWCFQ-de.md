@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Materialzusammensetzung: Außenmaterial: 100% Recycelter Polyester; Füllmaterial: 100% Polyester; Futter: 100% Polyester
+- Ärmel : Lange Ärmel
 - Ausschnitt : Abnehmbare Kapuze
 - Produktart : Pufferjacke
-- Ärmel : Lange Ärmel
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CN9MWCFQ{{</world>}}

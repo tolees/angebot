@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Dämpfende Zwischensohle
+- Gepolsterter Schaft
+- Reguläre Passform
 - Schnürsenkel
 - Textilfutter
-- Dämpfende Zwischensohle
-- Reguläre Passform
-- Gepolsterter Schaft
 - Obermaterial aus Synthetikleder
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

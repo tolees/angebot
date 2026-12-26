@@ -29,11 +29,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Leichtes und robustes Design für hohen Tragekomfort unterwegs
+- Kopfhörer ist zusammefaltbar und damit platzsparend. Flaches Y-Kabel: Verhindert, dass sich das Kabel verheddert
+- Empfindlichkeiten (dB/mW): 98 dB/mW
+- Lieferumfang: Sony MDR-ZX110/WC(AE) faltbarer Bügelkopfhörer weiß
 - Der 30mm Treiber sorgt für einen überraschend starken Klang
 - Faltbarer Einstiegskopfhörer im stylischen Design mit hervorragendemKlang. Ideal für Walkman, iPod oder andere MP3-Player
-- Kopfhörer ist zusammefaltbar und damit platzsparend. Flaches Y-Kabel: Verhindert, dass sich das Kabel verheddert
-- Lieferumfang: Sony MDR-ZX110/WC(AE) faltbarer Bügelkopfhörer weiß
-- Empfindlichkeiten (dB/mW): 98 dB/mW
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B00NBR70DO{{</world>}}

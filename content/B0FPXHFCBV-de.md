@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Passagierjet 60492 | Spielzeug ab 4 Jahren für Jungen und Mädchen Flugzeug Modellbausatz mit 4 Minifiguren Geburtstagsgeschenk 118 Teile'
-date: 2026-12-24 15:14:07
+date: 2026-12-25 23:36:53
 image: 'https://m.media-amazon.com/images/I/51n43oMtIuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXHFCBV/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '19.068823529411706'
+average: '19.086538461538403'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

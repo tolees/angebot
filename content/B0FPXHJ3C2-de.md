@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Der LEGO Lieferwagen 60500 | Spielzeug ab 6 Jahren Jungen & Mädchen Modellbau mit 2 Minifiguren Transportwagen Zubehör Geburtstagsgeschenk 276 Teile'
-date: 2026-12-23 19:17:49
+date: 2026-12-25 23:36:59
 image: 'https://m.media-amazon.com/images/I/51BX+nY2E9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXHJ3C2/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '17.739801980197836'
+average: '17.769120521172454'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

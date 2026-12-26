@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schlankes Design mit farbiger Akkustatusanzeige
+- Intelligente Temperaturregelung Bleibt kühl für sicheren Gebrauch
 - Zwei Anschlüsse mit einer Gesamtausgangsleistung von bis zu 165W
 - Bis zu 120W Ausgangsleistung über integriertes Kabel
-- Intelligente Temperaturregelung Bleibt kühl für sicheren Gebrauch
+- Schlankes Design mit farbiger Akkustatusanzeige
 - Selbstaufladung mit bis zu 90W für effizientes Wiederaufladen
 
 [🛒 Hier!!]({{< param buyurl >}})

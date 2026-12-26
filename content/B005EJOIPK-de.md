@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Kompakt, robust und leicht sowie helle und naturgetreue Abbildung, Silververpsiegelung reduziert schädliche UV-Strahlung, Stativgewinde
-- Absolut wasserdicht und somit für jedes Wetter und auch für (Sonnen-)Brillenträger geeignet
-- Lieferumfang: Fernglas, Staubschutzkappen, Komfort-Trageriemen, Tasche, Putztuch, Bedienungsanleitung
 - Größe 125x128x50mm, Gewicht ohne Etui 550g, Sehfeld 122m, 8x-Vergrößerung, vollständig mehrschichtvergütete Linsen, Obektivdurchmesser 32mm, Nahpunkt 3m
+- Lieferumfang: Fernglas, Staubschutzkappen, Komfort-Trageriemen, Tasche, Putztuch, Bedienungsanleitung
+- Absolut wasserdicht und somit für jedes Wetter und auch für (Sonnen-)Brillenträger geeignet
 - Helle, naturgetreue Abbildung dank hochwertiger BaK-4-Prismen, deren Lichtdurchlässigkeit durch eine Silberverspiegelung nochmals erhöht wird
 
 [🛒 Hier!!]({{< param buyurl >}})

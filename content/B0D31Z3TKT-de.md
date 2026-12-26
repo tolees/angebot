@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Besteht zu mindestens 20 % aus recycelten Materialien
-- Gummi-Cupsohle
-- Schnürverschluss
 - Reguläre Passform
+- Besteht zu mindestens 20 % aus recycelten Materialien
+- Schnürverschluss
 - Obermaterial aus Wildleder
+- Gummi-Cupsohle
 - Textilfutter
 
 [🛒 Hier!!]({{< param buyurl >}})

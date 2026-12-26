@@ -30,9 +30,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - 4-stufige Filterung (2 x mechanisch, chemisch, biologisch) für eine hervorragende Wasserreinheit und -qualität
 - ABS-Filtergehäuse, ABS-Filterdeckel mit schwarzem ästhetischem Einsatz
+- Für den Gebrauch in Süß- und Meerwasseraquarien geeignet
 - CycleGuard bewahrt das biologische Gleichgewicht Ihres Aquariums durch einen separaten Medienwechsel, der eine Unterbrechung des Stickstoffkreislaufs vermeidet und für die Aufrechterhaltung eines sauberen und gesunden Wassers unerlässlich ist
 - Das patentierte Rückfiltersystem verlängert die Kontaktzeit mit den Medien für ein sauberes, gesünderes und biologisch stabileres Aquarium
-- Für den Gebrauch in Süß- und Meerwasseraquarien geeignet
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DCG5NK6Z{{</world>}}

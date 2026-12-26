@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Ab 4 Jahren
+- Alle spielen gleichzeitig
 - Einfaches Spiel für Spielanfänger
 - Stabile Karten, extra für Kinderhände
-- Alle spielen gleichzeitig
 - Schneller Spieleinstieg und kindgerechte Illustration
 
 [🛒 Hier!!]({{< param buyurl >}})

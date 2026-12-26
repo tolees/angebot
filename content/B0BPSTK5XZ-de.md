@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 68 % Baumwolle / 29 % recycelter Polyester / 2 % Elastan / 1 % recyceltes Nylon
 - Knöchellang
 - 3er-Pack
+- 68 % Baumwolle / 29 % recycelter Polyester / 2 % Elastan / 1 % recyceltes Nylon
 - Leicht und dünn
 
 [🛒 Hier!!]({{< param buyurl >}})

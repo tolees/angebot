@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Teil der großen Qwixx-Familie
-- Internationale Version mit einer Anleitung in 9 Sprachen
-- Qwixx, nominiert zum Spiel des Jahres 2013
 - Qwixx Würfelspiel mit achtseitigen Würfel
+- Teil der großen Qwixx-Familie
+- Qwixx, nominiert zum Spiel des Jahres 2013
+- Internationale Version mit einer Anleitung in 9 Sprachen
 - Individuelle Glückszahlen für mehr Spannung
 
 [🛒 Hier!!]({{< param buyurl >}})

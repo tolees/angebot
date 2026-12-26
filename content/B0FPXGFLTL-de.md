@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Fortnite Tomatenkopf 77079 | Spielzeug ab 10 Jahren Jungen & Mädchen interaktive Figur Restaurant-Innenraum Deko Gamer Geschenk 210 Teile'
-date: 2026-12-23 23:20:28
+date: 2026-12-25 11:26:29
 image: 'https://m.media-amazon.com/images/I/51eqOtPurlL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGFLTL/?tag=tolees0ca-21'
 descuento: '33.36'
-average: '9.9831632653061053'
+average: '9.9832323232323077'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

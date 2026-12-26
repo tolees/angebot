@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- LED Licht - für die Videoaufzeichnung oder bei schwacher Beleuchtung
 - Bis zu 90° schwenkbar - Indirektes Blitzen für natürliche Aufnahmen mit weicher Ausleuchtung
 - Kabellose Aufnahmemöglichkeit - 4 Kanäle, 3 Gruppen
+- LED Licht - für die Videoaufzeichnung oder bei schwacher Beleuchtung
 - Blitzgerät
 - Betriebstemperatur : 0 - 40 °C
 

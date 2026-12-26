@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- großer Drehteller
 - Kratzfester Keramik-Emaille-Innenraum - besonders leicht zu reinigen
 - Programme: Defrost (Auftauen) - Manuell
-- großer Drehteller
 - Präzise elektronische Steuerung in 5-Sekunden-Schritten
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Wasserbeständigkeitsgrad : Nicht Wasserfest
 - Absatzform : Flach
 - Schuhweite : Normal
-- Obermaterial : Netz
 - Innenmaterial : Ohne Futter
+- Obermaterial : Netz
+- Wasserbeständigkeitsgrad : Nicht Wasserfest
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B004BJ2C0M{{</world>}}

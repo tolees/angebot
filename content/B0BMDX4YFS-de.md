@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- 40mm Objektiv im Nikon Retro-Look (FX + DX)
+- Ultraleiser Schrittmotor
 - Scharfer Fokus, weiche Hintergründe
 - Perfekt für Fotos & Videos
-- 40mm Objektiv im Nikon Retro-Look (FX + DX)
 - Großartige Nahaufnahmen
-- Ultraleiser Schrittmotor
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BMDX4YFS{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Olivia Rodrigos Blumenstrauß 11507 | Spielzeug ab 9 Jahren Mädchen & Jungen 11 künstliche Blumen mit Rosen Tulpen Zimmer oder Regal Deko Geschenk 400 Teile'
-date: 2026-12-23 23:27:24
+date: 2026-12-25 11:20:35
 image: 'https://m.media-amazon.com/images/I/51aAJ1aHCSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGSRL31C/?tag=tolees0ca-21'
 descuento: '44.45'
-average: '27.271011235955069'
+average: '27.220879120879133'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

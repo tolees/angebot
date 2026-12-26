@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial: Kunstleder/PU
 - Absatzform: Reißverschluss
+- Obermaterial: Kunstleder/PU
 - Sohle: Fabric
 - Innenmaterial: Polyester
 

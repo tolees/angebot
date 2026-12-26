@@ -28,16 +28,16 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Absatzhöhe: 0 centimeters
-- Sohle: Rubber
 - Absatzform: Flat
-- 8 centimeters
-- Fit: Geox-Schuhe haben eine bequeme Passform
-- 15 centimeters
-- not_water_resistant
 - Verschluss: Hook & Loop
-- Obermaterial: Leder
+- Fit: Geox-Schuhe haben eine bequeme Passform
+- 8 centimeters
+- Absatzhöhe: 0 centimeters
 - Innenmaterial: Leather
+- not_water_resistant
+- Obermaterial: Leder
+- 15 centimeters
+- Sohle: Rubber
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07M7FGYPT{{</world>}}

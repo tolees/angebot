@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - SIMPLEX–Schlageinsatz Superplastik
-- Sehr widerstandsfähig
-- Weiß
 - Erhältlich von Größe D30mm bis D140mm (für SIMPLEX-Spaltaxt D50mm und SIMPLEX-Spalthammer D60mm verwendbar)
 - Mittelhart
+- Sehr widerstandsfähig
+- Weiß
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B000VD1VMC{{</world>}}

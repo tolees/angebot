@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Stoßabsorbierung
-- 130 mm
-- superleichte, weiche Schaumstoffauflage außen
 - doppelte ALU-Schraubbefestigung
+- superleichte, weiche Schaumstoffauflage außen
+- 130 mm
+- Stoßabsorbierung
 - harte Mischung innen für guten Halt auf dem Lenker
 
 [🛒 Hier!!]({{< param buyurl >}})

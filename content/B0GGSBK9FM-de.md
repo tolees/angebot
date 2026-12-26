@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Technic Batmobile Tumbler 42239 | Spielzeug ab 12 Jahren Jungen & Mädchen ferngesteuertes Spielzeugauto mit Lenkung & Scheinwerfern Geschenk 719 Teile'
-date: 2026-12-23 23:26:19
+date: 2026-12-25 11:20:03
 image: 'https://m.media-amazon.com/images/I/51IVlYKK4rL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGSBK9FM/?tag=tolees0ca-21'
 descuento: '34.26'
-average: '129.95891891891881'
+average: '129.82552631578938'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

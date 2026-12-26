@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Elastischer Bund mit Kordelzug
 - Taschen auf der Vorderseite
 - 100 % Polyester (recycelt)
-- Elastischer Bund mit Kordelzug
 - Regulär geschnitten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

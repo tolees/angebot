@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Niedliche Tiere: Verspielter Welpe 31382 | Spielzeug ab 8 Jahren Mädchen & Jungen Tierfigur umbaubar in Eichhörnchen oder Ente Geschenk für Kinder 336 Teile'
-date: 2026-12-23 23:22:25
+date: 2026-12-25 11:21:16
 image: 'https://m.media-amazon.com/images/I/51gYRMU36oL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCHLDX/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '18.695931034482587'
+average: '18.704794520547775'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

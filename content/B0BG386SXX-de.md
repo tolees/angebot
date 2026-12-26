@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Am besten gemeinsam mit guten Freunden. Jetzt bestellen und genießen!
-- Sie sind glutenfrei, vegan und mit bestem Sonnenblumenöl knusprig gebacken
 - Crunchips Western Style: einzigartiger Crunch, unwiderstehlich lecker
+- Sie sind glutenfrei, vegan und mit bestem Sonnenblumenöl knusprig gebacken
+- Am besten gemeinsam mit guten Freunden. Jetzt bestellen und genießen!
 - Kombination aus hauchdünn geschnittenen Kartoffeln mit einer süß-würzigen Rauchnote
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

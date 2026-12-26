@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- ideales Zubehör für die Schellenberg Garagentorantriebe
 - von innen und außen bedienbar
 - keine Auswirkung auf die Einbruchsicherheit
-- ideales Zubehör für die Schellenberg Garagentorantriebe
 - manuelle Entriegelung des Garagentorantriebs
 - ideal für Garagen ohne separaten Zugang
 

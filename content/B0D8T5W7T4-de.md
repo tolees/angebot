@@ -28,15 +28,15 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Bewegungssteuerung – Neige, drehe und wende dich durch den dynamischen und einzigartigen Spielspaß
 - Unterstützt nicht HD-Vibration, IR-Kamera oder Amiibo NFC
 - AA-Batteriebetrieb – Spielt bis zu 40 Stunden mit neuen Alkaline-AA-Batterien* oder mit deinen eigenen, wiederaufladbaren AA-Batterien
-- Ergonomisches Design – Komfortabel für lange Spielsitzungen
-- LED-Anzeige – Für Spieler-Nummer und Warnung bei niedrigem Batteriestand
 - 2-jährige Garantie
+- Bewegungssteuerung – Neige, drehe und wende dich durch den dynamischen und einzigartigen Spielspaß
+- Kabellose Freiheit – Spiele kabellos mit der Nintendo Switch (OLED-Modell), Nintendo Switch und Nintendo Switch Lite
+- Ergonomisches Design – Komfortabel für lange Spielsitzungen
 - Intuitive Steuerung – Präzisionsangepasste Analogsticks, Steuerkreuz in voller Größe, ABXY und Schultertasten (L/R/ZL/ZR)
 - Offiziell lizenziert – für Nintendo Switch – OLED-Modell, Nintendo Switch und Nintendo Switch Lite.
-- Kabellose Freiheit – Spiele kabellos mit der Nintendo Switch (OLED-Modell), Nintendo Switch und Nintendo Switch Lite
+- LED-Anzeige – Für Spieler-Nummer und Warnung bei niedrigem Batteriestand
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0D8T5W7T4{{</world>}}

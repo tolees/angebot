@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schlankes Gehäuse mit Kappe
-- Einwegmodell
-- Gummierte Griffzone für optimalen Halt
 - Schnell trocknende, weich-fließende Liquid Gel-Tinte
+- Einwegmodell
+- Schlankes Gehäuse mit Kappe
+- Gummierte Griffzone für optimalen Halt
 - Metallspitze mit 0,35mm Strich
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

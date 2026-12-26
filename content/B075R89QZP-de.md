@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Mae: 15,2 x 11,8 x 7 cm
+- Einfach zu bedienen
+- Schwarz
+- Modell: c13t04d100
+- Kompatibilität: workforce wf-2865dwf - workforce wf-2860dwf - expression home xp-5105 - ecotank et-4750 -
 - Gerätekompatibilität: multifonctionel
 - Epson c13t04d100 markenkompatibilität: epson
-- Kompatibilität: workforce wf-2865dwf - workforce wf-2860dwf - expression home xp-5105 - ecotank et-4750 -
-- Modell: c13t04d100
-- Mae: 15,2 x 11,8 x 7 cm
-- Schwarz
-- Einfach zu bedienen
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B075R89QZP{{</world>}}

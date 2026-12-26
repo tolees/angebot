@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Innenmaterial: Glattleder
 - Sohle: PU
 - Obermaterial: Glattleder
 - Absatzform: Schnalle
+- Innenmaterial: Glattleder
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B076X6CQX3{{</world>}}

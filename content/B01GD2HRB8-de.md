@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Kälteschutz
-- Samtweiche Hände
 - Wunderwaffe für angegriffene Haut
+- Samtweiche Hände
+- Kälteschutz
 - Grosszügige pflege für ihre Lippen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

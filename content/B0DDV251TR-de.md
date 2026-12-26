@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Ingwer & Zitrone - Sanft reinigende und feuchtigkeitsspendende Seife, mit Ingwer- und Zitronenextrakten
-- Anwendung: Auf nasse Hände geben, aufschäumen und gründlich ausspülen
-- 2 x 1000 ml Nachfüllpackungen: 70 % weniger Verpackung im Vergleich zu Flaschen
-- Dermatologisch getestet: für alle Hauttypen geeignet
 - Feuchtigkeitspflegeformel: schützt die Haut vor übermäßiger Trockenheit, hinterlässt ein gepflegtes und weiches Gefühl der Hände
+- Anwendung: Auf nasse Hände geben, aufschäumen und gründlich ausspülen
+- Dermatologisch getestet: für alle Hauttypen geeignet
+- 2 x 1000 ml Nachfüllpackungen: 70 % weniger Verpackung im Vergleich zu Flaschen
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DDV251TR{{</world>}}

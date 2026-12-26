@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Handgemacht und handbemalt
-- Markengeschenkbox
 - Disney BRITTO Collection
-- Designed von Romero Britto
+- Handgemacht und handbemalt
 - Einzigartiger zeitgenössischer Pop-Art-Stil
+- Markengeschenkbox
+- Designed von Romero Britto
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07T19BG8F{{</world>}}

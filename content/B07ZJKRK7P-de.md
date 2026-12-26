@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Materialzusammensetzung: 85% Baumwolle, 15% Viskose
-- Regular Fit
 - Mittlere Taille
+- Regular Fit
+- Materialzusammensetzung: 85% Baumwolle, 15% Viskose
 - Jogginghose
 
 [🛒 Hier!!]({{< param buyurl >}})

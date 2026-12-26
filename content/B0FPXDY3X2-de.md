@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Gänseblümchen 11508 | Spielzeug ab 9 Jahren Mädchen & Jungen Kunstblumen Strauß mit Gänseblümchen & Lavendel DIY Deko Geschenk 133 Teile'
-date: 2026-12-23 19:20:42
+date: 2026-12-25 23:39:28
 image: 'https://m.media-amazon.com/images/I/410Ctul0eqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDY3X2/?tag=tolees0ca-21'
 descuento: '33.36'
-average: '10.054558823529458'
+average: '10.052714285714329'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

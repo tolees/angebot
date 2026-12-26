@@ -28,14 +28,14 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Beide Riegel greifen fest in die mit dem Mauerwerk verankerten Schließkästen ein
-- Der Zylinder kann ausgetauscht werden, um das Schloss in Schließanlagen zu integrieren
-- beide Riegel greifen fest in die mit dem Mauerwerk verankerten Schließkästen ein
-- zweitourig schließend, mit VdS-Klasse-B-Zylinder V410 und integriertem Ziehschutz für den Zylinder
-- VdS-anerkannt, DIN-geprüft: Geprüfte und bestätigte Sicherheit
 - Abziehstellung des Schlüssels einstellbar
+- VdS-anerkannt, DIN-geprüft: Geprüfte und bestätigte Sicherheit
+- beide Riegel greifen fest in die mit dem Mauerwerk verankerten Schließkästen ein
+- Beide Riegel greifen fest in die mit dem Mauerwerk verankerten Schließkästen ein
 - Sicherung über die ganze Türbreite: ein Schloss für den Schutz der Öffnungs- und der Scharnierseite
 - geeignet für Türen DIN rechts und DIN links, Bedienung von innen und außen mit Schlüssel
+- Der Zylinder kann ausgetauscht werden, um das Schloss in Schließanlagen zu integrieren
+- zweitourig schließend, mit VdS-Klasse-B-Zylinder V410 und integriertem Ziehschutz für den Zylinder
 - sichert die Tür über die gesamte Breite
 - für alle Türen aus Holz, Metall und Kunststoff
 

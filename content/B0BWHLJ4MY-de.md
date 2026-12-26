@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Ideal zum Kombinieren mit Jeans oder Shorts.
 - In verschiedenen Farben und Designs erhältlich
 - Vielseitige T-Shirts für jeden Anlass
-- Ideal zum Kombinieren mit Jeans oder Shorts.
 - Komfortabler Rundhalsausschnitt.
 - Hergestellt aus weichen und langlebigen Materialien.
 

@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Locker geschnitten
-- Mit regulärer Passform
-- Ideal für jede Gelegenheit und jede Jahreszeit
 - Im legeren Look
+- Ideal für jede Gelegenheit und jede Jahreszeit
+- Mit regulärer Passform
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B01N3QP61H{{</world>}}

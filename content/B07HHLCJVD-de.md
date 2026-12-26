@@ -30,10 +30,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Hohe Farbbrillanz und Leuchtkraft
 - In vielen brillanten Farben erhältlich
-- Mit Wasser aquarellierbar
 - Bis zu 24 Stunden Austrocknungsschutz ohne Kappe
-- Farbintensiver Premium-Filzstift
 - Robuste Spitze (Strichstärke: 1 mm)
+- Farbintensiver Premium-Filzstift
+- Mit Wasser aquarellierbar
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07HHLCJVD{{</world>}}

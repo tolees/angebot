@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial aus Leder und Textil
 - Gummi-Außensohle
+- Obermaterial aus Leder und Textil
 - Textilfutter
 - Schnürverschluss
 - Normale Passform

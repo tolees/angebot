@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Retro-Spielkonsole 31380 | Spielzeug ab 8 Jahren Jungen & Mädchen 3 Bauoptionen: Konsole Computer oder Spielautomat Geschenk für Kinder 268 Teile'
-date: 2026-12-23 19:21:07
+date: 2026-12-25 23:39:47
 image: 'https://m.media-amazon.com/images/I/51exhQCrarL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFB5XP/?tag=tolees0ca-21'
 descuento: '40.02'
-average: '12.535520833333443'
+average: '12.524387755102149'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

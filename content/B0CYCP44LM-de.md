@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Einfach & Angenehm: Felisept 3 Mal täglich auf die betroffene Stelle sprühen - Das Spray ist angenehm für Ihre Katze & geruchsneutral
 - Einfach in der Anwendung und schmerzfrei für die Katze
 - Wundspray Katze: Optimale Wundversorgung bei kleinen Wunden
-- Einfach & Angenehm: Felisept 3 Mal täglich auf die betroffene Stelle sprühen - Das Spray ist angenehm für Ihre Katze & geruchsneutral
 - Wundschutz Katze: Ideal für die hygienische Reinigung von Wunden, Haut und Schleimhäuten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

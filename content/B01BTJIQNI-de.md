@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Blockierfunktion spricht schon bei geringem Zug an und ist dennoch leicht zu lösen
-- sehr gut zum Sichern im Vorstieg: schnelleres Seilausgeben ohne Blockieren und rascher Wechsel zwischen Einholen und Ausgeben des Seils sind möglich
-- Material: Alu 7075T6
 - Leichtes, ergonomisches Sicherungsgerät mit Blockierfunktion - zum Sportklettern im Freien und in der Halle.
 - Zertifiziert nach: EN 15151 und UIAA 129
+- Material: Alu 7075T6
+- sehr gut zum Sichern im Vorstieg: schnelleres Seilausgeben ohne Blockieren und rascher Wechsel zwischen Einholen und Ausgeben des Seils sind möglich
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B01BTJIQNI{{</world>}}

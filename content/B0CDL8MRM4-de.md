@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Detail: Logo
 - ohne Verschluss
-- Rückenlänge beträgt bei Größe 36 ca. 72 cm
 - Passform: Regular Fit
+- Detail: Logo
+- Rückenlänge beträgt bei Größe 36 ca. 72 cm
 - lange Ärmel mit Rippbündchen
 - Crew Neck-Ausschnitt mit Rippblende
 

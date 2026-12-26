@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Der winzige Empfänger kann problemlos dauerhaft in Ihrem Notebook eingesteckt bleiben, selbst wenn Sie es transportieren
-- Lepsze granie: Przenieś swoją symulację wyścigów na wyższy poziom dzięki akcesoriom Driving Force, takim jak drążek zmiany biegów Driving Force Shifter lub uchwyty na biurko i sprzęt
 - Części plastikowe w G92 Driving Force zawierają 52% certyfikowanego postkonsumenckiego plastiku pochodzącego z recyklingu*
 - Haben Sie Zweifel? Sehen Sie sich die Liste der kompatiblen Geräte in der Bildergalerie an
 - Sie profitieren von einer leistungsstarken und zuverlässigen Verbindung über eine Strecke von bis zu 10 m, nahezu ohne Verzögerungen oder Ausfälle
+- Lepsze granie: Przenieś swoją symulację wyścigów na wyższy poziom dzięki akcesoriom Driving Force, takim jak drążek zmiany biegów Driving Force Shifter lub uchwyty na biurko i sprzęt
+- Der winzige Empfänger kann problemlos dauerhaft in Ihrem Notebook eingesteckt bleiben, selbst wenn Sie es transportieren
 - Verbinden Sie bis zu 6 kompatible Tastaturen und Mäuse mit einem Computer, ohne mehrere USB-Empfänger verwenden zu müssen
 
 [🛒 Hier!!]({{< param buyurl >}})

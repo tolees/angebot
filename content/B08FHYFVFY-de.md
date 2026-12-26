@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Turbo-Modus für ein schnelleres Haartrocknen
 - Kaltstufe festigt und stabilisiert das Haar
 - Smart On/Off Sensor zum automatischen Ein- und Ausschalten
-- 2300 W Leistung
+- Turbo-Modus für ein schnelleres Haartrocknen
 - 3 Temperatur- und 2 Luftstromstufen
+- 2300 W Leistung
 - Keramik-Schutz: Schutz und Pflege durch haarschonende Keramikbeschichtung mit Macadamia- und Kokosöl
 - Ionic-Funktion: Für antistatische, geschmeidig glänzende Haare
 

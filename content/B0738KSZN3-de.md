@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Brenndauer: bis zu 130 Stunden
-- Diese Trilogy-Kerze kombiniert drei beliebte Düfte: Lavender Spa, Sea Salt & Cotton und White Tea & Jasmine.
-- Diese beliebte Kollektion bietet eine Kombination aus verschiedenen Duftnoten, die beim Schmelzen ihr ganz eigenes Aroma entfalten.
 - Die hochwertige Mischung aus Paraffin- und Sojawachs sorgt für eine wunderschöne Flamme
+- Diese Trilogy-Kerze kombiniert drei beliebte Düfte: Lavender Spa, Sea Salt & Cotton und White Tea & Jasmine.
+- Brenndauer: bis zu 130 Stunden
+- Diese beliebte Kollektion bietet eine Kombination aus verschiedenen Duftnoten, die beim Schmelzen ihr ganz eigenes Aroma entfalten.
 - Der knisternde Holzdocht mit PlusWick-Innovation schafft eine gemütliche Atmosphäre.
 
 [🛒 Hier!!]({{< param buyurl >}})

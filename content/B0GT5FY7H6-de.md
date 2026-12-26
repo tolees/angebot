@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Erkunde nach Belieben: Durchsuche jeden Winkel eines Levels. Hinter jeder Ecke lauert eine Überraschung!
+- Wunderbare Stimmung: Genieße die entspannende Atmosphäre und die wundervolle Musik!
 - Kreativmodus: Schalte Objekte und Möbel frei, um im Kreativmodus dein eigenes Zimmer zu dekorieren!
 - Deine Auswahl hat Gewicht: Schon die kleinsten Entscheidungen können ein ganzes Leben beeinflussen!
-- Wunderbare Stimmung: Genieße die entspannende Atmosphäre und die wundervolle Musik!
+- Erkunde nach Belieben: Durchsuche jeden Winkel eines Levels. Hinter jeder Ecke lauert eine Überraschung!
 - Dekorative Freiheit: Du kannst beim Einrichten deiner Räume nichts falsch machen! Easter-Eggs: Löse Rätsel und entdecke spezielle Belohnungen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

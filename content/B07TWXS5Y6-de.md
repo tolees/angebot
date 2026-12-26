@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Stoffkorb aus Leinenimitat mit festem Boden unter dem Tablett zur Aufbewahrung wichtiger Gegenstände
-- Einfach aufzubauen; Montagematerial und Anleitung sind enthalten
-- Metalltablett mit erhöhtem Rand als obere Ablage, ideal zum Abstellen von Getränken, Snacks, Topfpflanzen und mehr
-- Runder Metalltisch mit Tablett und weiterer Aufbewahrungsmöglichkeit darunter
 - Robustes Metallgestell mit 4 Standfüßen und glatt lackierter Oberfläche
+- Einfach aufzubauen; Montagematerial und Anleitung sind enthalten
+- Stoffkorb aus Leinenimitat mit festem Boden unter dem Tablett zur Aufbewahrung wichtiger Gegenstände
+- Runder Metalltisch mit Tablett und weiterer Aufbewahrungsmöglichkeit darunter
+- Metalltablett mit erhöhtem Rand als obere Ablage, ideal zum Abstellen von Getränken, Snacks, Topfpflanzen und mehr
 - Geeignet als moderner Beistelltisch, Nachttisch, Blickfang im Eingangsbereich und mehr
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

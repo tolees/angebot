@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Ideal for Speedlights and small LEDs
-- Special counterbalance mechanism protects equipment
 - Supports up to 2 kg
 - Angled umbrella hole for better light distribution
+- Ideal for Speedlights and small LEDs
+- Special counterbalance mechanism protects equipment
 - Compatible with any stand using a 5/8” (16mm) spigot
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

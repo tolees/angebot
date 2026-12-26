@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Marvel S.H.I.E.L.D.-Helicarrier 76354 | Bausatz für Erwachsene 6 Minifiguren inkl. Captain America & Nick Fury Flugzeugträger Modellbau Deko Geschenk 3057 Teile'
-date: 2026-12-23 19:17:23
+date: 2026-12-25 23:36:47
 image: 'https://m.media-amazon.com/images/I/4173QNblqzL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXH49FF/?tag=tolees0ca-21'
 descuento: '35.68'
-average: '239.25932203389789'
+average: '239.21770491803241'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

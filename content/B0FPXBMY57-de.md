@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Gelbes Taxi 60487 | Spielzeug ab 5 Jahren Jungen & Mädchen Modellbau mit 2 Minifiguren & abnehmbarem Dach Geburtstagsgeschenk 122 Teile'
-date: 2026-12-23 23:21:59
+date: 2026-12-25 11:21:05
 image: 'https://m.media-amazon.com/images/I/51Nkv1NK7yL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXBMY57/?tag=tolees0ca-21'
 descuento: '33.36'
-average: '9.4259999999999948'
+average: '9.4416666666666611'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

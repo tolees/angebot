@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Vintage-Modus, um den Sound eines „Old School“-Kompressors zu erhalten.
 - True oder Buffered Bypass-Modus.
 - TonePrint-Technologie für nahezu unbegrentze Möglichkeiten und anpassbare Effekte.
+- Vintage-Modus, um den Sound eines „Old School“-Kompressors zu erhalten.
 - Multiband-Kompressor in Studioqualität.
 
 [🛒 Hier!!]({{< param buyurl >}})

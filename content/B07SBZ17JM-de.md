@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Obermaterial aus beschichtetem Leder
 - Gummiaußensohle; Textilfutter
 - Leichte Adibouncy EVA-Einlegesohle
-- Obermaterial aus beschichtetem Leder
 - Reguläre Passform
 - Schnürsenkel
 

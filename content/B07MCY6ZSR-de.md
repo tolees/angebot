@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Klassische Disney-Figuren
 - Große Geschenkidee
-- Branded Geschenkbox
-- Handgefertigt und handgemalt
 - Disney Showcase Collection Figur, Multicoloured, one Size
+- Klassische Disney-Figuren
+- Handgefertigt und handgemalt
+- Branded Geschenkbox
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07MCY6ZSR{{</world>}}

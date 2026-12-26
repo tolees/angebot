@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Sonnenblumen 11502 | Bausatz für Erwachsene künstliche Sonnenblumen & Eukalyptuszweige Deko im Wohn- oder Schlafzimmer Geschenkidee 686 Teile'
-date: 2026-12-23 23:20:13
+date: 2026-12-25 11:26:16
 image: 'https://m.media-amazon.com/images/I/41vlVOC7yfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGD4DQ/?tag=tolees0ca-21'
 descuento: '41.67'
-average: '36.890425531914936'
+average: '36.850833333333377'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

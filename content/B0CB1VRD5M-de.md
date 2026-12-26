@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Sohle: Ethylen-Vinylacetat
-- Absatzform: Kein Absatz
 - Verschluss: Schnürung
+- Absatzform: Kein Absatz
 - Innenmaterial: Synthetik
 
 [🛒 Hier!!]({{< param buyurl >}})

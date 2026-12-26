@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Lässig weit geschnitten
+- Extralanger Trenchcoat von ONLY
 - Knopfleiste vorn - Zwei Schulterriegel
 - Schlitz am Rücken
-- Extralanger Trenchcoat von ONLY
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08NK5QPQQ{{</world>}}

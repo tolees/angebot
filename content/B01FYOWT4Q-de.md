@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Warcraft: Der Anfang [Blu-ray]
 - Marke: Universal Pictures Video
+- Warcraft: Der Anfang [Blu-ray]
 - Produkttyp : PHYSICAL_MOVIE
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

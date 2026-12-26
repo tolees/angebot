@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- 2 x 1000 ml Nachfüllungen: 70 % weniger Verpackung im Vergleich zu Flaschen
+- Anwendung: Auf nasse Hände geben, aufschäumen und gründlich ausspülen
+- Feuchtigkeitspflegeformel: schützt die Haut vor übermäßiger Trockenheit, hinterlässt ein gepflegtes und weiches Gefühl der Hände
 - DERMATOLOGISCH GETESTET - Für alle Hauttypen geeignet
 - Aloe Vera: sanft reinigende und feuchtigkeitsspendende Seife, mit natürlichem Aloe Vera Extrakt
-- Anwendung: Auf nasse Hände geben, aufschäumen und gründlich ausspülen
-- 2 x 1000 ml Nachfüllungen: 70 % weniger Verpackung im Vergleich zu Flaschen
-- Feuchtigkeitspflegeformel: schützt die Haut vor übermäßiger Trockenheit, hinterlässt ein gepflegtes und weiches Gefühl der Hände
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DDTZGSKJ{{</world>}}

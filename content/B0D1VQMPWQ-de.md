@@ -28,12 +28,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Die folgenden Informationen gelten für jede Einheit pro Packung
-- Für vegetarische und vegane Ernährung geeignet
 - Aufgrund des Herstellungsverfahrens nicht für andere Nuss- und Erdnuss-Allergiker geeignet
 - Unter Schutzatmosphäre verpackt
 - Kleine Kinder können an Nüssen ersticken
+- Für vegetarische und vegane Ernährung geeignet
 - Kann vereinzelt Schalenteile enthalten
+- Die folgenden Informationen gelten für jede Einheit pro Packung
 - Hoher Ballaststoffgehalt
 
 [🛒 Hier!!]({{< param buyurl >}})

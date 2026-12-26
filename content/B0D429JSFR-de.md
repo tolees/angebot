@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Materialzusammensetzung: 70% Baumwolle, 30% Polyester
 - Ausschnitt : Rundhalsausschnitt
-- Print : Weicher Gummiprint
 - Produktart: Sweatshirts
+- Print : Weicher Gummiprint
+- Materialzusammensetzung: 70% Baumwolle, 30% Polyester
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0D429JSFR{{</world>}}

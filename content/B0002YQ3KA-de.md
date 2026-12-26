@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Lösungsmittelfrei
 - Schleif- und überlackbierbar im trockenen Zustand
-- Lösungsmittelbeständig im trockenen Zustand
-- Leimrückstände abwischbar (mit Wasser)
+- Lösungsmittelfrei
 - Einsetzbar ab 8 Grad Celsius
+- Leimrückstände abwischbar (mit Wasser)
+- Lösungsmittelbeständig im trockenen Zustand
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0002YQ3KA{{</world>}}

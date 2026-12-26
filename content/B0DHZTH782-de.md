@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Synthetik-Obermaterial
 - Textilfutter
+- Synthetik-Obermaterial
 - Reguläre Passform
 - Schnürsenkel
 - Gummiaußensohle

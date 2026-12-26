@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gänzlich allein oder in lokalem sowie online-Koop spielbar
-- Erkunde zu Fuß oder mit dem Boot verschiedenste rätselhafte Orte
-- Minimalistisches Erzählerlebnis mit vielen Deutungsebenen
-- Die Erschaffer von Little Nightmares erkunden neue Abgründe des Horrors
 - Monster, bei denen euch der Atem stillsteht, und unvergleichlicher atmosphärischer Horror
+- Die Erschaffer von Little Nightmares erkunden neue Abgründe des Horrors
+- Erkunde zu Fuß oder mit dem Boot verschiedenste rätselhafte Orte
+- Gänzlich allein oder in lokalem sowie online-Koop spielbar
+- Minimalistisches Erzählerlebnis mit vielen Deutungsebenen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0FJRXDPP6{{</world>}}

@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - OrthoLite Fußbett
-- Aus Nubukleder mit Futter aus Leder und recyceltem Polyester
-- Durability
 - Lightweight
 - Laufsohle aus EVA
+- Aus Nubukleder mit Futter aus Leder und recyceltem Polyester
+- Durability
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07VD1NPG4{{</world>}}

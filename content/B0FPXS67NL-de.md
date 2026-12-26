@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars SMART Play: Mos Eisley Cantina 75425 | SMART Brick Nicht enthalten Kompatibles Set 3 Tags 2 Minifiguren Geschenk für Jungen & Mädchen ab 8 Jahren 666 Teile'
-date: 2026-12-23 23:21:25
+date: 2026-12-25 11:19:13
 image: 'https://m.media-amazon.com/images/I/518pskVt9sL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXS67NL/?tag=tolees0ca-21'
 descuento: '43.87'
-average: '51.274183673469537'
+average: '51.209797979798125'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon SMART Play: Evoli und Lapras auf Schatzsuche 72162 | SMART Brick nicht enthalten Kompatibles Set 3 Tags 2 Figuren Geschenk für Jungen & Mädchen ab 8 Jahren 623 Teile'
-date: 2026-12-23 23:28:14
+date: 2026-12-25 11:20:58
 image: 'https://m.media-amazon.com/images/I/51duxCGJmKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GK7SGRRZ/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '43.895555555555568'
+average: '43.690000000000012'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

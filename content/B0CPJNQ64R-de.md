@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Bauschiger Mantel
-- 2-Wege-Reißverschluss
 - Einstellbarer Saum
-- 2 Vordertaschen und 1 Innentasche
 - Innenbündchen
+- 2-Wege-Reißverschluss
+- Bauschiger Mantel
+- 2 Vordertaschen und 1 Innentasche
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CPJNQ64R{{</world>}}

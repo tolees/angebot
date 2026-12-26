@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Bourjois Little Round Pot Oogschaduw - 16 Mauve La La!
-- Flexible Gestaltung
-- Langlebig
 - Hält kühl und bequem
+- Flexible Gestaltung
 - Bringt Ihnen einen zusätzlichen Komfort
+- Langlebig
+- Bourjois Little Round Pot Oogschaduw - 16 Mauve La La!
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B082XS1ZZ4{{</world>}}

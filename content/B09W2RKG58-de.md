@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Lieferumfang: 1 x VTech Marble Rush - Super Action Set L100 E, Deutsche Version, Alter: 4-12 Jahre, 2 x AA Demobatterien, Kompatibel mit allen Marble Rush Sets, Art. Nr.: 80-519404
-- Die rasanten Murmelrennen können losgehen: Die interaktive Murmelbahn sorgt mit 99 Bauteilen, coolen Effekten und 10 MarBalls (Kugeln) für großen Spielspaß. Kompatibel mit allen Marble Rush Sets
 - Interaktive Kugelbahnelemente und die unzähligen Wegführungen mit Kurven, Spiralen, Geheimgängen und Aufbaumöglichkeiten (farbbasierte Anleitungen inkl.) ermöglichen stets neue Bahnkonstruktionen
+- Lieferumfang: 1 x VTech Marble Rush - Super Action Set L100 E, Deutsche Version, Alter: 4-12 Jahre, 2 x AA Demobatterien, Kompatibel mit allen Marble Rush Sets, Art. Nr.: 80-519404
 - Das elektronische Korkenzieher-Soundmodul löst coole Sound- und Lichteffekte aus, wenn die MarBalls hindurchbewegt werden. Mit Kugel-Aufzug, um die MarBalls nach oben zu befördern
+- Die rasanten Murmelrennen können losgehen: Die interaktive Murmelbahn sorgt mit 99 Bauteilen, coolen Effekten und 10 MarBalls (Kugeln) für großen Spielspaß. Kompatibel mit allen Marble Rush Sets
 - Der Aufbau und das Spielen mit der Kugelbahn fördert die motorischen Fähigkeiten, die Kreativität, das räumliche Denken und das Verständnis von Ursache und Wirkung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago 15-jähriges Jubiläum: Ninja-Charaktere zum Ausstellen 71866 | Spielzeug ab 14 Jahren für Jugendliche Kloster Spielzeug mit 8 sammelbaren Minifiguren und Schwertern Geschenk 447 Teile'
-date: 2026-12-23 19:18:19
+date: 2026-12-25 23:38:24
 image: 'https://m.media-amazon.com/images/I/51ZAmbBGisL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCPTBM/?tag=tolees0ca-21'
 descuento: '32.51'
-average: '25.712666666666696'
+average: '25.753870967741968'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Bosch Anti-Blockier-System für kontinuierliches Schneiden selbst durch dicke Äste
+- POWER FOR ALL ALLIANCE: 1 AKKU, ​10+ MARKEN, ​150+ GERÄTE.​
 - Leichte und kraftvolle Heckenschere zum Trimmen mittelgroßer Hecken
 - Kabellose Mobilität für anspruchsvolle Schnitte im ganzen Garten
-- POWER FOR ALL ALLIANCE: 1 AKKU, ​10+ MARKEN, ​150+ GERÄTE.​
+- Bosch Anti-Blockier-System für kontinuierliches Schneiden selbst durch dicke Äste
 - Lieferumfang: UniversalHedgeCut 18V-50, Karton
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

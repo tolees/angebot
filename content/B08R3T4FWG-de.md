@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Weite Passform
-- Fleece-Material
 - Reißverschlusstaschen
 - Kordelzug im Bund
+- Fleece-Material
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08R3T4FWG{{</world>}}

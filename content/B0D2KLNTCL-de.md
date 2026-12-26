@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Obermaterial und Zunge aus Synthetik mit Synthetiküberzügen
-- EVA-Zwischensohle
+- Abriebfeste Gummiaußensohle
 - Mesh-Futter
 - Flache Laufsilhouette
-- Abriebfeste Gummiaußensohle
+- EVA-Zwischensohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0D2KLNTCL{{</world>}}

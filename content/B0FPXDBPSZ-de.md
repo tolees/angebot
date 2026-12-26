@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Minecraft Hühnerfarm 21585 | Spielzeug ab 7 Jahren für Mädchen & Jungen mit Hühner Fan Minifigur Baby Zombie & Fuchs Figuren Gaming Geschenk 233 Teile'
-date: 2026-12-23 19:19:24
+date: 2026-12-25 23:38:35
 image: 'https://m.media-amazon.com/images/I/51H8V0q4i0L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDBPSZ/?tag=tolees0ca-21'
 descuento: '40.02'
-average: '12.617647058823762'
+average: '12.607953667953899'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

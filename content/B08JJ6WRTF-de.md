@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - BRD
 - 800
-- Onur Saylak
 - Deutsch, Türkisch
+- Onur Saylak
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08JJ6WRTF{{</world>}}

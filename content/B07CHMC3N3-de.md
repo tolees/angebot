@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- FARB TOUCHSCREEN mit diversen Ziffernblättern zur Auswahl. Blendschutz vor starker Sonneneinstrahlung
 - NACHRICHTEN CENTER: Anzeige von Anrufen / Anrufprotokoll. Push Nachrichten wie Whats App, SMS, Skype, Facebook, Instagram uvm.
 - FEATURES: Wecker, Kamera-Fernauslöser, Timer, Stoppuhr, Bluetooth Musikplayer, Displaysperre uvm.
+- FARB TOUCHSCREEN mit diversen Ziffernblättern zur Auswahl. Blendschutz vor starker Sonneneinstrahlung
 - GESUNDHEIT: Permanenter Herzfrequenzmesser, Blutdruckmesser, Schlaf-Überwachung, Bewegungsreminder, Trinkerinnerung, Medikamentenerinnerung
 - FITNESS CENTER: 8 Sportarten: Joggen, Klettern, Wandern, Radfahren, Fußball, Basketball, Tischtennis und Badminton
 - POWER AKKU: Starke Batterie mit bis zu 5 Tagen Aktivzeit. Durch Energiesparmodus auf mind. 15 Tage verlängerbar

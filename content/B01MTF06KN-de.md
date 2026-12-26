@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Philips Beutelloser Staubsauger 3000 Serie Weiß 900 W'
-date: 2026-12-22 12:04:57
+date: 2026-12-25 20:28:11
 image: 'https://m.media-amazon.com/images/I/31aTPNH-8gL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B01MTF06KN/?tag=tolees0ca-21'
 descuento: '15.97'
-average: '90.500111111111025'
+average: '90.706413043478179'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

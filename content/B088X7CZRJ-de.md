@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - nachhaltig
-- Unterstützt die Better Cotton Initiative
-- 100% Baumwolle,
 - Pullover
+- 100% Baumwolle,
+- Unterstützt die Better Cotton Initiative
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B088X7CZRJ{{</world>}}

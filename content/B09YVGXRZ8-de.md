@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Pflegt und schützt die Haut
-- Einfache Anwendung
 - Conditioner
+- Einfache Anwendung
 - Dermatologisch getestet
+- Pflegt und schützt die Haut
 - Langanhaltende Wirkung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

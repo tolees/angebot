@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schmal geschnitten
-- 100 % recycelter Polyester (Doppelstrick)
-- Reißverschluss bis zur Brust; Stehkragen
-- Reißverschlusstaschen auf der Vorderseite
-- Feuchtigkeitsabsorbierend
 - Elastische Bündchen
+- Schmal geschnitten
+- Reißverschluss bis zur Brust; Stehkragen
+- 100 % recycelter Polyester (Doppelstrick)
+- Feuchtigkeitsabsorbierend
+- Reißverschlusstaschen auf der Vorderseite
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08PPBPSJ4{{</world>}}

@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Slim Fit
 - Chino Hose
 - Haken- und Ösenverschluss mit Reißverschluss
-- Slim Fit
 - Materialzusammensetzung: 64% Viskose, 31% Recycelter Polyester, 5% Elasthan
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Aristocats: Bezaubernde Marie 43286 | Spielzeug ab 7 Jahren Mädchen & Jungen Katzenfigur mit Zubehör Textilschleife DIY Deko Geschenk 369 Teile'
-date: 2026-12-24 15:14:21
+date: 2026-12-25 23:38:30
 image: 'https://m.media-amazon.com/images/I/51-sOgk5UiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCRQV5/?tag=tolees0ca-21'
 descuento: '32.51'
-average: '26.576060606060711'
+average: '26.582238805970253'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

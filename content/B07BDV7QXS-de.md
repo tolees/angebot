@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Tolle unverzichtbare Option für Notizen, zum Unterschreiben von Dokumenten und mehr
 - Einfach klickbarer Druckknopf und praktischer seitlicher Metall-Clip
+- Tolle unverzichtbare Option für Notizen, zum Unterschreiben von Dokumenten und mehr
 - Set mit 12 einziehbaren Kugelschreibern
 - Latex-freier, weicher Gummischaft für Komfort
 - Hochwertige Tintenpigmente, die nicht verschmieren und beständig sind

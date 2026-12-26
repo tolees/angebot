@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial: Leder
-- Absatzform: Flach
-- Sohle: Gummi
-- Innenmaterial: Textil
 - Verschluss: Klettverschluss
+- Sohle: Gummi
+- Absatzform: Flach
+- Innenmaterial: Textil
+- Obermaterial: Leder
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08QNHM33H{{</world>}}

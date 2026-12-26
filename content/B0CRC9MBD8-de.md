@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obbermaterial: 100 % Rindsleder
-- Better Leather,Better Linings
-- Farbe: Schwarz
 - Laufsohle: 100% Gummi
+- Farbe: Schwarz
+- Better Leather,Better Linings
 - Futter: 65 % Stoff (65 % Wolle - 35 % recyceltes Polyester), 35 % Schweinsleder
+- Obbermaterial: 100 % Rindsleder
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CRC9MBD8{{</world>}}

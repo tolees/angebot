@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars SMART Play: Jedi-Training an Yodas Hütte 75422 | SMART Brick Nicht enthalten Kompatibles Set 2 Tags 2 Minifiguren Geschenk für Jungen & Mädchen ab 8 Jahren 440 Teile'
-date: 2026-12-23 23:21:11
+date: 2026-12-25 11:19:01
 image: 'https://m.media-amazon.com/images/I/51RSciFTglL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXRJ74X/?tag=tolees0ca-21'
 descuento: '45.72'
-average: '43.665512820512788'
+average: '43.59367088607592'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

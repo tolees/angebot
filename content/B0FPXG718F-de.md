@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Disney Pixar Blazes Pferderanch 43304 | Spielzeug ab 4 Jahren Mädchen & Jungen Woody & Jessie Figuren 2 Pferde Pegasus & Schwein Tierfiguren Geschenk 209 Teile'
-date: 2026-12-23 19:16:20
+date: 2026-12-25 23:40:28
 image: 'https://m.media-amazon.com/images/I/51UFVpQcNoL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXG718F/?tag=tolees0ca-21'
 descuento: '40.01'
-average: '32.169444444444444'
+average: '32.054736842105264'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

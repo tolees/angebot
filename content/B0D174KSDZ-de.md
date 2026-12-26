@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Passform : Locker geschnitten
 - Taschen : Gesäßtaschen, Taschen vorn, Seitentaschen
 - Beindetails : Saum mit Kordelzug
+- Passform : Locker geschnitten
 - Produkttyp : Relaxed Fit Hosen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

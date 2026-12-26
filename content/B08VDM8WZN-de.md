@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- wasserdicht, atmungsaktiv
 - sehr gute Dämpfung
 - Aktivitätsindex: A (Hiking)
-- wasserdicht, atmungsaktiv
 - Wanderschuh für leichte Tagestouren aus Veloursleder
 - robuste Wandersohle, griffiges Profil
 

@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- PHYSISCHE FOLIE
 - Produkttyp : Physische Folie
+- PHYSISCHE FOLIE
 - Marke: Warner Bros.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Geeignet für Babys und Kinder im Alter von 0-3 Jahren
-- Abnehmbare und waschbare Bezüge
 - Weiche und angenehme Matratze
+- Abnehmbare und waschbare Bezüge
+- Geeignet für Babys und Kinder im Alter von 0-3 Jahren
 - Leicht mitzunehmen
 - Lässt sich einfach aufstellen und wieder zusammenklappen
 

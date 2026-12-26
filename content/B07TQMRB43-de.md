@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Flexible Gestaltung
 - Bringt Ihnen einen zusätzlichen Komfort
+- Flexible Gestaltung
 - Hält kühl und bequem
 - Langlebig
 

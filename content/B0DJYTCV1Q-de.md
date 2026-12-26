@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Stretcheinfassung an Bündchen und Saum.
-- Hergestellt aus recycelten Inhaltsstoffen
 - Eingrifftaschen mit Reißverschluss
+- Hergestellt aus recycelten Inhaltsstoffen
 - Stretcheinfassung am Kragen
 
 [🛒 Hier!!]({{< param buyurl >}})

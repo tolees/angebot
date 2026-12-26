@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Wadenlang
-- 62 % Baumwolle / 36 % recycelter Polyester / 1 % Elastan / 1 % recyceltes Nylon
 - Gebondete Zehennähte
 - Fußgewölbeunterstützung
+- Wadenlang
+- 62 % Baumwolle / 36 % recycelter Polyester / 1 % Elastan / 1 % recyceltes Nylon
 - Sechs Paar pro Packung
 
 [🛒 Hier!!]({{< param buyurl >}})

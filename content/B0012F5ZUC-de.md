@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Fließend - flüssig, untereinander mischbar
-- Natürlich, farbintensive Acryl - Holzlasur in weiß
 - Auf Wasserbasis, speichelecht
-- Zum Lasieren unbehandelter Holzgegenstände, wie Tabletts, Bilderrahmen, Tische, Stühle, Kommoden und Holzdosen
+- Natürlich, farbintensive Acryl - Holzlasur in weiß
 - Zur dekorativen Gestaltung und ideal als Grundierung für Foto Transfer Potch und Serviettentechnik
+- Zum Lasieren unbehandelter Holzgegenstände, wie Tabletts, Bilderrahmen, Tische, Stühle, Kommoden und Holzdosen
+- Fließend - flüssig, untereinander mischbar
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0012F5ZUC{{</world>}}

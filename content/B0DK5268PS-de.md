@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gummi-Cupsohle
-- Schnürverschluss
 - Besteht zu mindestens 20 % aus recycelten Materialien
-- Reguläre Passform
 - Textilfutter
+- Schnürverschluss
+- Gummi-Cupsohle
 - Obermaterial aus Wildleder
+- Reguläre Passform
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DK5268PS{{</world>}}

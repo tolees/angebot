@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Kooperativ Entscheidungen treffen und den weiteren Verlauf der Geschichte beeinflussen
 - Den Fall im karibischen Paradies lösen, um das eigene Drogenkartell zu schützen
-- Interaktive Website, Google und digitale Features nutzen, um den Fall zu lösen
 - Für 1-6 Spielerinnen und Spieler ab 14 Jahren
-- Ein weiterer Titel der Brettspiel-Reihe Masters of Crime
+- Interaktive Website, Google und digitale Features nutzen, um den Fall zu lösen
 - Ein story-basiertes, immersives Krimi-Spielerlebnis mit Twist: Einmal Ganove sein
+- Kooperativ Entscheidungen treffen und den weiteren Verlauf der Geschichte beeinflussen
+- Ein weiterer Titel der Brettspiel-Reihe Masters of Crime
 - Gemeinsam Beweise sichten, Rätsel lösen und Orte erkunden
 - Exklusiv nur bei Amazon erhältlich
 

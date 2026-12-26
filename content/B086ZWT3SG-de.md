@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Extra breite Blätter: 18 cm.
 - Stückzahl: 1
 - Inklusive Bäckerrutsche
+- Extra breite Blätter: 18 cm.
 - Maschinengröße: 22,5 x 18 x 12 cm.
 - Hergestellt in Italien.
 - 10 Nudelstärken möglich

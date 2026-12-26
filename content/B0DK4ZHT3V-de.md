@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Klassisches T-förmiges Overlay im Zehenbereich
 - Obermaterial aus Synthetik- und Wildleder
 - Schnürsenkel
+- Klassisches T-förmiges Overlay im Zehenbereich
 - Regulär geschnitten
 
 [🛒 Hier!!]({{< param buyurl >}})

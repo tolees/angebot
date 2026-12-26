@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Das perfekte Merch für dein Zuhause!
+- Anime, Fan-Merch, Filme, TV-Serien
 - Sammelfigur | Fan & Funmerch | Muster: Uni
 - Größe: Onesize || Material: langlebig
-- Anime, Fan-Merch, Filme, TV-Serien
-- Das perfekte Merch für dein Zuhause!
 - Funko Pop! mit folgenden Eigenschaften:
 
 [🛒 Hier!!]({{< param buyurl >}})

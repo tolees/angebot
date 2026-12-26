@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Mit regulärer Passform
 - In Eleganter Optik Look
 - Premium-Leder-Wildleder-Overlays, Textilunterlagen, IMEVA-Zwischensohle mit FuelFoam-Technologie & Insite LuxComfort Einlegesohle für zusätzlichen Komfort
-- Mit regulärer Passform
 - Diese Sneaker verbinden das kultige Design des originalen Club C mit einem coolen Retro-Skater-Style
 - Die Schuhe haben eine flache Gummiaußensohle und sind mit einem großflächigen Obermaterial und extra breiten Schnürsenkeln ausgestattet
 

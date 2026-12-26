@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hochwertige Vergütung
-- Besonders geeignet für Landschafts-, Hochzeits- und Reisefotografen
-- Überragende Bildqualität
 - Leichtes, kompaktes Gehäuse
+- Überragende Bildqualität
+- Besonders geeignet für Landschafts-, Hochzeits- und Reisefotografen
+- Hochwertige Vergütung
 - Ultraweitwinkel-Zoom-Objektiv für Vollformatkameras
 
 [🛒 Hier!!]({{< param buyurl >}})

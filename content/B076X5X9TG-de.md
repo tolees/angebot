@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Verschluss: Gummi
 - Innenmaterial: Synthetik
+- Verschluss: Gummi
 - Obermaterial: Leder
 - Absatzform: Flach
 

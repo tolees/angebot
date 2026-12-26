@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Puma branding details
 - Softfoam+ sockliner
+- Puma branding details
 - Zoned rubber traction
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 100% Baumwolle
 - Farbe: Ohne
+- 100% Baumwolle
 - Dimension : 240 X 220 Cm
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

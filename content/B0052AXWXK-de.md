@@ -28,17 +28,17 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 250g Microfleece
-- 250g Microfleece
-- Modernes und klassisch geschnittene Full-Zip-Fleecejacke für Herren, die zu jeder Jahreszeit dauerhaften Komfort bietet
-- Länge ca. 69.9 cm
-- Brust- und Seitentaschen mit Reißverschluss
-- Die Reißverschlusstaschen halten Ihre Hände warm und können auch dem sicheren Verstauen von Wertsachen wie Smartphone oder Geld dienen
-- Hoher Halskragen für Wärme und Schutz vor den Elementen
 - Lieferumfang: 1 x Columbia Fast Trek II Full Zip Fleecejacke für Herren, 100 Percentage Polyester Mikrofleece, Farbe: Schwarz, Größe: XL, Art.Nr. 1420421
-- Brust- und Seitentaschen mit Reißverschluss
-- Brustund Seitentaschen mit Reißverschluss
 - Länge ca. 69.9 cm
+- Hoher Halskragen für Wärme und Schutz vor den Elementen
+- Die Reißverschlusstaschen halten Ihre Hände warm und können auch dem sicheren Verstauen von Wertsachen wie Smartphone oder Geld dienen
+- Brust- und Seitentaschen mit Reißverschluss
+- Modernes und klassisch geschnittene Full-Zip-Fleecejacke für Herren, die zu jeder Jahreszeit dauerhaften Komfort bietet
+- Brust- und Seitentaschen mit Reißverschluss
+- 250g Microfleece
+- 250g Microfleece
+- Länge ca. 69.9 cm
+- Brustund Seitentaschen mit Reißverschluss
 - Erhältlich in einer Vielzahl von Farben, Ideal für den täglichen Gebrauch
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

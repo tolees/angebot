@@ -30,9 +30,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - ideal für Zeichnen, Malen und Basteln
 - Material: 210T Polyester, wasserabweisend
-- 3 Taschen auf der Vorderseite
 - Universalgröße für Kinder
 - hinten mit Klettverschluss
+- 3 Taschen auf der Vorderseite
 - mit Gummizug an den Ärmel
 
 [🛒 Hier!!]({{< param buyurl >}})

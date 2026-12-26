@@ -28,14 +28,14 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hochwertiger LDPE-Kunststoff
-- 500 x 140 cm (L x B), 2 Elemente
-- Der Sonnenkollektor ist auch für Salzwasser geeignet
-- Für Pools bis 40.000 l Wasserinhalt
 - Max. Durchflussmenge 10.000 l/h
 - Beliebig erweiterbar
+- Hochwertiger LDPE-Kunststoff
 - Fertiger Kollektor zur einfachen Montage
+- Der Sonnenkollektor ist auch für Salzwasser geeignet
+- 500 x 140 cm (L x B), 2 Elemente
 - Schlauchanschluss Ø 32/38 mm
+- Für Pools bis 40.000 l Wasserinhalt
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B078YQ8QVH{{</world>}}

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Maaza bedeutet "genießen" auf Hindi
-- exotischer Fruchtsaft für unterwegs
-- nur aus ausgewählten Kokosnüssen
 - der perfekte Durstlöscher
+- Maaza bedeutet "genießen" auf Hindi
+- nur aus ausgewählten Kokosnüssen
+- exotischer Fruchtsaft für unterwegs
 - erfrischendes Getränk mit natürlich süßem Geschmack
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

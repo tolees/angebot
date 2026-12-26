@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Botanicals Friedenslilie 11504 | Bausatz für Erwachsene künstliche weiße Blüten und Knospen DIY Deko Set mit Kunstpflanze Geschenkidee 474 Teile'
-date: 2026-12-23 23:26:43
+date: 2026-12-25 11:24:47
 image: 'https://m.media-amazon.com/images/I/415t33B38JL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXCX4H7/?tag=tolees0ca-21'
 descuento: '45.01'
-average: '36.395108695652148'
+average: '36.358494623655894'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

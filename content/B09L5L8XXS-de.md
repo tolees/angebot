@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Recyceltes Obermaterial
 - Zwischensohle aus Gummi
+- Recyceltes Obermaterial
 - Gummilaufsohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- mit Schleife
-- Baby-Aufbewahrungsbox Little Foot
-- persönliche Gestaltungsmöglichkeit
 - hochwertiger Einband mit Silberprägung
+- Baby-Aufbewahrungsbox Little Foot
+- mit Schleife
+- persönliche Gestaltungsmöglichkeit
 - mit Schubladen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

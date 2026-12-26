@@ -30,9 +30,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - HELLY TECH-SCHUTZ
 - Verstellbare Kapuze
+- Verstellbare Manschette mit Druckknöpfen
 - YKK-VISLON
 - Gedrucktes HH-Logo
-- Verstellbare Manschette mit Druckknöpfen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BKLRMNFC{{</world>}}

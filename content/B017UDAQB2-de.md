@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Besten Tragekomfort
-- Fußbett: Kork/Kautschuk
 - Dämpfungsaktive EVA-Laufsohle
+- Fußbett: Kork/Kautschuk
+- Besten Tragekomfort
 - Moderne Pantolette
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -30,9 +30,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - präzise und ordentliche Anordnung der gängigsten 1/4" Bits
 - inklusive magnetischem Schnellwechsel-Bithalter und 1/4" Stecknussadapter
-- für Handbetätigung und Elektroschrauber
-- ideal geeignet für Verschraubungen in Handwerk und Industrie
 - Spezialstahl
+- ideal geeignet für Verschraubungen in Handwerk und Industrie
+- für Handbetätigung und Elektroschrauber
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B001ECR8IA{{</world>}}

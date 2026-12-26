@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Mittelhohes Design
 - Elastischer Bund
 - Enge Passform
-- Mittelhohes Design
 - Nike Dri-FIT Technologie
 
 [🛒 Hier!!]({{< param buyurl >}})

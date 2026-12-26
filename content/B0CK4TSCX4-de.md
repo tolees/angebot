@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Umfangreiches Puzzle-Erlebnis: 155 Holzstücke für eine Herausforderung auf Mittelstufen-Niveau
-- Fördert Fähigkeiten: Entwickelt Problemlösungskompetenz, räumliches Bewusstsein und Hand-Auge-Koordination
 - Tragbares Design: Einfaches Aufbewahren und Mitnehmen
+- Fördert Fähigkeiten: Entwickelt Problemlösungskompetenz, räumliches Bewusstsein und Hand-Auge-Koordination
 - Großes Format: A3-Größe für ein beeindruckendes Endergebnis
 - Klassisches Design: Schloss Hogwarts in atemberaubender Detailtreue
 

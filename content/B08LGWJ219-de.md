@@ -29,11 +29,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - kompatibel mit Xbox Series x|s, Xbox One und Windows 10
-- Offiziell Microsoft lizensiert
 - Hinweis: Um Softwareprobleme zu beheben, aktualisieren Sie auf die neueste Firmware.
-- Maßstabsgetreues Lenkrad und fußpedale & Optimiert für ein authentisches Rennerlebnis
+- Offiziell Microsoft lizensiert
 - Stabile Befestigung mit klammersystem
 - 270 Grad lenkradius mit justierbaren eingabeoptionen
+- Maßstabsgetreues Lenkrad und fußpedale & Optimiert für ein authentisches Rennerlebnis
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08LGWJ219{{</world>}}

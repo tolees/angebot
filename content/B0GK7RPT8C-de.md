@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon SMART Play: Trainer-Buggyabenteuer mit Schiggy 72156 | SMART Brick nicht enthalten Kompatibles Set 2 Tags 1 Figur Geschenk für Jungen & Mädchen ab 7 Jahren 320 Teile'
-date: 2026-12-23 23:28:09
+date: 2026-12-25 11:20:53
 image: 'https://m.media-amazon.com/images/I/51OjD9ZmGPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GK7RPT8C/?tag=tolees0ca-21'
 descuento: '33.04'
-average: '21.969583333333368'
+average: '21.894000000000034'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

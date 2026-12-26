@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Nutze Gerätschaften wie Rauchvorhang, Halligan-Tool, Drehleiter oder verschiedene Löschmittel
 - Jeder Einsatz wird ausgewertet, so dass du dich ständig verbessern kannst
 - Schlüpfe in die Rolle des Angriffstrupp und absolviere eine Vielzahl abwechslungsreicher Einsätze
+- Nutze Gerätschaften wie Rauchvorhang, Halligan-Tool, Drehleiter oder verschiedene Löschmittel
 - Spiele in der Ego-Perspektive, verwalte dein Inventar und interagiere mit den Charakteren im Spiel
 - Deine taktischen Entscheidungen beeinflussen den weiteren Einsatzverlauf
 - Erkunde den Einsatzort, entscheide dich für das taktische Vorgehen und arbeite den Einsatz ab

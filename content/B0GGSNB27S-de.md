@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO ONE PIECE Showdown mit Kapitän Smoker 75642 | Interaktives Spielzeug ab 9 Jahren Jungen & Mädchen 4 Minifiguren inkl. Monkey D. Luffy & Sanji Deko Geschenk 547 Teile'
-date: 2026-12-23 23:27:18
+date: 2026-12-25 11:20:29
 image: 'https://m.media-amazon.com/images/I/518GItQP6JL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GGSNB27S/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '41.526744186046471'
+average: '41.49181818181814'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

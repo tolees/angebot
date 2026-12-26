@@ -28,14 +28,14 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- LIGHTMOTION EVA-Zwischensohle
-- Textilfutter
-- Obermaterial aus Ripstop mit Overlays
 - Schnürsenkel
-- Reguläre Passform
-- Gewicht: 460 Gramm (Größe GB 8,5)
-- Gummiaußensohle aus Continental
+- Obermaterial aus Ripstop mit Overlays
 - Zwischensohlen-Drop: 10 mm (Ferse: 32 mm / Vorfuß: 22 mm)
+- LIGHTMOTION EVA-Zwischensohle
+- Gummiaußensohle aus Continental
+- Textilfutter
+- Gewicht: 460 Gramm (Größe GB 8,5)
+- Reguläre Passform
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DHVVKH6N{{</world>}}

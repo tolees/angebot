@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Atmungsaktiv und leicht
 - Kordelzug am Knöchel
 - Elastischer Bund
+- Atmungsaktiv und leicht
 - Lockere Passform
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

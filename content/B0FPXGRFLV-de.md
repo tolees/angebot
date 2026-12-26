@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Speed Champions Audi Revolut F1 Team R26 Rennwagen 77259 | Spielzeug ab 10 Jahren Jungen & Mädchen Modellbauset mit Rennfahrer Minifigur Motorsportfans Geschenk 216 Teile'
-date: 2026-12-24 11:21:13
+date: 2026-12-25 11:26:54
 image: 'https://m.media-amazon.com/images/I/51IJj2d-FZL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXGRFLV/?tag=tolees0ca-21'
 descuento: '50.02'
-average: '17.532807017543966'
+average: '17.47172413793114'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

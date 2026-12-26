@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Langlebig
 - Flexible Gestaltung
+- Langlebig
 - Die Idealen Produkte
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

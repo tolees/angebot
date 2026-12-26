@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Textilfutter
 - Schnürsenkel
-- Reguläre Passform
 - Obermaterial aus beschichtetem Leder
+- Reguläre Passform
+- Textilfutter
 - Dämpfende Zwischensohle
 
 [🛒 Hier!!]({{< param buyurl >}})

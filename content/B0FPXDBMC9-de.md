@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Belagerung von Mandalore Battle Pack 75449 | Spielzeug ab 6 Jahren Jungen & Mädchen 2 Mandalorianer & 2 Klontruppler Minifiguren mehr Zubehör Geschenk 116 Teile'
-date: 2026-12-23 23:27:11
+date: 2026-12-25 11:25:06
 image: 'https://m.media-amazon.com/images/I/517hdatTDRL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXDBMC9/?tag=tolees0ca-21'
 descuento: '35.02'
-average: '13.018613138685973'
+average: '13.018405797101293'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

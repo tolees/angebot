@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Synthetik-Obermaterial
-- Gummiaußensohle
-- Obermaterial mit einem Recycling-Anteil von mindestens 50 %
-- Synthetikfutter
 - Schnürsenkel
+- Synthetik-Obermaterial
+- Synthetikfutter
 - Reguläre Passform
+- Obermaterial mit einem Recycling-Anteil von mindestens 50 %
+- Gummiaußensohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CDQCCD6K{{</world>}}

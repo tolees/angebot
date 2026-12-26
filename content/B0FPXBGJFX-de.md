@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Pommes-Truck 60488 | Spielzeug ab 5 Jahren Jungen & Mädchen Fahrzeug Modellbau mit Verkaufsbereich 2 Minifiguren Zubehör Geschenk 216 Teile'
-date: 2026-12-23 19:17:57
+date: 2026-12-24 23:19:05
 image: 'https://m.media-amazon.com/images/I/415K3AZUQBL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXBGJFX/?tag=tolees0ca-21'
 descuento: '35.52'
-average: '12.635199999999976'
+average: '12.64019607843135'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

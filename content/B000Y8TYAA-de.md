@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hochwertiger 2-Komponenten-Kunststoffgriff
-- Werkzeuglos wechselbare Druckplatten (ab 80 mm Ausladung)
 - Mit Schutzkappen auf den Spannflächen
+- Werkzeuglos wechselbare Druckplatten (ab 80 mm Ausladung)
 - Spannkraft bis zu 6.000 N
+- Hochwertiger 2-Komponenten-Kunststoffgriff
 - Stabile Hohlprofilschiene mit Riffelung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

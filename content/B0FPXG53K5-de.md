@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO DC The Batman: Batmobil 76332 | Spielzeug ab 9 Jahren Jungen & Mädchen Superhelden Modellbau zum Sammeln mit Minifigur goldene Münze Geschenk 330 Teile'
-date: 2026-12-14 14:55:43
+date: 2026-12-25 23:40:23
 image: 'https://m.media-amazon.com/images/I/51tTX4l0ddL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXG53K5/?tag=tolees0ca-21'
 descuento: '26.68'
-average: '20.773999999999916'
+average: '20.831904761904681'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

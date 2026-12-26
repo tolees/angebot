@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Fass für die Zapfanlage
-- Frisch gezapft und eiskalt genießen
 - Alkoholgehalt: 4.6%
 - Das Gastronomie Erlebnis für zu Hause
+- Frisch gezapft und eiskalt genießen
+- Fass für die Zapfanlage
 - Volumen: 8000.0 milliliter
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

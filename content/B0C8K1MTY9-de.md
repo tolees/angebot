@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Better Leather
-- Sohle: 80% Gummi - 20% recycelter Gummi
 - Obermaterial: 95 % Rindsleder 5 % Textil (84 % recyceltes PET - 16 % Latex)
+- Sohle: 80% Gummi - 20% recycelter Gummi
 - Farbe: Schwarz
 
 [🛒 Hier!!]({{< param buyurl >}})

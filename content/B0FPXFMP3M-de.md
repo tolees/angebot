@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Star Wars Grogu Lehrling des Mandalorianers 75446 | Spielzeug ab 10 Jahren für Jungen & Mädchen Spielfigur Modellbau mit Beskar-Rüstung DIY Deko Geschenk 1200 Teile'
-date: 2026-12-23 23:28:45
+date: 2026-12-25 11:26:09
 image: 'https://m.media-amazon.com/images/I/51DV-SZS94L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXFMP3M/?tag=tolees0ca-21'
 descuento: '38.53'
-average: '82.487547169811279'
+average: '82.439629629629593'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Pokémon SMART Play: Tragossos und Gengars Gruselduell 72166 | SMART Brick nicht enthalten Kompatibles Set 4 Tags 2 Figuren Geschenk für Jungen & Mädchen ab 8 Jahren 782 Teile'
-date: 2026-12-23 23:28:04
+date: 2026-12-25 11:20:47
 image: 'https://m.media-amazon.com/images/I/51IjT+TdMDL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0GK77R53N/?tag=tolees0ca-21'
 descuento: '33.38'
-average: '65.847272727272738'
+average: '65.590869565217403'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

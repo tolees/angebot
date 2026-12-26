@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- INNOVANT : LOSRAM LED Superstar impressionne par son design innovant et offre une solution déclairage moderne grâce à sa technologie à filament LED.
 - Effektiv: sofort 100 % Licht, keine Aufwärmzeit
 - Energiesparend: Energieeffizienzklasse A
+- INNOVANT : LOSRAM LED Superstar impressionne par son design innovant et offre une solution déclairage moderne grâce à sa technologie à filament LED.
 - Langlebig: sehr hohe Anzahl an Schaltzyklen
 - Dekorativ: für Anwendungen im Haushalt. Allgemeinbeleuchtung
 

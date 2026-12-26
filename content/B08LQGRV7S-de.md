@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Elastischer Bund
 - Angenehmes Material
+- Elastischer Bund
 - Bequem
 - 3er-Pack
 

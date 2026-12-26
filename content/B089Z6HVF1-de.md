@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- BCI: Mit dem Kauf von Baumwollprodukten von PUMA unterstützt du einen nachhaltigen Baumwollanbau. Mehr unter bettercotton.org/massbalance
 - Rippbündchen
 - Normale Passform
-- BCI: Mit dem Kauf von Baumwollprodukten von PUMA unterstützt du einen nachhaltigen Baumwollanbau. Mehr unter bettercotton.org/massbalance
-- Taschen in den Seitennähten
 - Raglanärmel mit Mesh-Einsatz für mehr Atmungsaktivität
+- Taschen in den Seitennähten
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B089Z6HVF1{{</world>}}

@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gummi-Außensohle: guter Halt
 - Lining: 42% Textil (60% PU, 40% Polyester), 33% Baumwolle, 25% Textil (60% Nylon, 40% PU)
 - Farbe: schwarz
 - Lederbezogene Innensohle: bequemer zu tragen
+- Gummi-Außensohle: guter Halt
 - Glattleder
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Werkzeug für Innenlager
-- Material: Stahl
 - Unisex
+- Material: Stahl
 - Radsport
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

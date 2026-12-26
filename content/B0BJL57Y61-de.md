@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Schnürsenkel
-- Reguläre Passform
-- Obermaterial aus Synthetik-Nubuk
 - Gewebte Zugschlaufe im Fersenbereich
+- Obermaterial aus Synthetik-Nubuk
 - Gummiaußensohle in vulkanisierter Optik
+- Reguläre Passform
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0BJL57Y61{{</world>}}

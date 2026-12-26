@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sohle: Rubber
 - Verschluss: Bungee
 - Innenmaterial: Canvas
 - Obermaterial: Smooth Leather
+- Sohle: Rubber
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B06XNXHWZH{{</world>}}

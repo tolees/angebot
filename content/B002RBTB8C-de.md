@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Flüssige Reinigungsseife
 - Reinigt die Haut gründlich von Öl, Schmutz und Schweiß
 - 1. Schritt der Clinique 3-Phasen-Systempflege
-- Flüssige Reinigungsseife
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B002RBTB8C{{</world>}}

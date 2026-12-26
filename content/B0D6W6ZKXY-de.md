@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Die einzigartige NovaMin-Technologie hilft gezielt beim Aufbau einer robusten Schutzschicht über empfindlichen Zahnbereichen, die zu 96 % aus dem gleichen Material wie natürlicher Zahnschmelz besteht
+- Beginnt empfindliche Zähne in 2 Minuten* zu reparieren
 - Unsere fortschrittlichste Sensodyne Zahnpasta, mit dem innovativen Inhaltsstoff NovaMin
 - Eine fluoridhaltige Zahnpasta, die bei zweimal täglicher Anwendung für eine robuste Reparatur, effektive Linderung und langanhaltenden Schutz sorgt
 - Mit Pfeffermingeschmack, für ein frisches Mundgefühl
-- Beginnt empfindliche Zähne in 2 Minuten* zu reparieren
-- Die einzigartige NovaMin-Technologie hilft gezielt beim Aufbau einer robusten Schutzschicht über empfindlichen Zahnbereichen, die zu 96 % aus dem gleichen Material wie natürlicher Zahnschmelz besteht
 - Sensodyne Clinical REPAIR wurde speziell entwickelt, um die Schmerzempfindlichkeit der Zähne zu lindern und kann jeden Tag angewendet werden
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

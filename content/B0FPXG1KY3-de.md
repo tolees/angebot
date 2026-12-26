@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Ninjago Showdown auf der Drachenklinge 71871 | Spielzeug ab 9 Jahren Jungen & Mädchen Drache Mech Actionfigur & 4 Minifiguren Katanas Zimmerdeko Geschenk 1016 Teile'
-date: 2026-12-23 19:21:47
+date: 2026-12-25 23:40:13
 image: 'https://m.media-amazon.com/images/I/51kH3J19tTL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXG1KY3/?tag=tolees0ca-21'
 descuento: '33.45'
-average: '60.24666666666667'
+average: '60.231489361702124'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

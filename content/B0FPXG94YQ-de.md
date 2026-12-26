@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Deko-Blumengemälde 31390 | Spielzeug ab 8 Jahren Mädchen & Jungen Modellbau 3 Bauoptionen: Bilderrahmen oder Flamingo Skizze Geschenk 348 Teile'
-date: 2026-12-24 15:13:58
+date: 2026-12-25 23:40:45
 image: 'https://m.media-amazon.com/images/I/51YI1JWXeGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXG94YQ/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '19.714999999999879'
+average: '19.719365079364962'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

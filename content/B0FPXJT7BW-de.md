@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Creator 3in1 Wilde Tiere: Bunter Kolibri 31384 | Spielzeug ab 8 Jahren für Mädchen & Jungen 3 Bauoptionen: Kolibri Schmetterling oder Fisch Geschenk für Kinder 312 Teile'
-date: 2026-12-23 23:21:06
+date: 2026-12-25 11:18:54
 image: 'https://m.media-amazon.com/images/I/51sotYFTARL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXJT7BW/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '18.993923444976492'
+average: '19.003364928910365'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

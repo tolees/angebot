@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Langarm
 - Materialzusammensetzung: 98% Baumwolle, 2% Elasthan
+- Langarm
 - Jacke
 - Kapuze mit Kordelzug
 

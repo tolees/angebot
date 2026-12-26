@@ -30,9 +30,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Hält verschiedenen Wetterbedingungen stand
 - Einfache Handhabung
+- 2 separat regelbare Edelstahlbrenner für direktes und indirektes Grillen
 - Leicht zu reinigen
 - Geeignet für verschiedene Garten- und Rasenpflegeaufgaben
-- 2 separat regelbare Edelstahlbrenner für direktes und indirektes Grillen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DGTN2CXP{{</world>}}

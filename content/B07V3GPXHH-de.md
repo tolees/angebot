@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sohle: Synthetic
 - Innenmaterial: Synthetic
+- Sohle: Synthetic
 - Obermaterial: Smooth Leather
 
 [🛒 Hier!!]({{< param buyurl >}})

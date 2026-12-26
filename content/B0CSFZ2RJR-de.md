@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Troyerkragen mit Reißverschluss
 - camel active Markenlabel am Ärmel
-- Feinstrick aus Baumwollmix
+- Troyerkragen mit Reißverschluss
 - Strickmuster in Rippstruktur
 - Unser Model ist 188 cm groß und trägt Größe L
+- Feinstrick aus Baumwollmix
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CSFZ2RJR{{</world>}}

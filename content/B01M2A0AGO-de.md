@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Bio-Qualität
-- Mit Zwiebeln und Paprikapulver
-- Würziger Aufstrich mit 28% Paprika
 - Auf Brot, als Dip und zum Würzen von Speisen
 - Brotaufstrich auf der Basis von Paprika und Cashewnüssen
+- Mit Zwiebeln und Paprikapulver
+- Würziger Aufstrich mit 28% Paprika
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B01M2A0AGO{{</world>}}

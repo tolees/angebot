@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Pflegt und schützt die Haut
-- Dermatologisch getestet
 - Für eine einfache und schnelle Anwendung. Optimaler Schutz den ganzen Tag.
 - Langanhaltende Wirkung
 - Einfache Anwendung
+- Dermatologisch getestet
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B007D1QGP2{{</world>}}

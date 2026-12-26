@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Material:Polyester
 - Tragekomfort
 - feuchtigkeitsableitendem Material
-- Material:Polyester
 - Hochwertiger Stoff
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

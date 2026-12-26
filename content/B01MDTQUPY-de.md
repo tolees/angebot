@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Enthält wertvolles Eiweiß
 - Knackig-feine, dezent süßliche Cashewkerne in Bio-Qualität – ideal zum Knabbern und als aromatische Zutat im Müsli, Gebäck und in der herzhaften veganen Küche
+- Enthält wertvolles Eiweiß
 - Passen hervorragend in viele Salate und Müslis
 
 [🛒 Hier!!]({{< param buyurl >}})

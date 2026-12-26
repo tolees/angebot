@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - aus kuschelig weichem Fleece
+- schmale Stretch-Bündchen an Ärmeln und Kragen
 - extra Brusttasche
 - leichter und super bequemer Pullover
-- schmale Stretch-Bündchen an Ärmeln und Kragen
 - praktische Knopfleiste und Stehkragen
 
 [🛒 Hier!!]({{< param buyurl >}})

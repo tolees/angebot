@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Etikettengröße: 53 x 82 mm
 - Weiße Etiketten zum Selbstbeschriften
 - Klebertyp: Dauerhaft
-- Etikettengröße: 53 x 82 mm
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B007ORJ1F2{{</world>}}

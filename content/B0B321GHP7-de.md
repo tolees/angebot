@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Abgesteppter Saum/Kante
 - Weicher Griff
 - Gerader Saum
 - Necktape
-- Abgesteppter Saum/Kante
 - Bündchen-/Rippstrick-Kragen
 
 [🛒 Hier!!]({{< param buyurl >}})

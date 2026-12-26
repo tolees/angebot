@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Leichter Einstieg und verstellbare Passform mit Reißverschluss und Schnürsenkeln
-- Absatzhöhe: 2,5 cm / 1"
 - Die patentierten Geox
+- Absatzhöhe: 2,5 cm / 1"
 - Leichter Einstieg für einmaligen Tragekomfort
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

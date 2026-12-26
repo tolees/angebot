@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- MARKENHERSTELLER - Paulmann macht Licht aus Leidenschaft, und das seit 40 Jahren
-- REFLEKTOR - Reflektorlampen sorgen für gerichtetes Licht wo es gebraucht wird
 - FARBTEMPERATUR - 2700Kelvin: warmweißes Licht wie von der Glühlampe gewohnt, gemütliches Licht zum Entspannen
-- SPARSAM - LED Technik spart bis zu 80% Strom gegenüber herkömmlichen Glühlampen
 - SYSTEMFARBEN - Die RAL-Materialfarben passen zum Paulmann URail-System
+- REFLEKTOR - Reflektorlampen sorgen für gerichtetes Licht wo es gebraucht wird
+- MARKENHERSTELLER - Paulmann macht Licht aus Leidenschaft, und das seit 40 Jahren
+- SPARSAM - LED Technik spart bis zu 80% Strom gegenüber herkömmlichen Glühlampen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B086KHPDXZ{{</world>}}

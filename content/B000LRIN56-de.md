@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Das Bild dient nur zu Darstellungszwecken. Bitte beziehen Sie sich auf den Titel für die Größe
-- Aufhängung für Hoch- oder Querformat
-- Rahmenloser Bildhalter, mit rund geschliffenem und gewaschenem Klarglas
 - Einfaches und schnelles Rahmen durch praktischen Clip Verschluss
+- Rahmenloser Bildhalter, mit rund geschliffenem und gewaschenem Klarglas
+- Aufhängung für Hoch- oder Querformat
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B000LRIN56{{</world>}}

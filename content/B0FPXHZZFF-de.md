@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO City Gelber Baggerlader 60480 | Spielzeug ab 7 Jahren Jungen & Mädchen Traktor mit 2 Minifiguren Baufahrzeug Modellbausatz Geburtstagsgeschenk 301 Teile'
-date: 2026-12-23 19:18:14
+date: 2026-12-25 23:37:09
 image: 'https://m.media-amazon.com/images/I/51GJ3XVS1jL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXHZZFF/?tag=tolees0ca-21'
 descuento: '33.34'
-average: '19.646857142857169'
+average: '19.659449541284428'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
