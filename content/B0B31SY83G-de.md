@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Schnürsenkel
-- Abriebfeste Non Marking Gummiaußensohle
 - Reguläre Passform
+- Abriebfeste Non Marking Gummiaußensohle
 - Obermaterial aus Synthetikleder
 - Textilfutter
 

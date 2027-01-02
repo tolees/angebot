@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Langlebigkeit
 - Robustheit
+- Langlebigkeit
 - Qualität/Haltbarkeit
 
 [🛒 Hier!!]({{< param buyurl >}})

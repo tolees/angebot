@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Innenliegende Schlaufe für Schließfach
 - Verstellbarer Saum mit Kordelzug
 - Brusttaschen mit Klettverschluss
-- Innenliegende Schlaufe für Schließfach
 - Eingrifftaschen mit Druckknopfverschluss.
 
 [🛒 Hier!!]({{< param buyurl >}})

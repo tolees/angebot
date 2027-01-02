@@ -28,12 +28,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Nicht Wasserfest
-- Innenmaterial: Textil
-- Obermaterial: Leder
-- Sohle: Gummi
-- Verschluss: Schnürung
 - Absatzform: Flach
+- Nicht Wasserfest
+- Sohle: Gummi
+- Obermaterial: Leder
+- Verschluss: Schnürung
+- Innenmaterial: Textil
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B081KRLLJ3{{</world>}}

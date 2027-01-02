@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - 🔎 KONTROLLIERT: Die Zutaten unterliegen einer strengen Qualitätskontrolle
-- 😻 Gefriergetrockneter Katzensnack
-- 👩‍🌾 REGIONAL: Bestehend aus Zutaten, die aus regionalen Bauernhöfen stammen
-- 🐾 TIERWOHL: Das Tierwohl steht bei der Herstellung jederzeit an erster Stelle
 - 🍃 ZUSAMMENSETZUNG: Artgerecht, natur- und beutenah
+- 😻 Gefriergetrockneter Katzensnack
+- 🐾 TIERWOHL: Das Tierwohl steht bei der Herstellung jederzeit an erster Stelle
+- 👩‍🌾 REGIONAL: Bestehend aus Zutaten, die aus regionalen Bauernhöfen stammen
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B087MKPHGV{{</world>}}

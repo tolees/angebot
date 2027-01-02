@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Detektionsreichweite: 902m, Anwendungsbereich: außen & innen
 - Hochempfindliches Thermalmodul mit 384x288 Auflösung, Hochwertiges optisches Modul mit 4 MP Auflösung
-- Leistungsstarke Verhaltensanalysefunktionen, basierend auf Deep-Learning-Algorithmus: Linienüberquerung, Einbruch, Regionseingang und -ausgang
+- Detektionsreichweite: 902m, Anwendungsbereich: außen & innen
 - Zuverlässiger Temperaturanomalie-Alarm, Fortschrittlicher Branderkennungsalgorithmus
+- Leistungsstarke Verhaltensanalysefunktionen, basierend auf Deep-Learning-Algorithmus: Linienüberquerung, Einbruch, Regionseingang und -ausgang
 - Brennweite: 9,7mm, Temperaturgenauigkeit: Max. ±8°C, Infrarotbeleuchtung
 
 [🛒 Hier!!]({{< param buyurl >}})

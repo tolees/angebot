@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Kurze Puffärmel
 - Pflegeleichter und elastischer Materialmix mit Stretch
+- Kurze Puffärmel
 - Normale Passform
 
 [🛒 Hier!!]({{< param buyurl >}})

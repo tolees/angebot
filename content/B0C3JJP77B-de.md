@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Reguläre Passform
+- Obermaterial aus Leder
+- Schnürsenkel
 - Dämpfende Zwischensohle
 - Textilfutter
-- Schnürsenkel
-- Obermaterial aus Leder
-- Reguläre Passform
 - Vulkanisierte Gummiaußensohle
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Gefertigt wurde der Kugelschreiber aus Edelstahl
-- Moderner Kugelschreiber Jotter Originals navyblau der Marke Parker
 - Die Schriftfarbe des Schreiber ist Blau und die Strichstärke M
 - Der Kugelschreiber wird durch Druckmechanik betätigt
+- Moderner Kugelschreiber Jotter Originals navyblau der Marke Parker
+- Gefertigt wurde der Kugelschreiber aus Edelstahl
 - Die G2 Großraummine (Parker Style) lässt sich bei Bedarf auswechseln
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

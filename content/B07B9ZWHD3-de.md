@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Altersfreigabe: Freigegeben ohne Altersbeschränkung
 - Version: Standard
+- Altersfreigabe: Freigegeben ohne Altersbeschränkung
 - Plattform: Nintendo Switch
 - Genre: Aktion
 

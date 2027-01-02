@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Beinabschluss über dem Knie
 - Normale Passform
 - Seitentaschen
+- Beinabschluss über dem Knie
 - PUMA Cat Logodruck mit Hitzetransfer-Technik auf dem linken Bein
 - Elastischer Bund mit Zugband für individuellen Komfort
 

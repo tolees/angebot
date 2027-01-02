@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Vielseitige T-Shirts für jeden Anlass
 - In verschiedenen Farben und Designs erhältlich
 - Ideal zum Kombinieren mit Jeans oder Shorts.
-- Hergestellt aus weichen und langlebigen Materialien.
+- Vielseitige T-Shirts für jeden Anlass
 - Komfortabler Rundhalsausschnitt.
+- Hergestellt aus weichen und langlebigen Materialien.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BWHLJ4MY{{</world>}}

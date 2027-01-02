@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - SLIM FIT, TAPERED LEG; Rugged Flex Denim; Rugged Flex - Eases movement
-- Coin pocket in right front pocket; Two reinforced back pockets
-- Carhartt label sewn on pocket
-- Triple stitched main seams; Stronger sewn-on-seam belt loops
 - Sits slightly below the waist; Long Trousers; Two front pockets
+- Carhartt label sewn on pocket
+- Coin pocket in right front pocket; Two reinforced back pockets
+- Triple stitched main seams; Stronger sewn-on-seam belt loops
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B01MYC00T0{{</world>}}

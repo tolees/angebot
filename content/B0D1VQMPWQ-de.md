@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Für vegetarische und vegane Ernährung geeignet
-- Kleine Kinder können an Nüssen ersticken
 - Die folgenden Informationen gelten für jede Einheit pro Packung
-- Hoher Ballaststoffgehalt
-- Unter Schutzatmosphäre verpackt
 - Aufgrund des Herstellungsverfahrens nicht für andere Nuss- und Erdnuss-Allergiker geeignet
+- Hoher Ballaststoffgehalt
+- Für vegetarische und vegane Ernährung geeignet
 - Kann vereinzelt Schalenteile enthalten
+- Unter Schutzatmosphäre verpackt
+- Kleine Kinder können an Nüssen ersticken
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0D1VQMPWQ{{</world>}}

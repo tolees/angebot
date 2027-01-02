@@ -30,9 +30,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Spannendes Taktikspiel, leichte Regeln
 - Spieldauer: ca 30 Minuten
-- Spieleranzahl: 2 - 4
 - Empfohlenes Alter: ab 8 Jahren
 - neue thematische Elemente
+- Spieleranzahl: 2 - 4
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0BSFR3KR7{{</world>}}

@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Optischer zoom: 0.23 multiplier_x
-- Unübersehbar in 4K
 - Item Weight: 945.0 Grams
+- Unübersehbar in 4K
+- Optischer zoom: 0.23 multiplier_x
+- Kristallklarer, deutlicher Ton
 - Intuitive kreative Steuerung
 - Platz für bis zu 125 Minuten ununterbrochenes Filmmaterial
-- Kristallklarer, deutlicher Ton
 - Mehr Licht dank des groÃŸen Z-Bajonetts
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

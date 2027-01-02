@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'VAUDE Escape Light Regenjacke für Damen – Wasserdicht dampfdurchlässig mit 2-Lagen-Membran Sportjacke Damen mit Kapuze – Ideal Wandern & Radfahren – dark sea Größe:'
-date: 2026-12-10 14:01:47
+date: 2027-01-02 15:03:09
 image: 'https://m.media-amazon.com/images/I/31m1OC-F2uL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B09JSXK77Y/?tag=tolees0ca-21'
 descuento: '30.43'
-average: '67.432499999999962'
+average: '69.21666666666664'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

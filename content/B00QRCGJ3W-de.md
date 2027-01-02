@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Obermaterial: Seude
 - Innenmaterial: Canvas
 - Verschluss: Bungee
-- Obermaterial: Seude
 - Sohle: Rubber
 
 [🛒 Hier!!]({{< param buyurl >}})

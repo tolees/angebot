@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Sie erhalten die Tinte 4001 in 6 Standard-Tintenpatronen, verpackt in einer Faltschachtel
+- Die 4001 Tinte garantiert einen gleichmäßigen Tintenfluss, ein ausdrucksstarkes Schriftbild und leuchtende Farben.
 - Geeignet für alle Pelikan‐ und viele andere Patronen‐Füller
 - Pelikan Standard-Tintenpatronen mit Tinte 4001 in Pink
-- Die 4001 Tinte garantiert einen gleichmäßigen Tintenfluss, ein ausdrucksstarkes Schriftbild und leuchtende Farben.
 - Die Pelikan Tintenpatronen werden in Deutschland gefertigt. Qualität made in Germany – Made by Pelikan.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

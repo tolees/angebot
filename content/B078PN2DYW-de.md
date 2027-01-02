@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Vulkanisierte Konstruktion
 - Gepolsterter Kragen
-- Original Waffel-Laufsohle
-- Klassische Waffelsohle
+- Vulkanisierte Konstruktion
 - Seitenstreifen-Logo
+- Klassische Waffelsohle
+- Original Waffel-Laufsohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B078PN2DYW{{</world>}}

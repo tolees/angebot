@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Herausnehmbare Innensohle
 - Einzelreißband und elastischer Schnürverschluss
 - Verstärkte Zehenpartie
-- Herausnehmbare Innensohle
 - Breathable
 
 [🛒 Hier!!]({{< param buyurl >}})

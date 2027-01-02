@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Zehenkappe aus Wildleder
 - Reguläre Passform
+- Textilfutter
 - Elastische Schnürsenkel; Klettverschlussriemen oben
 - Obermaterial aus Leder
-- Textilfutter
-- Zehenkappe aus Wildleder
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CKXVQ93C{{</world>}}

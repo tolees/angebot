@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Obermaterial: Patent Leather
+- Verschluss: Gummi
 - Innenmaterial: Synthetik
 - Absatzform: Flach
-- Verschluss: Gummi
-- Obermaterial: Patent Leather
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07P7R7XZV{{</world>}}

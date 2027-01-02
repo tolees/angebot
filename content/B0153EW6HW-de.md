@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Feine Pistazien in Schale
 - Ohne Fett im Ofen geröstet und mit Salz verfeinert
 - Eisenquelle
+- Feine Pistazien in Schale
 - Der extra feine Genuss zum Teilen und Anbieten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

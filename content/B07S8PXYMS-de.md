@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PUMA Unisex Anzarun Lite Sneaker White-White 42 EU | Leicht und atmungsaktiv gepolsterte Zwischensohle aus EVA für mühelose Bewegung den ganzen Tag'
-date: 2026-12-10 10:03:21
+date: 2027-01-02 11:02:26
 image: 'https://m.media-amazon.com/images/I/31d3Q95yDkS._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B07S8PXYMS/?tag=tolees0ca-21'
 descuento: '50.04'
-average: '35.292'
+average: '34.401666666666664'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

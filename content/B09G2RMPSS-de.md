@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Einhell Akku-Autokompressor CE-CC 18 Li-Solo | PXC | 18 V | max. 11 bar | 60 cm Druckluftschlauch | automat. Abschaltfunktion | ohne Akku'
-date: 2026-12-10 12:01:29
+date: 2027-01-02 13:03:50
 image: 'https://m.media-amazon.com/images/I/41pTL+kp93L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B09G2RMPSS/?tag=tolees0ca-21'
 descuento: '23.85'
-average: '44.112941176470677'
+average: '44.194736842105343'
 ---
 
 Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:

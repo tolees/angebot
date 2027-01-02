@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Der perfekte Snack zum Teilen und für jede Party
+- Reich an Vitamin E
 - Geröstet und mit Honig verfeinert
 - Vegetarisch
 - Süß-salziger Mix aus Erdnüssen und Mandeln
-- Der perfekte Snack zum Teilen und für jede Party
-- Reich an Vitamin E
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07TDLGRZL{{</world>}}

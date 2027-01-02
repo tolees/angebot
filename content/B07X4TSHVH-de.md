@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 125
-- Masaharu Watanabe
-- BRD
 - Deutsch, Japanisch
+- 125
+- BRD
+- Masaharu Watanabe
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07X4TSHVH{{</world>}}

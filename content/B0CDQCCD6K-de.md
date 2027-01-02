@@ -31,8 +31,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 - Obermaterial mit einem Recycling-Anteil von mindestens 50 %
 - Schnürsenkel
 - Reguläre Passform
-- Synthetikfutter
 - Synthetik-Obermaterial
+- Synthetikfutter
 - Gummiaußensohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

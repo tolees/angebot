@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Verschluss: Schnürsenkel
-- Sohle: Synthetik
 - Innenmaterial: Synthetik
+- Sohle: Synthetik
+- Verschluss: Schnürsenkel
 - Obermaterial: Canvas
 
 [🛒 Hier!!]({{< param buyurl >}})

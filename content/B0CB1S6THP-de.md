@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Flexible Traktionslaufsohle
 - Obermaterial aus Geo-Mesh mit Stretch-Schnürung
+- Flexible Traktionslaufsohle
 - Leichte, flexible und stoßdämpfende Zwischensohle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

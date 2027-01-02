@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Farbe: Schwarz/Weiss
-- Nike Futura Logo auf der Brust für ein stylisches Design
 - Hochwertige Baumwolle ist angenehm und weich auf der Haut
+- Nike Futura Logo auf der Brust für ein stylisches Design
+- Farbe: Schwarz/Weiss
 - Standardpassform für ein unkompliziertes, relaxtes Tragegefühl
 
 [🛒 Hier!!]({{< param buyurl >}})

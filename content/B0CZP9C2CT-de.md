@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Taschen auf der Vorderseite
 - 100 % Polyester (recycelt)
-- Mittelhoher Bund
-- Elastischer Bund mit Kordelzug
 - Regulär geschnitten
+- Taschen auf der Vorderseite
+- Elastischer Bund mit Kordelzug
+- Mittelhoher Bund
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CZP9C2CT{{</world>}}

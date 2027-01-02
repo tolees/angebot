@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Zum Updaten der Firmware von Smart, Puck Pro, Quad and Quad Air
-- Robuste Konstruktion
 - Kompatibel mit Mares Smart, Puck Pro, Quad and Quad Air
 - Benötigt Software: Dive Organizer oder Divers Diary
+- Zum Updaten der Firmware von Smart, Puck Pro, Quad and Quad Air
+- Robuste Konstruktion
 - Einfache Bedingung
 
 [🛒 Hier!!]({{< param buyurl >}})

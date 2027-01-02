@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schnürsenkel
-- Zwischensohle in vulkanisierter Optik
-- Obermaterial aus Synthetik-Nubuk
 - Textilfutter
 - Reguläre Passform
+- Obermaterial aus Synthetik-Nubuk
+- Schnürsenkel
+- Zwischensohle in vulkanisierter Optik
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CB1NZ2S8{{</world>}}

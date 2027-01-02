@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 3 Durchtreiber und 3 Splintentreiber
 - mit 8-Kant Schaft
+- 3 Durchtreiber und 3 Splintentreiber
 - Chrom-Vanadium Stahl
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

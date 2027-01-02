@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Elastische Schnürsenkel, Klettverschlussriemen oben
-- Textilfutter
-- Reguläre Passform
 - Gummi-Cupsohle
+- Reguläre Passform
+- Textilfutter
 - Dieser cleane Sneaker mit Wildleder-Details lässt sich easy an und ausziehen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Elastische Bündchen
-- Mesh-Futter
 - Elastischer Bund mit Kordelzug
-- 100 % Polyester (recycelt)
+- Mesh-Futter
 - Reguläre Passform
+- Elastische Bündchen
+- 100 % Polyester (recycelt)
 - Mittelhoher Bund
 
 [🛒 Hier!!]({{< param buyurl >}})

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Lautstärke 80 dB
+- Zweiklang Gong
 - mit Transformator
 - weiß
-- Zweiklang Gong
-- Lautstärke 80 dB
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B000ONMSZI{{</world>}}

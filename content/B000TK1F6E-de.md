@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Pentel Hybrid Gel Grip Pastell - der Klassiker unter den Gel-Tintenrollern
-- Gummierte Griffzone für sicheren Halt, Kappe mit Clip
 - Schreiben und Dekorieren auf farbigen und dunklen Papieren
+- Gummierte Griffzone für sicheren Halt, Kappe mit Clip
+- Pentel Hybrid Gel Grip Pastell - der Klassiker unter den Gel-Tintenrollern
 - Strichstärke 0,4mm
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

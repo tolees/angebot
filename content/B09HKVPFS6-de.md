@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hohe Qualität: Robustes und zuverlässiges Material in höchster Qualität
 - Angenehmes Licht: Warmweißes Licht zum Wohlfühlen
-- Energiesparend inkl. Leuchtmittel
+- Hohe Qualität: Robustes und zuverlässiges Material in höchster Qualität
 - Elegantes Design: Moderne Leuchte für Ihren Außenbereich
+- Energiesparend inkl. Leuchtmittel
 - Wetterfest: IP44 für die Anwendung im Außenbereich
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

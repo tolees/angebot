@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Geeignet für alle Zubereitungsarten, je nach Mahlgrad. Espressomaschine = Feiner Mahlgrad, Filterkaffeemaschine = Mittlerer Mahlgrad, Espressokanne = Mittlerer Mahlgrad, Kaffeepresse= Grober Mahlgrad
-- Mittlere Röstung, mittlere Farbe
-- Intensität 3/5 - Medium
-- Unter Schutzatmosphäre verpackt
-- Für eine vegetarische und vegane Ernährung geeignet
 - Rainforest Alliance-zertifiziert. Weitere Informationen finden Sie unter ra.org
+- Für eine vegetarische und vegane Ernährung geeignet
+- Unter Schutzatmosphäre verpackt
+- Intensität 3/5 - Medium
+- Geeignet für alle Zubereitungsarten, je nach Mahlgrad. Espressomaschine = Feiner Mahlgrad, Filterkaffeemaschine = Mittlerer Mahlgrad, Espressokanne = Mittlerer Mahlgrad, Kaffeepresse= Grober Mahlgrad
 - Geröstet und abgepackt in Belgien
+- Mittlere Röstung, mittlere Farbe
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B08WSQMK7D{{</world>}}

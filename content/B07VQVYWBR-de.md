@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mit OrthoLite
-- Lightweight
 - Dieser Herrensneaker aus weichem Leder
 - Durability
+- Lightweight
+- Mit OrthoLite
 - Mit sportlicher Silhouette
 
 [🛒 Hier!!]({{< param buyurl >}})

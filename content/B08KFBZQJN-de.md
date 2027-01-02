@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Hosenschlitz mit Reißverschluss
 - Materialzusammensetzung: 98% Baumwolle, 2% Elasthan
 - Slim Fit Chinos mit Gürtelschlaufen
-- Hosenschlitz mit Reißverschluss
 - Paspeltaschen am Gesäß und Seitentaschen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Verwendung für Papiergrößen: 90x90mm
 - max. Anzahl der Blätter: 800 Stück
 - Gefüllt: Ja
-- Verwendung für Papiergrößen: 90x90mm
 - Artikelbezeichnung: Zettelkasten Trend
 - Breite: 100 mm
 

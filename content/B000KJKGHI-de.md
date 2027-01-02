@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Marke - Apli
 - Kategorie - Schreibwaren
+- Marke - Apli
 - Ref - 002027
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Aktualisiertes Eyestay-Design
-- PUMA Nr. 1 Logo auf der Zunge
-- Spitzenverschluss für eine gute Passform
-- Obermaterial aus Wildleder
 - Durchgenähter und gepolsterter Kragen
+- Obermaterial aus Wildleder
+- PUMA Nr. 1 Logo auf der Zunge
+- Aktualisiertes Eyestay-Design
+- Spitzenverschluss für eine gute Passform
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B09YXLJ66Q{{</world>}}

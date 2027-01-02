@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Öffnung für Kabel an beiden Seiten
 - Größe: 235 x 115 x 120 mm
+- Zum Verstecken von Kabelgewirr
 - Farbe: Weiß
 - Für ein ordentliches Büro und aufgeräumtes Zuhause
-- Zum Verstecken von Kabelgewirr
+- Öffnung für Kabel an beiden Seiten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B018WJLMD4{{</world>}}

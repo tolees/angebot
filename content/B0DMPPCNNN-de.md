@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- EVA Zwischensohle
-- Perforierte Zehenkappe und Verstärkte Zehenkappe
-- Luxcomfort Einlegesohle
-- Schaft und Zunge gepolstert
 - Logo Print an der Zunge
+- Schaft und Zunge gepolstert
+- Perforierte Zehenkappe und Verstärkte Zehenkappe
+- EVA Zwischensohle
+- Luxcomfort Einlegesohle
 - Logo an Ferse und Markenfenster
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Verschluss: Thermoplastisches Polyurethan
 - FlexibleFlexible
-- Leder: Smooth Leather
 - 14.0157480172 inches
+- Leder: Smooth Leather
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BM532BTB{{</world>}}

@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Regenjacke mit Reißverschluß und zusätzlicher Knopfleiste
 - Abnehmbare Kapuze an der Regenjacke
 - Wind- und wasserdicht durch verschweißte Nähte
-- Regenjacke mit Reißverschluß und zusätzlicher Knopfleiste
 - Mit Fleece warm gefüttert
 
 [🛒 Hier!!]({{< param buyurl >}})

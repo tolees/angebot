@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Futter: 63% Schweinsleder - 37% Stoff (100% recyceltes Polyester)
+- Farbe: Dunkelbraun
 - Laufsohle: 100% vulkanisiertes Gummi
 - Obbermaterial: 100% Rindsleder
-- Farbe: Dunkelbraun
+- Futter: 63% Schweinsleder - 37% Stoff (100% recyceltes Polyester)
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DR2WSK52{{</world>}}

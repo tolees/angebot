@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Vollmundiger Caffè Crema mit kräftigem Charakter und wenig Säure
 - Barista-Feeling zuhause: Zum Experimentieren mit verschiedenen Zubereitungen geeignet
-- Geeignet für Kaffeevollautomaten und Espressomaschinen
-- Ganze Bohne: 1.000g hochwertige Kaffeebohnen für frischen Mahlgrad nach Wunsch
 - Intensives Aroma durch lange und dunkle Röstung
+- Ganze Bohne: 1.000g hochwertige Kaffeebohnen für frischen Mahlgrad nach Wunsch
+- Vollmundiger Caffè Crema mit kräftigem Charakter und wenig Säure
 - Ideal für Caffè Crema, Espresso, Cappuccino und Latte Macchiato
+- Geeignet für Kaffeevollautomaten und Espressomaschinen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CKBCCYWL{{</world>}}

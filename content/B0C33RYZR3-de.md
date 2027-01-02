@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obermaterial: Synthetik
+- Verschluss: Schnürung
 - Innenmaterial: Textil
 - Sohle: Gummi
-- Verschluss: Schnürung
+- Obermaterial: Synthetik
 - Absatzform: Flach
 
 [🛒 Hier!!]({{< param buyurl >}})

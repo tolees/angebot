@@ -30,8 +30,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Montageart: Standard-Einbauspüle
 - Spüle links oder rechts einbaubar
-- Material: Quartzkomposit
 - Lieferumfang: Kompositspüle, Pflegeanleitung; Zubehör beiliegend: Exzenterbedienung, Ablaufgarnitur, Siebkorbventil, Montageset
+- Material: Quartzkomposit
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07QC3RW75{{</world>}}

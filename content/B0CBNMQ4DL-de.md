@@ -31,8 +31,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 - Offiziell lizenziert von Nintendo
 - Kabellose Verbindung mit einer Reichweite von 9 Metern, damit du bequem von der Couch aus spielen kannst
 - Passe dein Spielerlebnis mit zwei programmierbaren Rücktasten individuell an
-- Acht RGB-Zonen mit vier voreingestellten Modi für unendlich viele Beleuchtungskombinationen
 - Eingebauter, wiederaufladbarer 2100mAh-Akku mit bis zu 40 Stunden Spielzeit mit einer einzigen Ladung
+- Acht RGB-Zonen mit vier voreingestellten Modi für unendlich viele Beleuchtungskombinationen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CBNMQ4DL{{</world>}}

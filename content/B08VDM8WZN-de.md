@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- robuste Wandersohle, griffiges Profil
-- wasserdicht, atmungsaktiv
 - Wanderschuh für leichte Tagestouren aus Veloursleder
-- Aktivitätsindex: A (Hiking)
+- robuste Wandersohle, griffiges Profil
 - sehr gute Dämpfung
+- Aktivitätsindex: A (Hiking)
+- wasserdicht, atmungsaktiv
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08VDM8WZN{{</world>}}

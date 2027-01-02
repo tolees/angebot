@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Materialzusammensetzung: 100% Viskose
-- Reverskragen
-- Langarm
 - Kunstlederjacke
+- Langarm
+- Reverskragen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B09M43L2KH{{</world>}}

@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Neue gestaltete Öffnung
-- Verbessertes Magnetsystem
 - Neuer ergonomischer Griff
+- Verbessertes Magnetsystem
 - Neues Beißventil
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- GROHE Longlife Keramikkartusche 46 mm
 - Bedienungshebel aus Metall
 - Lieferumfang: Einhand-Wannenbatterie, Montageanleitung
+- GROHE Longlife Keramikkartusche 46 mm
 - variabel einstellbare Mengenbegrenzung
 
 [🛒 Hier!!]({{< param buyurl >}})

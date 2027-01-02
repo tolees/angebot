@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- lange Ärmel mit Rippbündchen
-- ohne Verschluss
-- Detail: Logo
-- Crew Neck-Ausschnitt mit Rippblende
-- Rückenlänge beträgt bei Größe 36 ca. 72 cm
 - Passform: Regular Fit
+- Rückenlänge beträgt bei Größe 36 ca. 72 cm
+- Crew Neck-Ausschnitt mit Rippblende
+- lange Ärmel mit Rippbündchen
+- Detail: Logo
+- ohne Verschluss
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CDL8MRM4{{</world>}}

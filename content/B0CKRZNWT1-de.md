@@ -28,14 +28,14 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Schnürsenkel
+- Obermaterial aus Mesh
+- Textilfutter
+- Reguläre Passform
+- Gewicht: 245 g (Größe 38 2/3)
+- Adiwear Außensohle
 - Sprengung: 9 mm (Rückfußhöhe 31 mm / Vorfußhöhe 22 mm)
 - OrthoLite Einlegesohle
-- Schnürsenkel
-- Adiwear Außensohle
-- Reguläre Passform
-- Textilfutter
-- Gewicht: 245 g (Größe 38 2/3)
-- Obermaterial aus Mesh
 - Cloudfoam Zwischensohle
 
 [🛒 Hier!!]({{< param buyurl >}})

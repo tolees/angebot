@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Marke:Clinique
+- Marke:Clinique
 - Skin type: Face
-- Einfacheres Auftragen und weniger Abfall
-- Tragbar und Multifunktion
-- Tragbar und Multifunktion
 - Hair type: Normal
-- Marke:Clinique
-- Marke:Clinique
+- Tragbar und Multifunktion
+- Tragbar und Multifunktion
+- Einfacheres Auftragen und weniger Abfall
 - Einfacheres Auftragen und weniger Abfall
 
 [🛒 Hier!!]({{< param buyurl >}})

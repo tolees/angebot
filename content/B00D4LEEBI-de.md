@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- top modernes Profil in klassischen Farben
 - der Rahmen ist zusätzlich mit einem Aufsteller ausgestattet
+- top modernes Profil in klassischen Farben
 - Schmales Blockprofil mit ganzheitlicher eloxierter Oberfläche
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

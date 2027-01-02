@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- fixierte Kapuze, abnehmbares Kunstfell
-- lange Ärmel
 - Verschluss: Reißverschluss, Druckknöpfe
-- Pattentasche
-- Passform: Regular Fit
 - Futter: Taftfutter
+- lange Ärmel
+- Passform: Regular Fit
+- Pattentasche
+- fixierte Kapuze, abnehmbares Kunstfell
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CTJKVLTK{{</world>}}

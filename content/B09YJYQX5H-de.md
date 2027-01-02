@@ -29,9 +29,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Logo-Stickerei
+- Regular Fit
 - Rundhalsausschnitt
 - Verpackung: Box
-- Regular Fit
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B09YJYQX5H{{</world>}}

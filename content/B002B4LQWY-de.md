@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mit selbstschneidenden Kontakten
+- Kinderleichte Netzwerkverdrahtung
 - LSA Auflegewerkzeug - Einsetzbar für Auf- und Unterputzdosen
 - Standard nach EIA/TIA 568 B - für Netzwerk, DSL und ISDN
-- Kinderleichte Netzwerkverdrahtung
+- Mit selbstschneidenden Kontakten
 - Abschneiden überstehender Kabelenden
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

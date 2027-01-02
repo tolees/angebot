@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Feine Ölpastellkreiden in 38 brillanten Farben, 6 Metallic-Farben und 6 Neon-Farben
-- Mit Papiermanschette für saubere Hände
-- Für Mischtechniken, zum Schattieren und Kolorieren
-- Lichtechte, wassfeste Ölpastellkreiden, anlösbar mit Terpentin
 - Die weiche, samtige Textur lässt sich leicht mit dem Finger auftragen und verblenden
+- Lichtechte, wassfeste Ölpastellkreiden, anlösbar mit Terpentin
+- Für Mischtechniken, zum Schattieren und Kolorieren
+- Mit Papiermanschette für saubere Hände
+- Feine Ölpastellkreiden in 38 brillanten Farben, 6 Metallic-Farben und 6 Neon-Farben
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DBQG18M7{{</world>}}

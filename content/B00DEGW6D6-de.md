@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 6-kant
-- in stabilem Kunststoffkoffer
-- FlankTraction-Profil
 - matt satiniert
+- in stabilem Kunststoffkoffer
+- 6-kant
+- FlankTraction-Profil
 - Chrom Vanadium
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

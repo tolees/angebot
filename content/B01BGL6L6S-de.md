@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Upgraded high quality material, very strong
 - Easy to carry, you can put it on a keychain
+- Upgraded high quality material, very strong
 - Very samll, very light
 - Up to 120 decibel
 

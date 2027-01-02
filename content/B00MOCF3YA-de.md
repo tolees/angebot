@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Geeignet für die Verwendung mit einer LED-Lichtquelle
 - Aus Aluminium gefertigt
+- Geeignet für die Verwendung mit einer LED-Lichtquelle
 - Einfach auf ein Dimmer an zu schliessen (nicht mitgeliefert)
 
 [🛒 Hier!!]({{< param buyurl >}})

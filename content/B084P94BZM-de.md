@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Umfangreiches Zubehör: SEBO KOMBI, Verlängerungsrohr, Polster- und Fugendüse
 - Elektroteppichbürste für die tiefgründige und schonende Reingung von Teppichböden
+- Umfangreiches Zubehör: SEBO KOMBI, Verlängerungsrohr, Polster- und Fugendüse
 - Hochwertige Allergiker-Filtration
 - Made in Germany
 - Flexibles Dreh-Kipp-Gelenk für mehr Beweglichkeit

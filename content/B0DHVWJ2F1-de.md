@@ -28,14 +28,14 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schnürsenkel
-- Obermaterial aus Ripstop mit Overlays
 - Zwischensohlen-Sprengung: 10 mm (Ferse: 32 mm / Vorfuß: 22 mm)
-- Regulär geschnitten
+- OrthoLite Einlegesohle und GORE-TEX Membran
+- Obermaterial aus Ripstop mit Overlays
+- Schnürsenkel
+- Außensohle aus Continental Gummi
 - Gewicht: 440 Gramm (Größe UK 8,5)
 - LIGHTMOTION EVA-Zwischensohle
-- Außensohle aus Continental Gummi
-- OrthoLite Einlegesohle und GORE-TEX Membran
+- Regulär geschnitten
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DHVWJ2F1{{</world>}}

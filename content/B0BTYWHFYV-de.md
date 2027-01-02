@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Jacke
+- Materialzusammensetzung: 98% Baumwolle, 2% Elasthan
 - Kapuze mit Kordelzug
 - Langarm
-- Materialzusammensetzung: 98% Baumwolle, 2% Elasthan
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0BTYWHFYV{{</world>}}

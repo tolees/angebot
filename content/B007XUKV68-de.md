@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - Herkunftsland:- Taiwan
 - Hohe Qualität
-- Verpackungsabmessungen (L x B x H): 30.0 x 30.0 x 20.0 Zm
 - Verpackungsgewicht: 8.0 Kg
+- Verpackungsabmessungen (L x B x H): 30.0 x 30.0 x 20.0 Zm
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B007XUKV68{{</world>}}

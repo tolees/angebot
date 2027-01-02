@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 2 Strichstärken: 1 + 4 mm
 - Erhältlich in vielen leuchtenden und pastelligen Farben Farben
 - STABILO Anti-Dry-Out Technology: 4 Stunden Austrocknungsschutz
 - Praktischer Clip und extra schlanke Stiftform - Perfekt für unterwegs
+- 2 Strichstärken: 1 + 4 mm
 - Rutschfeste Oberfläche in transluzenter Optik
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

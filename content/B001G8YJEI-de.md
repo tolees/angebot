@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Durchmesser: 30cm
+- raue Natursteinoptik
 - Wasserreservoir: 1,6l
 - Höhe: 13cm
-- raue Natursteinoptik
 - Pflanzvolumen: 5l
+- Durchmesser: 30cm
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B001G8YJEI{{</world>}}

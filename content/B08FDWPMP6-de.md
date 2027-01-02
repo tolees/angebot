@@ -30,8 +30,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 - SteelPrecision-Klingen: 45 Hochleistungsklingen schneiden mehr Haare pro Zug*
 - Kompatibel mit allen Rasierern der Series 7000 und eckigen 5000 Series (S77XX & S55XX)
-- Zurücksetzen des Rasierers: Drücken Sie die Ein-/Ausschalttaste länger als 7 Sekunden
 - Lieferumfang: 3 Series 7000, 5000 Ersatz-Scherköpfe
+- Zurücksetzen des Rasierers: Drücken Sie die Ein-/Ausschalttaste länger als 7 Sekunden
 - Erinnerung: Das integrierte Erinnerungssymbol leuchtet auf, wenn Sie die Scherköpfe wechseln müssen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

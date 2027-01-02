@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Avoltik Balkonkraftwerk Halterung im 2er Set bis 114cm I Halterung für 2 Solarpanel-Module I Verstellbar von 0-90° I Ideal für Dach Balkon & Boden'
-date: 2026-12-10 09:03:32
+date: 2027-01-02 10:03:19
 image: 'https://m.media-amazon.com/images/I/51+j3lPoqfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0BY9MJ43C/?tag=tolees0ca-21'
 descuento: '24.96'
-average: '48.266666666666666'
+average: '47.792857142857145'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

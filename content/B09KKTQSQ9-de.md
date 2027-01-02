@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Voller Autofocus und Auto-Belichtung für zahlreiche F-Objektive
-- Gute Ergonomie
 - Robust, da gegen Staub und Spritzwasser geschützt
+- Gute Ergonomie
 - Neues Niveau der Schärfe
 
 [🛒 Hier!!]({{< param buyurl >}})

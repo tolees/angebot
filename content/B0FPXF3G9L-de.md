@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LEGO Fortnite Vorratslieferung 77080 | Spielzeug ab 10 Jahren Jungen & Mädchen Minifiguren Leviathan Lebkuchenkanonier & mehr Zubehör Geschenk 314 Teile'
-date: 2026-12-30 23:40:05
+date: 2027-01-02 12:01:32
 image: 'https://m.media-amazon.com/images/I/51npO6q-M3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇩🇪'
 brand: ''
 buyurl: 'https://www.amazon.de/dp/B0FPXF3G9L/?tag=tolees0ca-21'
 descuento: '35.01'
-average: '25.906153846153845'
+average: '25.90825'
 ---
 
 Sie können [{{< param title >}}]({{< param buyurl >}}) hier:

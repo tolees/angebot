@@ -29,8 +29,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Stabile Hohlprofilschiene mit Riffelung
-- Spannkraft bis zu 6.000 N
 - Mit Schutzkappen auf den Spannflächen
+- Spannkraft bis zu 6.000 N
 - Werkzeuglos wechselbare Druckplatten (ab 80 mm Ausladung)
 - Hochwertiger 2-Komponenten-Kunststoffgriff
 

@@ -28,12 +28,12 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Mit den Ergänzungen Neue Helden und Dunkle Helden für 5-6 Spieler
 - Die Erweiterung ist nur mit dem Grundspiel Die Legenden von Andor spielbar
-- Für 2-4 Spieler
-- Für Spieler ab 10 Jahren
-- Illustiert von Andor Erfinder Michael Menzel
 - Drei neuen Legenden in der fantastischen Welt von Andor
+- Für 2-4 Spieler
+- Illustiert von Andor Erfinder Michael Menzel
+- Mit den Ergänzungen Neue Helden und Dunkle Helden für 5-6 Spieler
+- Für Spieler ab 10 Jahren
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08BWFWSLY{{</world>}}

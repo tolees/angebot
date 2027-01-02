@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- 100% recycled polyester Thermarator insulation.
-- Chin guard.
-- Elastic cuffs.
 - Omni-Shield advanced repellency.
+- Elastic cuffs.
+- Chin guard.
 - Zippered hand pockets.
+- 100% recycled polyester Thermarator insulation.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CLR8W6NC{{</world>}}

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- wasserfest
-- Wasserfester Holzleim für den Profigebrauch
-- Für den Innen- und Außenbereich
 - Titebond II Premium 946 ml Holzkleber
+- Wasserfester Holzleim für den Profigebrauch
+- wasserfest
+- Für den Innen- und Außenbereich
 - Vollaushärtend mit maximaler Klebeverbindung
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

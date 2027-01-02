@@ -31,8 +31,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 - 78 pro pack
 - Geeignet für 3 +
 - Perfekt zum basteln und scrapbooking
-- Attraktive mischung aus farben
 - Mehrere größen pom poms
+- Attraktive mischung aus farben
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B00GMXIA7Y{{</world>}}

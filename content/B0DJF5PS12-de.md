@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Erfreue dich an einer aufregenden Mischung aus Action, Erkundung, Anpassung und urkomischem LEGO-Humor
-- Erlebe spannende Online- und Couch-Koop-Action mit Freunden & Familie (Online-Spiele erfordern möglicherweise ein kostenpflichtiges Online-Abo)
 - Erlebe atemberaubende Kinobilder, gebaut aus lebensechten LEGO-Steinen
+- Erlebe spannende Online- und Couch-Koop-Action mit Freunden & Familie (Online-Spiele erfordern möglicherweise ein kostenpflichtiges Online-Abo)
+- Erfreue dich an einer aufregenden Mischung aus Action, Erkundung, Anpassung und urkomischem LEGO-Humor
 - Erkunde die beliebte Welt von Horizon und steh den beeindruckenden Maschinen des Spiels von Angesicht zu Angesicht gegenüber
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

@@ -28,16 +28,16 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Abziehstellung des Schlüssels einstellbar
-- zweitourig schließend, mit VdS-Klasse-B-Zylinder V410 und integriertem Ziehschutz für den Zylinder
-- Sicherung über die ganze Türbreite: ein Schloss für den Schutz der Öffnungs- und der Scharnierseite
-- geeignet für Türen DIN rechts und DIN links, Bedienung von innen und außen mit Schlüssel
 - sichert die Tür über die gesamte Breite
+- für alle Türen aus Holz, Metall und Kunststoff
 - Beide Riegel greifen fest in die mit dem Mauerwerk verankerten Schließkästen ein
 - beide Riegel greifen fest in die mit dem Mauerwerk verankerten Schließkästen ein
-- VdS-anerkannt, DIN-geprüft: Geprüfte und bestätigte Sicherheit
-- für alle Türen aus Holz, Metall und Kunststoff
+- Sicherung über die ganze Türbreite: ein Schloss für den Schutz der Öffnungs- und der Scharnierseite
+- geeignet für Türen DIN rechts und DIN links, Bedienung von innen und außen mit Schlüssel
+- Abziehstellung des Schlüssels einstellbar
 - Der Zylinder kann ausgetauscht werden, um das Schloss in Schließanlagen zu integrieren
+- zweitourig schließend, mit VdS-Klasse-B-Zylinder V410 und integriertem Ziehschutz für den Zylinder
+- VdS-anerkannt, DIN-geprüft: Geprüfte und bestätigte Sicherheit
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B004WF2JW6{{</world>}}

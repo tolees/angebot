@@ -29,8 +29,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Schmidt Spiele 6-Sterne Premium Quality: Große Formenvielfalt durch individuell geformte Puzzleteile, Perfekter Zusammenhalt durch speziell entwickelte Pappe, Perfekte Passgenauigkeit durch besonders feine Stanzmesser, Spezieller Mattlack für spiegelfreies Puzzeln, Leinenstruktur.
-- 200 Teile Kinderpuzzle
 - Kinderpuzzle von Schmidt Spiele – großer Legespaß für kleine Entdecker. Fördert Konzentration & Feinmotorik: pädagogisch wertvoll, ideal für die Entwicklung.
+- 200 Teile Kinderpuzzle
 - Empfohlenes Alter: ab 8 Jahren, Puzzlemaße: 43,2 × 29,1 cm
 
 [🛒 Hier!!]({{< param buyurl >}})

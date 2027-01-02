@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Langärmelig
-- Lockere Passform
 - Rundhalsausschnitt
 - Ripped cuffs on sleeves and hem
+- Langärmelig
+- Lockere Passform
 - Front-Artwork
 
 [🛒 Hier!!]({{< param buyurl >}})

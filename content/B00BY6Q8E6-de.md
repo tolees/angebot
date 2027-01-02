@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schnell und unkompliziert zu montieren
 - Kompatibel mit den meisten Fahrzeugen
 - Langlebig und zuverlässig
+- Schnell und unkompliziert zu montieren
 - Einfach zu reinigen und zu warten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

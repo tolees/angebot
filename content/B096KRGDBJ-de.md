@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Keil-Passform
-- Skech Air-Technologie
 - Vegan
 - Bequemer Schuh
+- Skech Air-Technologie
+- Keil-Passform
 - Luftgekühlter Memory-Schaum
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

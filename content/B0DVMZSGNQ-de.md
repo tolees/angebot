@@ -28,13 +28,13 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Zuckerfrei
 - Schachtel enthält 24 portionen
-- Kohlensäurehaltiges, kalorienarmes
-- Kohlensäurehaltiger energydrink mit vitaminen, mit süßungsmitteln
 - Abgefüllt in Deutschland
-- Für vegetarische und vegane ernährung geeignet
+- Kohlensäurehaltiger energydrink mit vitaminen, mit süßungsmitteln
 - Kühl, dunkel und trocken lagern
+- Kohlensäurehaltiges, kalorienarmes
+- Zuckerfrei
+- Für vegetarische und vegane ernährung geeignet
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DVMZSGNQ{{</world>}}

@@ -28,8 +28,8 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hinterlässt keine Rückstände
 - Starker Halt
+- Hinterlässt keine Rückstände
 - Packung die Größe: 4.2 L x 6.8 H x 6.6 W (cm)
 - Für mattes Finish
 

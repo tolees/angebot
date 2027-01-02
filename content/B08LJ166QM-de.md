@@ -29,10 +29,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Zielgruppe: Schulkinder
+- Spieleranzahl: 2 - 6 Spieler
+- Spieldauer: 15 Minuten
 - Altersangabe: ab 6 Jahren
 - Art: Kartenspiel
-- Spieldauer: 15 Minuten
-- Spieleranzahl: 2 - 6 Spieler
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08LJ166QM{{</world>}}

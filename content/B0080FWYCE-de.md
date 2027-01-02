@@ -28,9 +28,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Hält kühl und bequem
 - Bringt Ihnen einen zusätzlichen Komfort
 - Men/Eau de Toilette
+- Hält kühl und bequem
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0080FWYCE{{</world>}}

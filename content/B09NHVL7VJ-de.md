@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Textilfutter
-- Gepolsterter Schaft
 - Obermaterial aus Synthetikleder
+- Gepolsterter Schaft
+- Textilfutter
 - Dämpfende Zwischensohle
 - Reguläre Passform
 - Schnürsenkel

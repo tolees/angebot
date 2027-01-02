@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schuhweite : Medium
 - Obermaterial : Leder
-- Absatzform : Kein Absatz
 - Wasserbeständigkeitsgrad : Nicht Wasserfest
+- Schuhweite : Medium
+- Absatzform : Kein Absatz
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0B3KST765{{</world>}}

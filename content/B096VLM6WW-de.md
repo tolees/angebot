@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Einfache Bedienung
 - Masque Blondifier LOréal Professionnel 250M
+- Einfache Bedienung
 - Täglicher Gebrauch
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

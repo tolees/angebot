@@ -28,13 +28,13 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Auf der Empfehlungsliste zum "Spiel des Jahres 2025".
-- Deutsche Ausgabe, German Version.
-- Taktisches und schnelles Kartenspiel für Kenner: hoher Wiederspielreiz garantiert.
-- Charaktere aus Schloss und Dorf strategisch kombinieren und Kombo-Effekte auslösen.
-- Gezielt Bewohner-Karten auswählen und extra Punkt-Effekte auslösen.
-- Liebevoll illustriertes, hochwertiges Spielmaterial mit vielen verschiedenen Charakteren.
 - Für 2-5 Spielerinnen und Spieler ab 10 Jahren.
+- Liebevoll illustriertes, hochwertiges Spielmaterial mit vielen verschiedenen Charakteren.
+- Deutsche Ausgabe, German Version.
+- Charaktere aus Schloss und Dorf strategisch kombinieren und Kombo-Effekte auslösen.
+- Auf der Empfehlungsliste zum "Spiel des Jahres 2025".
+- Gezielt Bewohner-Karten auswählen und extra Punkt-Effekte auslösen.
+- Taktisches und schnelles Kartenspiel für Kenner: hoher Wiederspielreiz garantiert.
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0DQVHNF2F{{</world>}}

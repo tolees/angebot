@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Lokaler Koop für zwei Spieler im Story-Modus
+- Sidescroll-Shootem Up wie in der guten alten Zeit, aber mit moderner Grafik und Präsentation
 - Drei neue Versus-Modi - Rennen, Panzer, Dodgeball
 - Soundtrack komponiert von Akira Yamaoka, dem Sound Director von Silent Hill und Shadows of the Damned
-- Sidescroll-Shootem Up wie in der guten alten Zeit, aber mit moderner Grafik und Präsentation
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B072L6RMGP{{</world>}}

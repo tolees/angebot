@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sehr leichte Regeln, extrem schneller Einstieg
 - Der Name ist Programm: Roll & Write mit einem brillanten Kniff für spannende Spielrunden
-- Mit zwei besonderen, funkelnden Würfeln (zwölfseitig)
 - Gesellschaftsspiel für Personen ab 8 Jahren, für 1 – 6 Würfelfreunde. Spieldauer ca. 20 Minuten
 - Keine Wartezeiten – alle spielen gleichzeitig
+- Sehr leichte Regeln, extrem schneller Einstieg
+- Mit zwei besonderen, funkelnden Würfeln (zwölfseitig)
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DDL5ZYJ7{{</world>}}

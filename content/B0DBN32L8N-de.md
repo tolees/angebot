@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- DLites und Slip-Ins vereint in einem Schuh
 - Feuchtigkeit absorbierendes Innenfutter
+- DLites und Slip-Ins vereint in einem Schuh
 - Memory-Foam
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

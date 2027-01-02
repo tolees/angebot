@@ -28,13 +28,13 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Verstärkter Zehenbereich
-- Obermaterial aus Textil
-- Gummiaußensohle
 - Reguläre Passform
+- Verstärkter Zehenbereich
+- Gummiaußensohle
+- Textilfutter
+- Obermaterial aus Textil
 - Textilfutter
 - Schnürsenkel
-- Textilfutter
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CKXZW6DP{{</world>}}

@@ -28,10 +28,10 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
+- Perforation am Zehenbereich
+- PUMA Wordmark auf der Ferse
 - Getrommeltes Material in Leder-Optik auf dem Obermaterial
 - PUMA Formstrip an der Innen- und Außenseite
-- PUMA Wordmark auf der Ferse
-- Perforation am Zehenbereich
 - Doppelschichtige Ösenleisten
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

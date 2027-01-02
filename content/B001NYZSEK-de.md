@@ -28,10 +28,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Verpackungsgewicht : 60 g
-- Anzahl der Packungen : 1
-- Material : Edelstahl
 - Herkunftsland:- Taiwan
+- Verpackungsgewicht : 60 g
+- Material : Edelstahl
+- Anzahl der Packungen : 1
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B001NYZSEK{{</world>}}

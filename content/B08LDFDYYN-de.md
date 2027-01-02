@@ -28,11 +28,11 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- mit regulärer Passform
-- mit Polokragen
-- Ärmel mit Rippbündchen, hat eine Knopfleiste, hat kurze Ärmel
-- Baumwolle
 - aus Piqué
+- mit regulärer Passform
+- Ärmel mit Rippbündchen, hat eine Knopfleiste, hat kurze Ärmel
+- mit Polokragen
+- Baumwolle
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B08LDFDYYN{{</world>}}

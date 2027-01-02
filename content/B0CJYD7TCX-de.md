@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Anzahl der Teile: 282
-- Hersteller Mindestalter : 96,0
-- Material: Kunststoff
-- Bildungsziel: Kreatives Denken
 - LEGO Star Wars Millennium Falcon Holiday Diorama
+- Bildungsziel: Kreatives Denken
+- Anzahl der Teile: 282
+- Material: Kunststoff
+- Hersteller Mindestalter : 96,0
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0CJYD7TCX{{</world>}}

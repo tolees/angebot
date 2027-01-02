@@ -28,12 +28,12 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Reguläre Passform
 - Textilfutter
-- Obermaterial aus Leder und Synthetik
 - Schnürsenkel
-- Gummiaußensohle
 - Perforierter Vorfußbereich
+- Obermaterial aus Leder und Synthetik
+- Gummiaußensohle
+- Reguläre Passform
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0F1XC1TF9{{</world>}}

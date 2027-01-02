@@ -29,10 +29,10 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Neue Herausforderungen durch geheime Verräterrollen und Aufträge
-- Spieldauer: 10-15 Minuten
-- Familienspiel ab 8 Jahren
 - Spieleranzahl: 1-8
 - Erweiterung für Magic Maze
+- Familienspiel ab 8 Jahren
+- Spieldauer: 10-15 Minuten
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07RWKH2B9{{</world>}}

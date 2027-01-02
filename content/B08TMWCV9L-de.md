@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Sehr gute Belüftung durch 19 große Lufteinlässe
 - Extrem stabile Polycarbonat-Schale
 - Intergrierte Helmbeleuchtung
+- Sehr gute Belüftung durch 19 große Lufteinlässe
 - Optimale Passform durch verstellbares Innenring-System
 - Großes Rücklicht in Helmschale integriert
 

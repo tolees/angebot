@@ -28,13 +28,13 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Betriebskontrollleuchte
-- LCD-Display
 - Temperatur einstellbar 20 - 55°C
-- Temperaturkontrollleuchte
-- 8 Glas Joghurtbecker mit Deckel à 180 ml
-- Leichte Reinigung
 - Timer 1 - 48 Stunden
+- Temperaturkontrollleuchte
+- LCD-Display
+- Leichte Reinigung
+- 8 Glas Joghurtbecker mit Deckel à 180 ml
+- Betriebskontrollleuchte
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B07PYSSKSJ{{</world>}}

@@ -28,9 +28,9 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Obbermaterial: 52% recyceltes PET 48 % Rindsleder
-- Farbe: Schwarz
 - Laufsohle: 100% vulkanisiertes Gummi
+- Farbe: Schwarz
+- Obbermaterial: 52% recyceltes PET 48 % Rindsleder
 - Futter: 63% Schweinsleder - 37% Stoff (100% recyceltes Polyester)
 - Recycled Synthetics
 

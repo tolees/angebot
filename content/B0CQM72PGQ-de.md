@@ -28,8 +28,8 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Lässige stylische Herren Schieber
 - Ozeangebundene recycelte Materialien
+- Lässige stylische Herren Schieber
 - Schlichte, leichte
 
 [🛒 kauf es hier!!]({{< param buyurl >}})

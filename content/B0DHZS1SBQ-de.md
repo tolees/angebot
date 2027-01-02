@@ -28,11 +28,11 @@ Sie können [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Schnürsenkel
-- Textilfutter
-- Reguläre Passform
-- Gummiaußensohle
 - Obermaterial aus Textil und Leder
+- Gummiaußensohle
+- Reguläre Passform
+- Textilfutter
+- Schnürsenkel
 
 [🛒 Hier!!]({{< param buyurl >}})
 {{<world>}}B0DHZS1SBQ{{</world>}}

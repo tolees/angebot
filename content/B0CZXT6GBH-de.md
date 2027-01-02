@@ -28,13 +28,13 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 
 ℹ️:
 
-- Elastischer Bund mit Kordelzug
 - Taschen auf der Vorderseite
-- Mittelhoher Bund
-- 70 % Baumwolle / 30 % Polyester (recycelt)
-- Rippbündchen
 - Regulär geschnitten
+- 70 % Baumwolle / 30 % Polyester (recycelt)
+- Elastischer Bund mit Kordelzug
+- Mittelhoher Bund
 - Besteht zu mindestens 70 % aus recycelten und erneuerbaren Materialien
+- Rippbündchen
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B0CZXT6GBH{{</world>}}

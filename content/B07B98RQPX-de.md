@@ -29,9 +29,9 @@ Es gibt ein [{{< param title >}}]({{< param buyurl >}}) hier:
 ℹ️:
 
 - Obermaterial : Leder
-- Absatzform : Kein Absatz
-- Schuhweite : Medium
 - Wasserbeständigkeitsgrad : Nicht Wasserfest
+- Schuhweite : Medium
+- Absatzform : Kein Absatz
 
 [🛒 kauf es hier!!]({{< param buyurl >}})
 {{<world>}}B07B98RQPX{{</world>}}
